@@ -1,0 +1,700 @@
+Settings	Ajustes	设置
+Audio	Audio	音频
+Display	Pantalla	显示
+Game & Online	Juego y red	游戏与联机
+Master	General	总音量
+Music	Música	音乐
+SFX	Efectos	音效
+Voice	Voz	语音
+UI	Interfaz	界面
+English	Inglés	英语
+Arabic	Árabe	阿拉伯语
+Language: English	Idioma inglés	英语
+Back	Volver	返回
+Return to game	Volver al juego	返回游戏
+Return to menu	Volver al menú	返回菜单
+Return to lobby	Volver a la sala	返回大厅
+Replay tutorial	Repetir tutorial	重看教程
+Quality: {0}	Calidad · {0}	画质·{0}
+Reduce motion: {0}	Reducir movimiento · {0}	减少动态效果·{0}
+Camera shake: {0}	Movimiento de cámara · {0}	镜头抖动·{0}
+Subtitles: {0}	Subtítulos · {0}	字幕·{0}
+Color-blind palette: {0}	Paleta accesible · {0}	色盲友好配色·{0}
+UI scale	Escala de interfaz	界面缩放
+Text size	Tamaño de texto	字号
+Low	Baja	低
+Medium	Media	中
+High	Alta	高
+On	Sí	开
+Off	No	关
+Microphone: {0}	Micrófono · {0}	麦克风·{0}
+System default	Predeterminado	系统默认
+Test microphone	Probar micrófono	测试麦克风
+Stop test	Detener prueba	停止测试
+Mic level	Nivel	输入音量
+Test stopped.	Prueba finalizada	测试结束
+Speak to test the level.	Habla para probar el nivel	说话测试音量
+Microphone permission is off.	Permiso del micrófono desactivado	麦克风权限已关闭
+No microphone found.	No se encontró micrófono	未找到麦克风
+Microphone unavailable.	Micrófono no disponible	麦克风不可用
+No microphone found. Connect one or skip this challenge.	Conecta un micrófono o salta el reto	连接麦克风或跳过挑战
+No microphone found. Connect one, or use Skip with penalty.	Conecta el micrófono o salta con penalización	连接麦克风或接受跳过惩罚
+Enable microphone access in device settings, or use Skip with penalty.	Activa el micrófono o salta con penalización	启用麦克风或接受跳过惩罚
+Microphone unavailable. Choose a device in Settings or skip.	Elige un micrófono en Ajustes o salta	请在设置中选择麦克风或跳过
+Microphone recording is unavailable in WebGL.	WebGL no admite grabaciones	网页版无法录音
+Difficulty: {0}	Dificultad · {0}	难度·{0}
+Easy	Fácil	简单
+Normal	Normal	普通
+Hard	Difícil	困难
+Keep turn: {0}	Conservar turno · {0}	保留回合·{0}
+Minimum letters: {0}	Mínimo de letras · {0}	最少字母数·{0}
+Opponent emotes: {0}	Emoticonos del rival · {0}	对手表情·{0}
+Game options apply to the next room.	Cambios para la próxima sala	设置将在下个房间生效
+Save server address	Guardar servidor	保存服务器地址
+Server address saved.	Servidor guardado	已保存服务器地址
+Duel server address	Dirección del servidor	服务器地址
+Server API token (optional)	Clave API opcional	服务器密钥（可选）
+Enter an HTTP or HTTPS address.	Introduce una dirección HTTP o HTTPS	请输入HTTP或HTTPS地址
+Word Duel	Duelo de palabras	单词对决
+Play vs Computer	Jugar contra la máquina	挑战电脑
+Create Online Room	Crear sala en línea	创建联机房间
+Room code	Código de sala	房间码
+Enter a room code	Introduce el código	输入房间码
+Waiting for opponent	Esperando rival	等待对手
+Waiting for opponent · Decline	Esperando rival · Rechazar	等待对手·拒绝
+Copy code	Copiar código	复制房间码
+Share room	Compartir sala	分享房间
+Room invitation copied.	Invitación copiada	已复制邀请
+Cancel	Cancelar	取消
+Paste	Pegar	粘贴
+Join Room	Unirse a la sala	加入房间
+Tutorial	Tutorial	教程
+Quit	Salir	退出
+Rules and keyboard help	Reglas y teclado	规则与按键
+Close	Cerrar	关闭
+Tab or arrows to move. Enter to select. F1 opens rules.	Tab o flechas para moverte. Intro para elegir. F1 para las reglas.	用Tab或方向键移动，回车选择，F1查看规则。
+Ask for a letter. If the opponent has it, you take it. Each hand has four card slots.	Pide una letra. Si tu rival la tiene, te la llevas. Hay cuatro cartas por mano.	向对手要一个字母，猜中就收下。每人四张牌。
+When the computer asks, use Yes or No after checking your hand.	Mira tus cartas y responde sí o no.	看手牌后回答有或没有。
+A missed guess adds a lost letter. Repeat the consonant and vowels to clear it. Lost letters can make recorded practice words.	Si fallas, escucha y graba. Usa las letras perdidas para practicar.	猜错后听示范并录音。用失去的字母练习。
+Use won letters to make written English words. Repeated letters need extra tiles.	Escribe con las letras ganadas. Si se repiten, necesitas más fichas.	用赢得的字母拼词。重复字母需要多张牌。
+Use a won word in a sentence. Check the owl’s grammar and tense notes.	Usa una palabra ganada en una oración. Revisa la gramática y el tiempo verbal.	用赢得的词造句，检查语法和时态。
+Use a saved sentence in a three-sentence story. The story uses your won words.	Incluye una oración guardada en un cuento de tres oraciones.	写三句话的故事，包含已保存的句子。
+Clear all lost letters and get a story accepted to win. If both players get stuck in Final, points decide.	Para ganar, completa la práctica y consigue que acepten tu cuento. Si hay bloqueo, gana la mejor puntuación.	完成练习并通过故事审核即可获胜。双方都无法继续时比较分数。
+Ask for a letter	Pide una letra	要一个字母
+Ask for Letter	Pedir letra	索要字母
+Yes and No	Sí y no	有或没有
+Lost letters and phonics	Letras perdidas y sonidos	失去的字母与发音
+The book: words	El libro de palabras	单词书
+Write a sentence	Escribe una oración	写句子
+Build a story and check tenses	Crea un cuento y revisa los tiempos	写故事并检查时态
+How to win	Cómo ganar	如何获胜
+Choose B, then ask the practice opponent for it.	Elige B y pídesela al rival.	选择B并向对手要这张牌。
+The opponent had B, so you won it. Now the opponent asks you for C. Check your hand and answer.	Ganaste B. Mira si tienes C y responde.	你赢得了B。看看有没有C并回答。
+The opponent did not have G. Hear each sound, repeat it aloud, then choose the matching syllable.	No tenía G. Escucha y elige el sonido.	对方没有G。听完后选出对应的音。
+Use the practice tiles C, A and T to make an English word. These came from the winning zone.	Forma una palabra con C, A y T.	用C、A和T拼词。
+Choose the sentence with the right verb for yesterday.	Elige el verbo correcto para ayer.	选择表示昨天的正确动词。
+A story has three sentences and includes your saved sentence. Choose the version with consistent past tense.	Elige el cuento de tres oraciones en pasado.	选择时态一致的三句故事。
+You cleared the practice penalty. Submit the story to finish the practice round.	Entrega el cuento para terminar.	提交故事完成练习。
+Practice complete	Práctica completada	练习完成
+Your practice story was accepted. You won!	¡Cuento aceptado! ¡Ganaste!	故事通过！你赢了！
+Lesson {0} of 7	Lección {0} de 7	第{0}课，共7课
+Exit tutorial	Salir del tutorial	退出教程
+Previous lesson	Lección anterior	上一课
+Practice opponent	Rival de práctica	练习对手
+Your practice hand	Tus cartas de práctica	练习手牌
+Won: {0}	Ganadas · {0}	赢得·{0}
+Lost: {0}	Perdidas · {0}	失去·{0}
+Selected: {0}	Selección · {0}	已选·{0}
+Select B first.	Elige B primero.	先选B。
+Do you have {0}?	¿Tienes {0}?	你有{0}吗？
+Yes	Sí	有
+No	No	没有
+Look at your four cards. C is in your hand.	Mira tus cuatro cartas.	检查四张手牌。
+Hear example	Escuchar ejemplo	听示范
+Sound {0} of 5	Sonido {0} de 5	第{0}个音，共5个
+Reset	Reiniciar	重置
+Save word	Guardar palabra	保存单词
+Try the letters C, A and T in that order.	Prueba con C, A y T.	试试C、A和T。
+Yesterday is in the past. Use saw.	Yesterday indica pasado. Usa saw.	昨天要用过去式saw。
+Keep the story in the past. Try sat and looked.	Mantén el pasado en el cuento.	故事保持过去时。
+Submit practice story	Enviar cuento de práctica	提交练习故事
+Go back and practice the lost letter first.	Vuelve a practicar.	返回练习。
+Listen to the example first.	Escucha primero el ejemplo.	先听示范。
+Listen again and choose the matching vowel.	Escucha otra vez y elige la palabra.	再听一遍，选出单词。
+Correct. Try the next sound.	¡Correcto! Prueba el siguiente sonido.	正确！试试下一个音。
+[Letter requested]	[Letra solicitada]	【已索要字母】
+[Cards dealt]	[Cartas repartidas]	【已发牌】
+[Letter won]	[Letra ganada]	【赢得字母】
+[Penalty]	[Penalización]	【惩罚】
+[Submission accepted]	[Aceptado]	【通过】
+[Submission needs a retry]	[Reintento]	【请重试】
+[Microphone on]	[Micrófono activo]	【麦克风开启】
+[Microphone off]	[Micrófono apagado]	【麦克风关闭】
+[Time running out]	[Queda poco tiempo]	【时间快到了】
+[Turn changed]	[Cambio de turno]	【回合切换】
+[Opponent joined]	[Rival conectado]	【对手加入】
+[Victory fanfare]	[Fanfarria de victoria]	【胜利号角】
+[Defeat music cue]	[Música de derrota]	【落败音乐】
+Room: {0}	Sala · {0}	房间·{0}
+Player {0} (You)	Jugador {0} (tú)	玩家{0}（你）
+Player {0}	Jugador {0}	玩家{0}
+Computer	Máquina	电脑
+Score: {0}	Puntos · {0}	得分·{0}
+Deck: {0}	Mazo · {0}	牌堆·{0}
+Waiting	Esperando	等待中
+Result	Resultado	结果
+Their Review	Revisión del rival	对手审核
+Your Review	Tu revisión	你来审核
+Your Turn	Tu turno	你的回合
+Their Turn	Turno del rival	对手回合
+Lost letters cleared ({0} left)	Letras por practicar · {0}	还需练习{0}个字母
+Story accepted	Cuento aceptado	故事已通过
+Copied!	¡Copiado!	已复制
+Choose a letter first	Elige una letra primero	请先选择字母
+Ask your opponent\nfor a letter	Pide una letra al rival	向对手要一个字母
+Open Crafting Board	Abrir tablero de creación	打开创作板
+Open the book	Abrir el libro	打开书本
+Computer’s turn	Turno de la máquina	电脑回合
+Opponent’s turn	Turno del rival	对手回合
+Won letters	Letras ganadas	赢得的字母
+Lost letters	Letras perdidas	失去的字母
+Final crafting	Creación final	最后创作
+Clear every lost letter and save an accepted story.	Practica las letras perdidas y entrega un cuento.	完成失去字母的练习并提交故事。
+Practice lost letter: {0}	Practicar letra · {0}	练习字母·{0}
+Finish	Terminar	完成
+Pass crafting turn	Pasar turno de creación	跳过创作回合
+Draw	Empate	平局
+You won!	¡Ganaste!	你赢了！
+Computer won	Ganó la máquina	电脑获胜
+Opponent won	Ganó el rival	对手获胜
+All lost letters cleared and story accepted.	Práctica completa y cuento aceptado.	练习完成，故事通过。
+Neither player could finish. Scores decide the result.	No hubo más jugadas. Deciden los puntos.	双方无法继续，按分数决定。
+The opponent left or stopped responding.	El rival salió o se desconectó.	对手退出或断线。
+Your score: {0} · Opponent: {1}	Tú · {0} · Rival · {1}	你·{0}·对手·{1}
+Best won word	Mejor palabra	最佳单词
+No words saved	Sin palabras guardadas	暂无单词
+Replay story	Repetir cuento	重播故事
+Share story	Compartir cuento	分享故事
+Story copied.	Cuento copiado	已复制故事
+Rematch declined	Revancha rechazada	对手拒绝再来一局
+Accept rematch	Aceptar revancha	接受再战
+Decline	Rechazar	拒绝
+Rematch	Revancha	再来一局
+Back to lobby	Volver a la sala	返回大厅
+Your book	Tu libro	你的书
+Computer’s book	Libro de la máquina	电脑的书
+Opponent’s book	Libro del rival	对手的书
+Winning story	Cuento ganador	获胜故事
+Mastered	Dominadas	已掌握
+Practice again	Practicar de nuevo	再练习
+None	Ninguna	无
+Letters won: {0} · Lost: {1}\nWords: {2} · Sentences: {3}\nStory score: {4} · Total: {5}	Ganadas {0} · Perdidas {1}\nPalabras {2} · Oraciones {3}\nCuento {4} · Total {5}	赢得{0}·失去{1}\n单词{2}·句子{3}\n故事{4}·总分{5}
+Please wait for the server.	Espera al servidor.	请等待服务器响应。
+Computer asks you	La máquina te pregunta	电脑提问
+Do you have this letter?	¿Tienes esta letra?	你有这个字母吗？
+Check the four card slots in your hand.	Mira tus cuatro cartas y responde.	看四张手牌后回答。
+Yes · give the letter	Sí · dar la letra	有·交出字母
+No · I don’t have it	No · no la tengo	没有
+Awaiting review	Pendiente de revisión	等待审核
+Review submission	Revisar envío	审核提交
+Optional comment	Comentario opcional	评语（可选）
+Approve	Aprobar	通过
+Request correction	Pedir corrección	要求修改
+Waiting for your Yes or No about {0}	Esperando tu respuesta sobre {0}	等你回答是否有{0}
+Waiting for you to review its submission	Esperando tu revisión	等你审核
+Choosing a letter to ask for	Eligiendo una letra	正在选择字母
+Practicing {0}	Practicando {0}	正在练习{0}
+Recording {0} · target {1} ({2}/{3})	Grabando {0} · objetivo {1} ({2}/{3})	正在录制{0}·目标{1}（{2}/{3}）
+Submitting {0} · target {1} ({2}/{3})	Enviando {0} · objetivo {1} ({2}/{3})	正在提交{0}·目标{1}（{2}/{3}）
+Choosing a lost letter to practice	Eligiendo una letra para practicar	正在选练习字母
+Building a word in the book	Formando una palabra	正在拼词
+Writing a sentence in the book	Escribiendo una oración	正在造句
+Writing its story	Escribiendo un cuento	正在写故事
+Passing the crafting turn	Pasando turno	跳过回合
+Getting ready	Preparando	准备中
+COMPUTER'S TURN	TURNO DE LA MÁQUINA	电脑回合
+COMPUTER'S LAST MOVE	ÚLTIMA JUGADA DE LA MÁQUINA	电脑上一步
+Emotes	Emoticonos	表情
+Nice move	¡Bien jugado!	好棋！
+Love it	¡Me encanta!	喜欢！
+Surprised	¡Vaya!	惊讶！
+Cheering	¡Ánimo!	加油！
+Thinking	Pensando	思考中
+Wait before sending another emote.	Espera antes de enviar otro.	请稍后再发表情。
+Reconnecting...	Reconectando…	正在重连…
+Opponent disconnected · {0}s	Rival desconectado · {0}s	对手断线·{0}秒
+Pronunciation review	Revisar pronunciación	发音审核
+Word practice	Práctica de palabras	单词练习
+Phonics Wheel	Rueda de sonidos	发音转盘
+Offline speech check	Evaluación local	本地评分
+Opponent reviews your recording	Tu rival revisa la grabación	对手审核录音
+Last attempt: {0}	Último intento · {0}	上次尝试·{0}
+Waiting for your opponent to review	Esperando revisión del rival	等待对手审核
+Listen to the computer’s attempt.	Escucha a la máquina.	听电脑发音。
+Listening to the other player…	Escuchando al rival…	正在听对手发音…
+Skip with penalty	Saltar con penalización	接受惩罚并跳过
+Record	Grabar	录音
+Stop	Parar	停止
+Re-record	Volver a grabar	重新录音
+Submit	Enviar	提交
+Mouth shape	Posición de la boca	口型
+Step {0} of {1} · listen, then repeat	Paso {0} de {1} · escucha y repite	第{0}步，共{1}步·听后跟读
+One recording for all five vowels	Una grabación para las cinco vocales	一次录五个元音
+Say the whole word	Di la palabra completa	说完整的单词
+Retries: {0}	Reintentos · {0}	重试次数·{0}
+Downloading this recording…	Descargando grabación…	正在下载录音…
+This recording could not be played.	No se pudo reproducir la grabación.	无法播放录音。
+Play recording	Reproducir grabación	播放录音
+Too quiet	Volumen bajo	音量过低
+Wrong vowel	Vocal incorrecta	元音不对
+Unclear	Poco claro	不清楚
+Reason: {0}	Motivo · {0}	原因·{0}
+Correct	Correcto	正确
+Wrong	Incorrecto	错误
+Play the entire recording to unlock review.	Escucha la grabación completa.	听完整段录音。
+Choose Correct or Wrong.	Elige correcto o incorrecto.	选择正确或错误。
+Vowel as in {0}	Vocal como en {0}	元音示例·{0}
+Listen, then say the word once.	Escucha y di la palabra una vez.	听后说一次单词。
+Record for a little longer.	Graba un poco más.	请录得久一点。
+Example unavailable.	Ejemplo no disponible	暂无示范
+Local example voice unavailable.	Voz local no disponible	本地语音不可用
+Whole-word examples are unavailable on this platform.	Ejemplos de palabras no disponibles	暂无单词示范
+Words	Palabras	单词
+Sentences	Oraciones	句子
+Story	Cuento	故事
+WORDS	PALABRAS	单词
+SENTENCES	ORACIONES	句子
+STORY	CUENTO	故事
+Teacher owl	Búho profesor	猫头鹰老师
+Teacher owl · All clear	Búho profesor · Todo bien	猫头鹰老师·全部通过
+Your writing passed the local checks.	Tu texto pasó la revisión.	文字审核通过。
+Fix it	Corregir	修改
+Craft a word	Forma una palabra	拼一个词
+Won	Ganadas	赢得
+Lost	Perdidas	失去
+Type a word	Escribe una palabra	输入单词
+Clear	Borrar	清空
+Undo	Deshacer	撤销
+Saved in your book	Guardado en tu libro	已保存到书中
+Waiting for opponent to review…	Esperando al rival…	等待对手审核…
+Choose a letter from the tray.	Elige una letra de la bandeja.	从字母栏选一个字母。
+That tile is unavailable.	Ficha no disponible	这张牌不可用
+{0} letters · {1}	{0} letras · {1}	{0}个字母·{1}
+Lost-letter practice · record the word	Practica letras perdidas	练习失去的字母
+One tile per letter	Una ficha por letra	每个字母一张牌
+{0} words · {1} sentences	{0} palabras · {1} oraciones	{0}个单词·{1}个句子
+Weave a story	Crea un cuento	创作故事
+Compose a sentence	Escribe una oración	造句
+Write three sentences…	Escribe tres oraciones…	写三句话…
+Use a saved word…	Usa una palabra guardada…	使用已保存的词…
+Submit story	Enviar cuento	提交故事
+Submit sentence	Enviar oración	提交句子
+Saved words	Palabras guardadas	已保存单词
+Saved story	Cuento guardado	已保存故事
+Saved sentences	Oraciones guardadas	已保存句子
+VICTORY	VICTORIA	胜利
+MATCH COMPLETE	PARTIDA TERMINADA	对局结束
+GOOD EFFORT	¡BUEN INTENTO!	继续加油！
+Skip	Saltar	跳过
+Winning Zone x{0}	Zona ganadora ×{0}	获胜区×{0}
+Penalty Zone x{0}	Zona de práctica ×{0}	练习区×{0}
+Again!	¡Otra vez!	再来！
+{0} · {1}/5 stars	{0} · {1}/5 estrellas	{0}·{1}/5星
+Choose microphone	Elegir micrófono	选择麦克风
+Profile	Perfil	个人资料
+Display name	Nombre	昵称
+Choose an avatar	Elige tu avatar	选择头像
+Blue hood	Capucha azul	蓝色兜帽
+Crimson hood	Capucha roja	红色兜帽
+Golden book	Libro dorado	金色书本
+Selected avatar: {0}	Avatar · {0}	头像·{0}
+Save profile	Guardar perfil	保存资料
+Profile saved.	Perfil guardado	资料已保存
+Your progress	Tu progreso	你的进度
+Games: {0} · Wins: {1} · Letters mastered: {2}	Partidas {0} · Victorias {1} · Letras dominadas {2}	对局{0}·胜利{1}·掌握字母{2}
+Words built: {0} · Best story score: {1}	Palabras {0} · Mejor cuento {1}	单词{0}·最佳故事{1}
+Match summary	Resumen	对局总结
+Learning report	Informe de aprendizaje	学习报告
+Letters to practice	Letras por practicar	待练习字母
+Words learned	Palabras aprendidas	已学单词
+Grammar mistakes by type	Errores gramaticales por tipo	语法错误分类
+Letters mastered: {0}	Letras dominadas · {0}	已掌握字母·{0}
+No grammar mistakes recorded.	Sin errores gramaticales	暂无语法错误
+Grammar report unavailable on this server.	Informe no disponible	暂无语法报告
+Spelling	Ortografía	拼写
+Verb tense	Tiempo verbal	动词时态
+Subject–verb agreement	Concordancia verbal	主谓一致
+Articles	Artículos	冠词
+Capitalization	Mayúsculas	大小写
+Punctuation	Puntuación	标点
+Repeated words	Palabras repetidas	重复用词
+Sentence fragments	Oraciones incompletas	句子不完整
+Sentence structure	Estructura de la oración	句子结构
+Checking microphone permission…	Comprobando permisos…	正在检查麦克风权限…
+Starting microphone… Wait for Speak now.	Iniciando micrófono…	正在启动麦克风…
+Microphone could not start. Check the device in Settings.	No se pudo iniciar el micrófono.	麦克风启动失败。
+That take was too short. Wait for Speak now, then try again.	Grabación demasiado corta.	录音太短。
+Could not read the microphone. Choose a device in Settings and retry.	No se pudo leer la grabación.	无法读取录音。
+Microphone did not return audio. Try again.	El micrófono no respondió.	麦克风无响应。
+Recording ready. Play it back or submit it.	Grabación lista. Escúchala.	录音已就绪，请试听。
+Speak now	Habla ahora	现在说话
+Submitting recording…	Enviando grabación…	正在提交录音…
+Couldn’t submit. Your take is saved. Try Submit recording again.	No se pudo enviar. Inténtalo de nuevo.	提交失败，请重试。
+Stop & submit	Parar y enviar	停止并提交
+Submit recording	Enviar grabación	提交录音
+Stop to preview	Parar y escuchar	停止并试听
+Play my recording	Escuchar mi grabación	播放我的录音
+Listen to the example.	Escucha el ejemplo.	听示范。
+When you’re ready, tap Record.	Cuando quieras, pulsa Grabar.	准备好后点击录音。
+The recording was too quiet. Check the microphone level, then try again.	Volumen bajo. Revisa el micrófono y repite.	声音太小，请检查麦克风后重试。
+Lost letters cleared	Práctica completada	字母练习完成
+Story pending	Cuento pendiente	故事待完成
+Quick match rules	Reglas rápidas	快速规则
+Your book turn	Tu turno de libro	你的书本回合
+Write in the book	Escribir en el libro	在书中写作
+Practice one lost letter · +2 after five sounds	Practica una letra · hasta +2	练习一个字母·最多加2分
+Pass · 0 points	Pasar · 0 puntos	跳过·0分
+They are choosing a letter. You go next.	El rival elige una letra. Después te toca.	对手正在选字母，接下来轮到你。
+They can write, practice, or pass. You go next.	El rival puede escribir, practicar o pasar.	对手可写作、练习或跳过。
+All turns played. The higher score wins. Equal scores draw.	Fin de los turnos. Gana quien tenga más puntos.	回合结束，得分高者获胜。
+Letters · Turn {0}/{1}	Letras · Turno {0}/{1}	字母·回合{0}/{1}
+Book · Turn {0}/{1}	Libro · Turno {0}/{1}	书本·回合{0}/{1}
+Your letters · Won {0} · Lost {1}	Ganadas {0} · Perdidas {1}	赢得{0}·失去{1}
+High score wins when turns run out.	Al terminar gana la puntuación más alta.	回合用尽后得分高者获胜。
+Every ask passes the turn.	Cada pregunta cambia el turno.	每次提问后交换回合。
+Win checklist	Para ganar	获胜条件
+Answer Yes/No	Responde sí o no	回答有或没有
+Choose one letter	Elige una letra	选择字母
+Choose a letter your opponent might have.	Elige una letra para pedírsela al rival.	选一个字母向对手提问。
+{0} · won {1} · +1	{0} ganó {1} · +1	{0}赢得{1}·+1
+{0} · cleared {1} · +{2}	{0} completó {1} · +{2}	{0}完成{1}·+{2}
+{0} · practice word · +{1}	{0} practicó una palabra · +{1}	{0}练习单词·+{1}
+{0} · saved a word · +{1}	{0} guardó una palabra · +{1}	{0}保存单词·+{1}
+{0} · saved a sentence · +{1}	{0} guardó una oración · +{1}	{0}保存句子·+{1}
+{0} · saved a story · +{1}	{0} guardó un cuento · +{1}	{0}保存故事·+{1}
+{0} · ended practice · +0	{0} terminó la práctica · +0	{0}结束练习·+0
+{0} · submission declined · +0	{0} · envío rechazado · +0	{0}·提交未通过·+0
+{0} · passed · +0	{0} pasó · +0	{0}跳过·+0
+{0} · time ran out · +0	{0} sin tiempo · +0	{0}超时·+0
+Clear this letter for +2. Two tries per sound.	Practica esta letra para ganar +2.	完成字母练习可加2分。
+Say the practice word for +4. Two tries.	Di la palabra para ganar +4.	说出练习词可加4分。
+End practice · 0 points	Terminar práctica · 0 puntos	结束练习·0分
+Words · +4	Palabras · +4	单词·+4
+Sentences · +8	Oraciones · +8	句子·+8
+Story · +16	Cuento · +16	故事·+16
+Practice words	Palabras de práctica	练习词
+Take turns. Each player has five letter turns, then three book turns. Each hand has four cards.	Jugad por turnos con cuatro cartas cada uno.	每人四张牌，轮流进行。
+Build from won letters: a written word earns +4, a sentence using it earns +8, and a three-sentence story earns +16.	Usa letras ganadas. Palabra +4, oración +8, cuento +16.	用赢得的字母拼词加4分，造句加8分，故事加16分。
+Practice words stay in practice. Use a saved sentence from the winning side of your book in your story.	Las palabras de práctica no van al cuento.	练习词不用于故事。
+Choose one book move or pass. The owl checks spelling, grammar, and tense as you write.	Elige una acción del libro o pasa.	选择一个书本操作或跳过。
+Win early with an accepted story and no lost letters left. After all turns, the higher score wins. Equal scores draw.	Gana con el cuento aprobado y la práctica completa.	故事通过且完成练习即可提前获胜。
+The opponent had B. You won B and got +1. Now it is their turn. Check your hand for C.	Ganaste B y sumaste 1. Ahora comprueba si tienes C.	赢得B加1分。现在看看有没有C。
+You cleared the lost letter. Submit the story to win. In a real game, points decide if all turns are used.	Práctica completada. Entrega el cuento.	练习完成，请提交故事。
+Write with won letters, practice a lost one, or pass.	Escribe con las letras ganadas.	用赢得的字母写作。
+Your won letters: {0}	Letras ganadas · {0}	赢得的字母·{0}
+Clear remaining lost letters to win early.	Practica las letras restantes.	完成剩余字母练习。
+Accepted story + no lost letters wins early.	Cuento aceptado y práctica completa	故事通过并完成练习
+Your turn · choose A–Z	Tu turno · elige A–Z	你的回合·选择A到Z
+Match a card for +1. Miss? Say five sounds, then pass the turn.	Acierto +1. Si fallas, escucha y repite.	猜中加1分，猜错听后跟读。
+{0} · missed {1} · pronounce now	{0} falló {1} · a practicar	{0}没猜中{1}·请练习
+Check your four cards. Your reply is part of the computer’s turn.	Revisa tus cuatro cartas antes de responder.	回答前先看四张手牌。
+The computer missed {0}. Listen to its five sounds.	La máquina falló con {0}. Escucha su práctica.	电脑没猜中{0}，听听它的发音。
+Your turn · pronounce the lost letter	Tu turno · practica la letra perdida	你的回合·练习失去的字母
+Opponent’s turn · pronunciation	Turno del rival · pronunciación	对手回合·发音
+Lost letter: {0}	Letra perdida · {0}	失去的字母·{0}
+Sound {0} of {1}	Sonido {0} de {1}	第{0}个音，共{1}个
+Finish all five sounds to earn +2 and hand over the turn.	Completa los sonidos y pasa el turno.	完成发音练习后交换回合。
+The turn passes after the last sound.	Después de practicar cambia el turno.	练习后交换回合。
+Finish the five sounds to hand over your turn.	Termina los sonidos para pasar el turno.	完成发音练习后交换回合。
+Interface language	Idioma de interfaz	界面语言
+Letters, examples, and writing stay in English.	El contenido sigue en el idioma de estudio.	学习内容保持目标语言。
+A miss starts pronunciation right away. Listen and repeat each sound before the turn passes.	Si fallas, practica la pronunciación.	猜错后开始发音练习。
+Choose any letter A–Z. If they have it, you collect it and earn +1. If they don’t, pronounce it on this turn.	Elige de A a Z. Si aciertas, ganas +1.	选择一个字母，猜中加1分。
+Finish five sounds after a miss (+2), then pass the turn. In the book you can build and say a practice word (+4).	Completa la práctica para pasar el turno.	完成练习后交换回合。
+Listen to the recording, then approve it or ask for another try.	Escucha y aprueba o pide otro intento.	听录音后通过或要求重试。
+The other player is practicing the sound.	El rival practica el sonido.	对手正在练习发音。
+That vowel sounded different. Listen and repeat {0}.	Escucha y repite {0}.	听后跟读{0}。
+Try this sound again: {0}.	Prueba otra vez con {0}.	再试一次{0}。
+Listen, then repeat {0}.	Escucha y repite {0}.	听后跟读{0}。
+26 cards · one A–Z	26 cartas · A–Z una vez	26张·一套字母
+52 cards · two A–Z sets	52 cartas · dos juegos A–Z	52张·两套字母
+Deck: {0} cards	Mazo · {0} cartas	牌堆·{0}张
+Draw a replacement	Roba otra carta	补一张牌
+Waiting for the replacement	Esperando otra carta	等待补牌
+You gave away a card. Tap the marked draw pile to refill your hand.	Entregaste una carta. Roba otra del mazo.	你交出了一张牌，请从牌堆补牌。
+The computer gave you the letter. Watch it draw a card from the pile.	La máquina te dio una carta y roba otra.	电脑给你一张牌后补牌。
+The other player gave you the letter. They draw a replacement next.	El rival te dio una carta y roba otra.	对手给你一张牌后补牌。
+{0} cards left in the pile	Quedan {0} cartas	牌堆剩余{0}张
+Draw card ↓	Robar carta ↓	抽牌↓
+Your draw	Te toca robar	你来抽牌
+They draw	Roba el rival	对手抽牌
+Drawing a card from the pile	Robando del mazo	正在抽牌
+Computer drew a replacement card.	La máquina robó otra carta.	电脑已补牌。
+Replacement card drawn.	Carta repuesta	已补牌
+The player who gave the card draws next.	Quien entrega una carta roba otra.	交出牌的一方补牌。
+When you give away a card, draw a replacement from the pile. In the book, choose one move or pass.	Al dar una carta, roba otra. En el libro elige una acción o pasa.	交牌后补牌。书本回合选择一个操作或跳过。
+Record only “{0}”.	Graba solo «{0}».	只录制“{0}”。
+Listen for “{0}”.	Escucha «{0}».	请听“{0}”。
+Finish all five examples to earn +2 and pass the turn.	Termina los ejemplos para pasar el turno.	完成示例后交换回合。
+Listen to the sound and example, then say only “{0}”.	Escucha y di solo «{0}».	听完只说“{0}”。
+Try this word again: {0}.	Repite «{0}».	再说一次“{0}”。
+Example word: {0}	Ejemplo · {0}	例词·{0}
+Different word	Otra palabra	其他单词
+Computer says {0}, then “{1}”.	La máquina dice {0} y luego «{1}».	电脑先说{0}，再说“{1}”。
+No clear speech. Check your mic and say the word once.	No se oye bien. Revisa el micrófono.	语音不清，请检查麦克风。
+Sound distorted. Move a little farther from the mic.	Sonido distorsionado. Aléjate un poco.	声音失真，请离远一点。
+Practice later · no grade	Practicar después · sin nota	稍后练习·不评分
+{0} · saved for practice · no grade	{0} · para practicar · sin nota	{0}·留待练习·不评分
+Listen again: {0}.	Escucha otra vez · {0}	再听一次·{0}
+My learning notes	Mis apuntes	学习笔记
+Hint points {0} · Pages {1}/3	Pistas {0} · Páginas {1}/3	提示点数{0}·页码{1}/3
+1 score = 1 hint point. Unlocks last this match. Your score stays.	1 punto por pista	每个提示消耗1分
+Unlock clue · 1 point	Pista · 1 punto	解锁提示·1分
+Reveal spelling · 2 points	Revelar letras · 2 puntos	显示拼写·2分
+Keep playing to earn points.	Sigue jugando para ganar puntos.	继续游戏来得分。
+Find a word with {0} letters.	Busca una palabra de {0} letras.	找一个有{0}个字母的词。
+Starts with {0} · {1} letters	Empieza por {0} · {1} letras	以{0}开头·{1}个字母
+An animal	Un animal	一种动物
+It says meow.	Dice miau.	它喵喵叫。
+It barks.	Ladra.	它汪汪叫。
+Look up outdoors.	Mira al cielo.	抬头看天空。
+It lights the day.	Ilumina el día.	它照亮白天。
+Look around the library.	Busca en la biblioteca.	看看图书馆里。
+It has pages and a cover.	Tiene páginas y cubierta.	它有书页和封面。
+A library friend	Un amigo de la biblioteca	图书馆的朋友
+A bird that hoots.	Un ave que ulula.	一种夜里咕咕叫的鸟。
+On the desk	En el escritorio	在书桌上
+You write with it.	Sirve para escribir.	用它写字。
+Liquid in a pen.	Líquido de la pluma.	笔里的液体。
+Look inside a book.	Busca dentro del libro.	看看书里。
+Turn it to read more.	Pásala para seguir leyendo.	翻过去继续阅读。
+Open the book · a word is ready!	¡Abre el libro! Ya hay una palabra.	打开书本，可以拼词了！
+Word ready for the book round!	¡Ya puedes formar una palabra en la ronda del libro!	到书本回合就能拼词了！
+Use a saved word in a sentence.	Usa una palabra guardada en una oración.	用已保存的词造句。
+Use your sentence in a story.	Usa tu oración en un cuento.	用你的句子写故事。
+Collect more won letters.	Gana más letras.	赢得更多字母。
+Ask Gemini	Preguntar a Gemini	询问Gemini
+Send sentence	Enviar oración	发送句子
+Send this sentence to Google? Free-tier text may be used for training. Avoid personal details.	¿Enviar la oración a Gemini?	把句子发送给Gemini吗？
+Teacher unavailable. Local checks still work.	Profesor no disponible.	老师暂不可用。
+Cards	Cartas	卡牌
+Vowel boost: {0}	Más vocales · {0}	增加元音·{0}
+52 cards · vowel boost	52 cartas · más vocales	52张·增加元音
+52 cards: AEIOU ×3, JQVXZ ×1, all others ×2.	52 cartas con tres copias de cada vocal	52张牌，每个元音三张
+Host settings apply to new rooms. Book turns always alternate.	Los ajustes se aplican a nuevas salas. Turnos alternos en el libro.	设置适用于新房间。书本回合轮流进行。
+A hit keeps the turn. Share 10 asks, then alternate for 6 book turns.	Si aciertas, sigues. Hay 10 preguntas y hasta 12 turnos de libro.	猜中继续。共10次提问和最多12个书本回合。
+A hit keeps the turn.	Si aciertas, sigues.	猜中可继续。
+Daily streak: {0}	Racha diaria · {0}	连续学习·{0}天
+Listen and pick the example word. In a match, record just that word for each of the five sounds.	Escucha y elige la palabra.	听后选词。
+Listen again and choose the matching word.	Escucha de nuevo y elige la palabra.	再听一遍，选出单词。
+Tab or arrows to move. Enter to select. F2 opens rules.	Tab o flechas para moverte. Intro para elegir.	用Tab或方向键移动，回车选择。
+They are choosing a letter. A hit keeps their turn.	El rival elige. Si acierta, sigue.	对手正在选择，猜中可继续。
+Enter the 8-character room code (0–9, A–F).	Introduce el código de 8 caracteres.	输入8位房间码。
+Record five example words after a miss (+2). Your turn ends. Build and record a practice word in the book (+4).	Graba los ejemplos uno a uno.	逐个录制例词。
+Match a card for +1. Miss? Record five example words for +2.	Acierto +1. Si fallas, practica.	猜中加1分，猜错后练习。
+Word order	Orden de palabras	词序
+Incomplete sentences	Oraciones incompletas	不完整的句子
+Meaning checks	Significado	语义检查
+Learn	Aprender	学习
+Learning language	Idioma de aprendizaje	学习语言
+Put the tiles in order	Ordena las fichas	按顺序排列卡牌
+Change the learning language before a match.	Cambia el idioma antes de jugar.	请在对局前更换学习语言。
+Each won card unlocks five words. Put the tiles in order. Practice stays separate.	Cada carta ganada desbloquea palabras.	赢牌解锁单词。
+Ask for any card. A match wins +1. Otherwise record the five examples.	Pide una carta. Si aciertas, ganas +1.	索要任意牌，猜中加1分。
+Check the order and try again.	Revisa el orden e inténtalo otra vez.	检查顺序再试一次。
+Save a won word first.	Guarda primero una palabra ganada.	请先保存一个获胜词。
+Save a sentence first.	Guarda una oración primero.	请先保存一句话。
+No more words from won cards. Try practice or pass.	No quedan palabras con estas letras.	这些字母暂时拼不出新词。
+No practice words available.	No hay palabras para practicar.	暂无练习词。
+Hint	Pista	提示
+Update the room server to play this language.	Actualiza el servidor de la sala.	请更新房间服务器。
+Choose the sentence with your word.	Elige la oración con tu palabra.	选择含有你的单词的句子。
+Find the story with your sentence.	Busca el cuento con tu oración.	找到包含你的句子的故事。
+1 / 2 · Sound	1 / 2 · Sonido	1/2·发音
+2 / 2 · Word	2 / 2 · Palabra	2/2·单词
+Next word · {0}	Siguiente palabra · {0}	下一个词·{0}
+Finish this word to pass the turn.	Termina la palabra y pasa el turno.	完成单词后交换回合。
+Listen first. Record just the part shown.	Escucha primero. Graba lo indicado.	先听，再按提示录音。
+Estimated sound match	Estimación de pronunciación	发音匹配估计
+Stop & rate	Parar y evaluar	停止并评分
+Next · word	Siguiente palabra	下一个词
+Finish practice	Terminar práctica	完成练习
+Send for review	Enviar a revisión	提交审核
+Recording received. Comparing sounds…	Comparando sonidos…	正在比较发音…
+Could not compare this take. Retry or practice later.	No se pudo comparar.	无法比较录音。
+Great match!	¡Muy buena pronunciación!	发音很棒！
+Close! Listen again if you like.	¡Casi! Escucha otra vez.	很接近！再听听。
+Try the vowel again or continue.	Prueba otra vez la vocal o continúa.	再试一次元音或继续。
+I heard audio but could not confirm the sound.	No se pudo reconocer el sonido.	无法确认发音。
+Listen back, retry or continue.	Escucha, repite o continúa.	回听、重试或继续。
+Retry or continue without mastery credit.	Repite o sigue sin marcar como aprendido.	重试或继续，本次不计入掌握。
+Retry or send it to your opponent.	Repite o envía al rival.	重试或发送给对手。
+Microphone is picking up audio.	Se detecta sonido.	已检测到声音。
+Very low input. Check your microphone in Settings.	Volumen muy bajo. Revisa el micrófono.	音量太低，请检查麦克风。
+Retry or practice later.	Repite o practica después.	重试或稍后练习。
+Match a card for +1. Miss? Listen and repeat for up to +2.	Acierto +1. Si fallas, escucha y practica.	猜中加1分，猜错听示范并练习。
+Practice one lost letter · up to +2	Practica una letra · hasta +2	练习一个字母·最多加2分
+The computer missed {0}. Listen to its practice.	La máquina falló con {0}. Escucha su práctica.	电脑没猜中{0}，听听它的发音。
+Listen and choose. In a match, record the sound first when shown, then the word separately.	Escucha y elige.	听后选择。
+After a miss, repeat the sound if shown, then the word. Retry or continue. Up to +2 for a match.	Si fallas, repite el ejemplo.	猜错后跟读示范。
+Ask for any card. A match wins +1. Otherwise repeat the example.	Pide una carta. Acierto +1. Si fallas, graba el sonido.	索要任意牌。猜中加1分，猜错录音。
+Say the sound “{0}”.	Di el sonido «{0}».	发出“{0}”的音。
+Mandarin Chinese	Chino mandarín	普通话
+Spanish	Español	西班牙语
+Choose learning language · {0}	Idioma de aprendizaje · {0}	学习语言·{0}
+What do you want to learn?	¿Qué idioma quieres aprender?	你想学哪种语言？
+This changes the cards, pronunciation and book.	Cambiarán las cartas, la pronunciación y el libro.	这会改变卡牌、发音和书本内容。
+Selected	Seleccionado	已选择
+Choose	Elegir	选择
+Menu language is under Settings · Display.	Idioma de los menús en Ajustes · Pantalla.	在设置的显示页面更换界面语言。
+Language & cards	Idioma y cartas	语言与卡牌
+Change the learning language from the main menu.	Cambia el idioma de aprendizaje en el menú principal.	在主菜单更换学习语言。
+Turn your saved sentence into a story.	Convierte tu oración en un cuento.	把保存的句子写成故事。
+Build a sentence with {0}.	Escribe una oración con {0}.	用{0}造句。
+No new word yet. Try practice or pass.	Sin palabras nuevas. Practica o pasa.	暂无新词，练习或跳过。
+Word ready · {0}	Palabra lista · {0}	可以拼词了·{0}
+Open book · Write a story	Abrir libro · Escribir cuento	打开书本·写故事
+Open book · Make a sentence	Abrir libro · Escribir oración	打开书本·造句
+Open book · Build a word	Abrir libro · Formar palabra	打开书本·拼词
+Word unlocked! Open the book after the letter round.	¡Palabra desbloqueada! Abre el libro tras la ronda de letras.	已解锁单词！字母回合后请打开书本。
+Open the book after the letter round.	Abre el libro tras la ronda de letras.	字母回合后打开书本。
+Offline AI · Good sound match!	Evaluación local · ¡Muy bien!	本地评分·发音很棒！
+Offline AI · Close. Try matching the example.	Evaluación local · ¡Casi!	本地评分·很接近！
+Offline AI · Listen and compare the sounds.	Evaluación local · Escucha y compara.	本地评分·请听并比较。
+I heard a different word. Listen and compare.	Oí otra palabra. Escucha y compara.	听到的是另一个词，请对比。
+Uncertain match. Retry or continue ungraded.	Resultado incierto. Repite o sigue sin nota.	无法确认，可重试或不评分继续。
+Winning letters · write only	Letras ganadas · solo escritura	赢得的字母·只写不录
+Lost letters · build and record	Letras perdidas · forma y graba	失去的字母·拼词并录音
+Build winning word · {0} saved	Formar palabra ganada · {0} guardadas	拼获胜词·已保存{0}个
+Build lost word · {0} recorded	Formar palabra perdida · {0} grabadas	拼练习词·已录制{0}个
+Record this word	Grabar esta palabra	录制这个词
+Build and record a lost word first.	Primero forma y graba una palabra perdida.	先用失去的字母拼词并录音。
+Save a winning word to unlock sentences.	Guarda una palabra ganada para desbloquear oraciones.	保存获胜词来解锁造句。
+Build another word or write a sentence with one saved word.	Forma otra palabra o escribe una oración.	再拼一个词或写一句话。
+Write your story or keep building words.	Escribe el cuento o sigue formando palabras.	写故事或继续拼词。
+New word hint · {0}	Pista de palabra · {0}	新词提示·{0}
+Lost word saved · {0}	Palabra de práctica guardada · {0}	练习词已保存·{0}
+Word saved · {0}	Palabra guardada · {0}	已保存单词·{0}
+Record the sound only	Graba solo el sonido	只录发音
+Listen only · {0}	Solo escucha · {0}	只听·{0}
+Choose any saved winning word for your sentence.	Elige cualquier palabra ganada para tu oración.	任选一个获胜词造句。
+Keep winning letters.	Sigue ganando letras.	继续赢取字母。
+Sentence saved. Story is unlocked.	Oración guardada. Cuento desbloqueado.	句子已保存，故事已解锁。
+No new word from these tiles yet.	Estas fichas aún no forman otra palabra.	这些牌暂时拼不出新词。
+Meaning · {0}	Significado · {0}	意思·{0}
+Reuse tiles in a new word. A repeated letter needs two cards.	Reutiliza las fichas en cada palabra nueva.	每个新词可重复使用这些牌。
+Sentence · use one winning word	Oración · usa una palabra ganada	句子·使用一个获胜词
+Story · use one winning word	Cuento · usa una palabra ganada	故事·使用一个获胜词
+Use won tiles for writing. Build and record lost words separately.	Escribe con las ganadas y graba las perdidas por separado.	用赢得的牌写作，用失去的牌另行拼词录音。
+Include one saved winning word.	Incluye una palabra ganada.	包含一个已保存的获胜词。
+Use your own tiles to make a new word from this course.	Forma palabras con tus fichas.	用自己的牌拼词。
+Take turns. Share ten asks and up to twelve book turns. Each hand has four cards.	Alterna turnos. Hay diez preguntas y hasta doce turnos de libro. Cada jugador tiene cuatro cartas.	轮流进行，共10次提问和最多12个书本回合。每人四张牌。
+After a miss, record just the sound. Listen to the example. Build and record your own lost words later.	Si fallas, graba el sonido. Luego forma palabras de práctica.	猜错后录发音，稍后再拼练习词。
+A hit keeps the turn. Share 10 asks, then alternate for up to 12 book turns.	Si aciertas sigues. En el libro se alternan los turnos.	猜中可继续，书本回合轮流进行。
+Your friend is playing. Practice here for free.	Tu amigo está jugando.	朋友正在游戏。
+Prepare my next move	Preparar mi próxima jugada	准备下一步
+What does this mean?	¿Qué significa?	这是什么意思？
+Practice only · no points	Solo práctica · sin puntos	仅练习·不计分
+Try another meaning.	Prueba otro significado.	试试其他意思。
+Correct! Next word	¡Correcto! Siguiente palabra	正确！下一个词
+Private draft · submit on your turn	Borrador privado · envía en tu turno	私人草稿·等你的回合再提交
+Your turn! Review and submit your draft.	¡Tu turno! Revisa y envía el borrador.	轮到你了！检查并提交草稿。
+Next clue	Otra pista	下一条提示
+Hint once for the next tile, twice for spelling. Build it yourself.	Pide una pista para la siguiente ficha.	使用提示查看下一张牌。
+Next tile · {0}   ({1}/{2})	Siguiente ficha · {0} ({1}/{2})	下一张牌·{0}（{1}/{2}）
+Match! Read it aloud to yourself · {0}	¡Bien! Lee en voz alta · {0}	正确！请大声读出{0}
+Different start. Try Undo or make your own word.	El comienzo es distinto. Inténtalo otra vez.	开头不同，再试一次。
+Try the other tray or review a saved word.	Prueba otra bandeja o pasa.	试试另一个字母栏或跳过。
+Plan three sentences	Planifica tres oraciones	规划三句话
+Try a sentence frame	Prueba un modelo de oración	试用句型
+Who or what?	¿Quién o qué?	谁或什么？
+What happened next?	¿Qué pasó después?	然后发生了什么？
+How did it end?	¿Cómo terminó?	最后怎样了？
+Use one winning word anywhere in your story.	Usa una palabra ganada.	使用一个获胜词。
+Replace the blank with a saved winning word. You can also write your own sentence.	Rellena el espacio con tu palabra.	用你的词填空。
+Listen	Escuchar	听发音
+Hear the short sound, then record the whole word. Try each example.	Escucha el sonido y graba la palabra completa.	先听发音，再录制完整单词。
+After a miss, hear each sound and record its word. Build your own lost words later.	Si fallas, escucha cada sonido y graba la palabra. Luego crea tus propias palabras.	猜错后听每个音，录下对应的词。稍后再自己拼词。
+Ask for any letter. A match earns +1. A miss starts word practice.	Pide cualquier letra. Acierto +1. Si fallas, practica palabras.	索要任意字母。猜中加1分，猜错练习单词。
+Letter sound	Sonido de la letra	字母发音
+Listen to the sound	Escucha el sonido	听发音
+Listen to the word	Escucha la palabra	听单词
+Record the word	Graba la palabra	录制单词
+Record the sound	Graba el sonido	录制发音
+Word ready · tap for a hint	Palabra lista · toca para ver una pista	可以拼词了·点击查看提示
+My book · view letters	Mi libro · ver letras	我的书·查看字母
+Tap to open your book	Toca para abrir tu libro	点击打开书本
+Your turn · record the whole word	Tu turno · graba la palabra completa	你的回合·录下整个单词
+Automatic pronunciation scoring	Evaluación automática de pronunciación	自动发音评分
+Word {0} / {1} · Hear {2}	Palabra {0}/{1} · Escucha {2}	单词{0}/{1}·听{2}
+Word ready · tap your book	Palabra lista · toca el libro	可以拼词了·点击书本
+Computer says	La máquina dice	电脑说
+Example word	Ejemplo	例词
+Listen first. Record just the part shown.	Escucha y graba solo lo indicado.	先听，再按提示录音。
+Choose learning language	Elige el idioma de aprendizaje	选择学习语言
+Listen and choose. In a match, record just the sound. The word is a listening example.	Escucha y elige. Graba el sonido indicado.	听后选择，录制指定发音。
+Offline scoring	Evaluación local	本地评分
+Turn	Turno	回合
+You	Tú	你
+Opponent	Rival	对手
+My book	Mi libro	我的书
+Learning report	Informe de aprendizaje	学习报告
+Saved in your book	Guardado en tu libro	已保存到书中
+Tap the book for another word or a sentence	Toca el libro para formar otra palabra o una oración	点击书本拼新词或造句
+build a winning word	forma una palabra ganada	拼获胜词
+build and record a lost word	forma y graba una palabra perdida	拼练习词并录音
+After the letter round	Tras la ronda de letras	字母回合结束后
+Collect more letters	Consigue más letras	收集更多字母
+Language & meanings	Idioma y traducción	界面与翻译
+Listen for the first vowel. It can change in the word.	Escucha la primera vocal. Puede cambiar en la palabra.	注意第一个元音，它在单词中可能会变化。
+After R, long U sounds like oo without the y.	Tras R, la U larga suena como oo sin la y.	在R之后，长U读作oo，不带y音。
+C often sounds like S before E.	Antes de E, la C suele sonar como S.	C在E前常发S音。
+C often sounds like S before I.	Antes de I, la C suele sonar como S.	C在I前常发S音。
+G can sound like J before E, unlike get.	Antes de E, la G puede sonar como la J inglesa. Compárala con get.	G在E前有时读英语J的音，对比get。
+G stays hard in get, even before E.	En get, la G suena como en gato aunque va antes de E.	在get中，即使后面是E，G仍发硬音。
+G stays hard in gift, even before I.	En gift, la G suena como en gato aunque va antes de I.	在gift中，即使后面是I，G仍发硬音。
+Here G sounds like J and I says its name.	Aquí G suena como la J inglesa e I como su nombre en inglés.	这里G发英语J的音，I读字母名。
+In kung fu, U sounds like the oo in book.	En kung fu, U suena como oo en book.	这里的U像book中的oo。
+QU sounds like kw. Silent e makes O long.	QU suena como kw. La e muda alarga la O.	QU发kw音。末尾的e不发音，O读长音。
+QU works together as kw before the vowel.	QU suena como kw antes de la vocal.	QU在元音前一起发kw音。
+Silent e changes I to its long sound.	La e muda hace que la I sea larga.	末尾的e不发音，I读长音。
+Silent e gives U a yoo sound. The verb ends in z.	La e muda hace que U suene como yoo. El verbo termina en una z sonora.	末尾的e不发音，U读作yoo。动词以z音结尾。
+Silent e makes A say its name here.	La e muda hace que A suene como su nombre en inglés.	末尾的e不发音，A读字母名。
+The O in wonder sounds like short U in up.	En wonder, la O suena como la U corta de up.	wonder中的O像up中的短U音。
+The first A is short before the ng sound.	La primera A es corta antes del sonido ng.	第一个A在ng音前读短音。
+The first syllable ends in O, so O says its name.	La primera sílaba termina en O y se pronuncia como su nombre en inglés.	第一音节以O结尾，O读字母名。
+The first syllable ends in O. Listen for long O.	La primera sílaba termina en O. Oye la O larga.	第一音节以O结尾，注意长O音。
+The letters ea together make a long E here.	Aquí ea representa una E larga.	这里ea一起发长E音。
+The next consonant closes this syllable. Listen for short A.	La consonante cierra la sílaba. Escucha la A corta.	辅音使音节闭合。注意短A音。
+The next consonant closes this syllable. Listen for short E.	La consonante cierra la sílaba. Escucha la E corta.	辅音使音节闭合。注意短E音。
+The next consonant closes this syllable. Listen for short I.	La consonante cierra la sílaba. Escucha la I corta.	辅音使音节闭合。注意短I音。
+The next consonant closes this syllable. Listen for short O.	La consonante cierra la sílaba. Escucha la O corta.	辅音使音节闭合。注意短O音。
+The next consonant closes this syllable. Listen for short U.	La consonante cierra la sílaba. Escucha la U corta.	辅音使音节闭合。注意短U音。
+This borrowed word starts with the oo sound after Z.	En esta palabra prestada, tras la Z se oye oo.	这个外来词的Z后面是oo音。
+U belongs to QU. The two Es make one long sound.	U forma parte de QU. Las dos E hacen un sonido largo.	U和Q组合。两个E一起发长音。
+X sounds like ks here. Hear it after the vowel.	Aquí X suena como ks. Escúchala tras la vocal.	这里X在元音后发ks音。
+Close both lips, then open gently.	Cierra los labios y ábrelos suavemente.	双唇闭合后轻轻张开。
+Touch your lower lip with your upper teeth.	Toca el labio inferior con los dientes superiores.	上齿轻触下唇。
+Let the tongue tip touch the upper front teeth.	Toca los dientes superiores con la punta de la lengua.	舌尖轻触上门牙。
+Raise the back of the tongue for a deep q sound.	Eleva la parte posterior de la lengua para el sonido de la q.	抬起舌根，发出低沉的q音。
+Start in the middle of the throat. Stay relaxed.	Relaja la garganta y empieza desde el centro.	从喉咙中部发音，保持放松。
+Make a gentle sound at the top of your throat.	Produce un sonido suave en la parte alta de la garganta.	用喉咙上部轻轻发音。
+Raise the back of your tongue for a full sound.	Eleva la parte posterior de la lengua para un sonido pleno.	抬起舌根，使声音饱满。
+Keep your teeth close and let the air flow.	Acerca los dientes y deja pasar el aire.	牙齿靠近，让气流通过。
+Tap just behind the upper teeth with your tongue.	Toca brevemente detrás de los dientes superiores con la lengua.	舌尖轻弹上齿后方。
+Round your lips at the start.	Redondea los labios al empezar.	开始时双唇收圆。
+Round the lips slightly and let air out.	Redondea un poco los labios y deja salir el aire.	双唇略收圆，呼出气流。
+Touch just behind the upper teeth with your tongue.	Apoya la lengua justo detrás de los dientes superiores.	舌头轻触上齿后方。
+Word to record	Palabra para grabar	要录制的词
+Start	Empezar	开始
+Pronunciation	Pronunciación	发音
+long A	A larga	长A音
+long E	E larga	长E音
+long I	I larga	长I音
+long O	O larga	长O音
+long U	U larga	长U音
+long U after R	U larga tras R	R后的长U音
+Language	Idioma	语言
+Update the room server for full-word pronunciation.	Actualiza el servidor para practicar palabras completas.	请更新服务器以练习完整单词。
+Your turn	Tu turno	你的回合
+Update the room server for separate word collections.	Actualiza el servidor para separar las palabras ganadas y las de práctica.	请更新房间服务器。

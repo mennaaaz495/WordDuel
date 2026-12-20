@@ -1,0 +1,9 @@
+es|Hoy aprendí la palabra «@».|La escribí en mi cuaderno. Luego se la enseñé a mi amiga.
+es|Ayer leí la palabra «@».|No sabía qué significaba. Mi hermana me lo explicó.
+es|Hoy practico la palabra «@».|Primero la escucho. Después la digo en voz alta.
+ar|تعلمت اليوم كلمة «@».|كتبتها في دفتري. ثم علمتها لصديقي.
+ar|قرأت أمس كلمة «@».|لم أعرف معناها. فشرحتها لي أختي.
+ar|أتدرب اليوم على كلمة «@».|أستمع إليها أولا. ثم أنطقها بصوت واضح.
+zh|今天 我 学会了 “@” 这个词。|我把它写在本子上。后来我给朋友看。
+zh|昨天 我 读到了 “@” 这个词。|我不懂它的意思。姐姐给我解释了。
+zh|今天 我 练习 “@” 这个词。|我先听一遍。然后大声读出来。

@@ -1,0 +1,622 @@
+Settings	الإعدادات
+Audio	الصوت
+Display	الشاشة
+Game & Online	اللعبة والاتصال
+Master	الصوت العام
+Music	الموسيقى
+SFX	المؤثرات
+Voice	الأصوات
+UI	صوت الواجهة
+English	الإنجليزية
+Arabic	العربية
+Language: English	اللغة: الإنجليزية
+Back	رجوع
+Return to game	العودة للعبة
+Return to menu	العودة للقائمة
+Return to lobby	العودة لغرفة الانتظار
+Replay tutorial	إعادة التدريب
+Quality: {0}	الجودة: {0}
+Reduce motion: {0}	تقليل الحركة: {0}
+Camera shake: {0}	اهتزاز الكاميرا: {0}
+Subtitles: {0}	الترجمة والتعليقات الصوتية: {0}
+Color-blind palette: {0}	ألوان مناسبة لعمى الألوان: {0}
+UI scale	حجم الواجهة
+Text size	حجم النص
+Low	منخفضة
+Medium	متوسطة
+High	عالية
+On	تشغيل
+Off	إيقاف
+Microphone: {0}	الميكروفون: {0}
+System default	الجهاز الافتراضي
+Test microphone	اختبار الميكروفون
+Stop test	إيقاف الاختبار
+Mic level	مستوى الصوت
+Test stopped.	تم إيقاف الاختبار.
+Speak to test the level.	اتكلمي لمشاهدة مستوى الصوت.
+Microphone permission is off.	إذن الميكروفون مغلق.
+No microphone found.	لم يتم العثور على ميكروفون.
+Microphone unavailable.	الميكروفون غير متاح.
+No microphone found. Connect one or skip this challenge.	لا يوجد ميكروفون. وصّلي جهازًا أو تخطّي التحدي.
+No microphone found. Connect one, or use Skip with penalty.	لا يوجد ميكروفون. وصّلي جهازًا أو اختاري التخطي مع العقوبة.
+Enable microphone access in device settings, or use Skip with penalty.	فعّلي إذن الميكروفون أو اختاري التخطي مع العقوبة.
+Microphone unavailable. Choose a device in Settings or skip.	الميكروفون غير متاح. اختاري جهازًا من الإعدادات أو تخطّي.
+Microphone recording is unavailable in WebGL.	التسجيل بالميكروفون غير متاح في نسخة المتصفح.
+Difficulty: {0}	الصعوبة: {0}
+Easy	سهل
+Normal	متوسط
+Hard	صعب
+Keep turn: {0}	الاحتفاظ بالدور عند الإجابة الصحيحة: {0}
+Minimum letters: {0}	أقل عدد حروف: {0}
+Opponent emotes: {0}	تعبيرات الخصم: {0}
+Game options apply to the next room.	خيارات اللعبة تطبق من الغرفة القادمة.
+Save server address	حفظ عنوان السيرفر
+Server address saved.	تم حفظ عنوان السيرفر.
+Duel server address	عنوان السيرفر
+Server API token (optional)	رمز السيرفر، اختياري
+Enter an HTTP or HTTPS address.	اكتبي عنوان سيرفر يبدأ ببروتوكول مناسب.
+Word Duel	مبارزة الحروف
+Play vs Computer	اللعب ضد الكمبيوتر
+Create Online Room	إنشاء غرفة أونلاين
+Room code	كود الغرفة
+Enter a room code	اكتبي كود الغرفة
+Waiting for opponent	في انتظار الخصم
+Waiting for opponent · Decline	بانتظار الخصم، إلغاء
+Copy code	نسخ الكود
+Share room	مشاركة الغرفة
+Room invitation copied.	تم نسخ دعوة الغرفة.
+Cancel	إلغاء
+Paste	لصق
+Join Room	دخول الغرفة
+Tutorial	التدريب
+Quit	خروج
+Rules and keyboard help	القواعد ومساعدة الكيبورد
+Close	إغلاق
+Tab or arrows to move. Enter to select. F1 opens rules.	استخدمي Tab أو الأسهم للتنقل. اضغطي Enter للاختيار وF1 للقواعد.
+Ask for a letter. If the opponent has it, you take it. Each hand has four card slots.	اطلبي حرفًا. لو الحرف عند الخصم، هتاخديه. لكل لاعب أربع خانات للكروت.
+When the computer asks, use Yes or No after checking your hand.	لما الكمبيوتر يطلب حرفًا، راجعي كروتك واختاري نعم أو لا.
+A missed guess adds a lost letter. Repeat the consonant and vowels to clear it. Lost letters can make recorded practice words.	الطلب الغلط يضيف حرفًا خاسرًا. كرري الحرف مع الحركات الصوتية لمسحه. تقدري تعملي كلمات تدريب من الحروف الخاسرة وتسجليها.
+Use won letters to make written English words. Repeated letters need extra tiles.	اعملي كلمات إنجليزية مكتوبة من الحروف اللي كسبتيها، تكرار الحرف محتاج كارت تاني منه.
+Use a won word in a sentence. Check the owl’s grammar and tense notes.	استخدمي كلمة من الحروف المكتسبة في جملة، وراجعي ملاحظات البومة على القواعد والزمن.
+Use a saved sentence in a three-sentence story. The story uses your won words.	استخدمي جملة محفوظة في قصة من ثلاث جمل. القصة بتستخدم الكلمات اللي كسبتيها.
+Clear all lost letters and get a story accepted to win. If both players get stuck in Final, points decide.	امسحي كل الحروف الخاسرة وخلي قصتك تتقبل عشان تكسبي. لو الاتنين وقفوا في المرحلة النهائية، النقاط بتحسم النتيجة.
+Ask for a letter	اطلبي حرفًا
+Ask for Letter	اطلبي الحرف
+Yes and No	نعم ولا
+Lost letters and phonics	الحروف الخاسرة والتدريب الصوتي
+The book: words	الكتاب: الكلمات
+Write a sentence	اكتبي جملة
+Build a story and check tenses	اكتبي قصة وراجعي الأزمنة
+How to win	إزاي تكسبي
+Choose B, then ask the practice opponent for it.	اختاري حرف B وبعدها اطلبيه من خصم التدريب.
+The opponent had B, so you won it. Now the opponent asks you for C. Check your hand and answer.	خصمك كان معاه B فإنتِ كسبتيه. دلوقتي هو بيطلب C. بصّي في كروتك وردّي عليه.
+The opponent did not have G. Hear each sound, repeat it aloud, then choose the matching syllable.	الخصم معندوش G. اسمعي كل صوت وكرريه بصوت عالي، وبعدها اختاري المقطع الصح.
+Use the practice tiles C, A and T to make an English word. These came from the winning zone.	كوّني كلمة إنجليزية من حروف التدريب C وA وT. الحروف دي من منطقة الفوز.
+Choose the sentence with the right verb for yesterday.	اختاري الجملة اللي بتستخدم الفعل المناسب للماضي.
+A story has three sentences and includes your saved sentence. Choose the version with consistent past tense.	القصة فيها ثلاث جمل، ومنها الجملة اللي حفظتيها. اختاري الجزء اللي بيكمل بنفس الزمن.
+You cleared the practice penalty. Submit the story to finish the practice round.	خلصتي عقوبة التدريب. ابعتي القصة عشان تخلصي الجولة.
+Practice complete	اكتمل التدريب
+Your practice story was accepted. You won!	قصتك اتقبلت وكسبتي جولة التدريب!
+Lesson {0} of 7	الدرس {0} من 7
+Exit tutorial	الخروج من التدريب
+Previous lesson	الدرس السابق
+Practice opponent	خصم التدريب
+Your practice hand	كروتك في التدريب
+Won: {0}	الحروف المكتسبة: {0}
+Lost: {0}	الحروف الخاسرة: {0}
+Selected: {0}	اخترتِ: {0}
+Select B first.	اختاري B الأول.
+Do you have {0}?	معاكي حرف {0}؟
+Yes	أيوه
+No	لأ
+Look at your four cards. C is in your hand.	بصّي في الأربع كروت. حرف C معاكي.
+Hear example	اسمعي المثال
+Sound {0} of 5	الصوت {0} من 5
+Reset	ابدئي من جديد
+Save word	حفظ الكلمة
+Try the letters C, A and T in that order.	جرّبي الحروف C وA وT بالترتيب ده.
+Yesterday is in the past. Use saw.	أمس في الماضي. استخدمي saw.
+Keep the story in the past. Try sat and looked.	خلي القصة في الماضي. جرّبي sat وlooked.
+Submit practice story	إرسال قصة التدريب
+Go back and practice the lost letter first.	ارجعي وتمرّني على الحرف الخاسر الأول.
+Listen to the example first.	اسمعي المثال الأول.
+Listen again and choose the matching vowel.	اسمعي تاني واختاري المقطع المطابق.
+Correct. Try the next sound.	صح. جرّبي الصوت اللي بعده.
+[Letter requested]	[تم طلب حرف]
+[Cards dealt]	[تم توزيع الكروت]
+[Letter won]	[كسبتِ حرفًا]
+[Penalty]	[عقوبة]
+[Submission accepted]	[تم قبول المحاولة]
+[Submission needs a retry]	[المحاولة تحتاج إعادة]
+[Microphone on]	[الميكروفون اشتغل]
+[Microphone off]	[الميكروفون اتقفل]
+[Time running out]	[الوقت قرب يخلص]
+[Turn changed]	[الدور اتبدّل]
+[Opponent joined]	[الخصم دخل]
+[Victory fanfare]	[نغمة الفوز]
+[Defeat music cue]	[نغمة الخسارة]
+Room: {0}	غرفة: {0}
+Player {0} (You)	اللاعب {0} (إنتِ)
+Player {0}	اللاعب {0}
+Computer	الكمبيوتر
+Score: {0}	النقاط: {0}
+Deck: {0}	الرزمة: {0}
+Waiting	انتظار
+Result	النتيجة
+Their Review	بيراجع الخصم
+Your Review	دورك في المراجعة
+Your Turn	دورك
+Their Turn	دور الخصم
+Lost letters cleared ({0} left)	مسح الحروف الخاسرة، باقي {0}
+Story accepted	القصة مقبولة
+Copied!	تم النسخ!
+Choose a letter first	اختاري حرفًا الأول
+Ask your opponent\nfor a letter	اطلبي حرفًا من خصمك
+Open Crafting Board	افتحي كتاب الكلمات
+Open the book	افتحي الكتاب
+Computer’s turn	دور الكمبيوتر
+Opponent’s turn	دور الخصم
+Won letters	الحروف المكتسبة
+Lost letters	الحروف الخاسرة
+Final crafting	المرحلة النهائية
+Clear every lost letter and save an accepted story.	امسحي الحروف الخاسرة واحفظي قصة مقبولة.
+Practice lost letter: {0}	تمرّني على الحرف الخاسر: {0}
+Finish	إنهاء
+Pass crafting turn	تمرير دور الكتابة
+Draw	تعادل
+You won!	كسبتي!
+Computer won	الكمبيوتر كسب
+Opponent won	الخصم كسب
+All lost letters cleared and story accepted.	الحروف الخاسرة اتمسحت والقصة اتقبلت.
+Neither player could finish. Scores decide the result.	اللاعبين مقدروش يكمّلوا. النقاط حسمت النتيجة.
+The opponent left or stopped responding.	الخصم خرج أو انقطع اتصاله.
+Your score: {0} · Opponent: {1}	نقاطك: {0} · نقاط الخصم: {1}
+Best won word	أفضل كلمة فائزة
+No words saved	مفيش كلمات محفوظة
+Replay story	إعادة قراءة القصة
+Share story	مشاركة القصة
+Story copied.	تم نسخ القصة.
+Rematch declined	تم رفض الإعادة
+Accept rematch	قبول الإعادة
+Decline	رفض
+Rematch	إعادة الماتش
+Back to lobby	رجوع للغرفة
+Your book	كتابك
+Computer’s book	كتاب الكمبيوتر
+Opponent’s book	كتاب الخصم
+Winning story	القصة الفائزة
+Mastered	اتقنتيها
+Practice again	تمرّني عليها تاني
+None	لا يوجد
+Letters won: {0} · Lost: {1}\nWords: {2} · Sentences: {3}\nStory score: {4} · Total: {5}	الحروف المكتسبة: {0} · الخاسرة: {1}\nالكلمات: {2} · الجمل: {3}\nالقصة: {4} · الإجمالي: {5}
+Please wait for the server.	استني رد السيرفر.
+Computer asks you	الكمبيوتر بيسألك
+Do you have this letter?	معاكي الحرف ده؟
+Check the four card slots in your hand.	راجعي الأربع خانات بتوع كروتك.
+Yes · give the letter	أيوه، ادي الحرف
+No · I don’t have it	لأ، الحرف معيش
+Awaiting review	بانتظار المراجعة
+Review submission	مراجعة المحاولة
+Optional comment	تعليق اختياري
+Approve	قبول
+Request correction	طلب تصحيح
+Waiting for your Yes or No about {0}	مستني ردك على حرف {0}
+Waiting for you to review its submission	مستني تراجعي محاولته
+Choosing a letter to ask for	بيختار حرف يطلبه
+Practicing {0}	بيتمرن على {0}
+Recording {0} · target {1} ({2}/{3})	بيسجّل {0} · المطلوب {1} ({2}/{3})
+Submitting {0} · target {1} ({2}/{3})	بيبعت {0} · المطلوب {1} ({2}/{3})
+Choosing a lost letter to practice	بيختار حرف خاسر يتدرّب عليه
+Building a word in the book	بيعمل كلمة في الكتاب
+Writing a sentence in the book	بيكتب جملة في الكتاب
+Writing its story	بيكتب القصة
+Passing the crafting turn	بيمرر دور الكتابة
+Getting ready	بيستعد
+COMPUTER'S TURN	دور الكمبيوتر
+COMPUTER'S LAST MOVE	آخر حركة للكمبيوتر
+Emotes	التعبيرات
+Nice move	حركة حلوة
+Love it	عجبني
+Surprised	مندهش
+Cheering	تشجيع
+Thinking	بيفكّر
+Wait before sending another emote.	استني قبل ما تبعتي تعبير تاني.
+Reconnecting...	جاري إعادة الاتصال...
+Opponent disconnected · {0}s	الخصم اتقطع اتصاله · باقي {0} ثانية
+Pronunciation review	مراجعة النطق
+Word practice	تدريب على كلمة
+Phonics Wheel	عجلة الأصوات
+Offline speech check	فحص النطق أوفلاين
+Opponent reviews your recording	الخصم هيراجع تسجيلك
+Last attempt: {0}	آخر محاولة: {0}
+Waiting for your opponent to review	بانتظار مراجعة الخصم
+Listen to the computer’s attempt.	اسمعي محاولة الكمبيوتر.
+Listening to the other player…	اللاعب التاني بيسجل…
+Skip with penalty	تخطّي مع العقوبة
+Record	تسجيل
+Stop	إيقاف
+Re-record	إعادة التسجيل
+Submit	إرسال
+Mouth shape	شكل الفم
+Step {0} of {1} · listen, then repeat	الخطوة {0} من {1} · اسمعي وكرري
+One recording for all five vowels	سجلي الأصوات الخمسة في تسجيل واحد
+Say the whole word	انطقي الكلمة كاملة
+Retries: {0}	المحاولات: {0}
+Downloading this recording…	جاري تحميل التسجيل…
+This recording could not be played.	تعذّر تشغيل التسجيل.
+Play recording	تشغيل التسجيل
+Too quiet	الصوت واطي
+Wrong vowel	الحركة الصوتية غلط
+Unclear	مش واضح
+Reason: {0}	السبب: {0}
+Correct	صح
+Wrong	غلط
+Play the entire recording to unlock review.	اسمعي التسجيل كله عشان تفتحي المراجعة.
+Choose Correct or Wrong.	اختاري صح أو غلط.
+Vowel as in {0}	الحركة الصوتية زي {0}
+Listen, then say the word once.	اسمعي وبعدها انطقي الكلمة مرة واحدة.
+Record for a little longer.	خلي التسجيل أطول شوية.
+Example unavailable.	المثال غير متاح.
+Local example voice unavailable.	صوت المثال غير متاح.
+Whole-word examples are unavailable on this platform.	أمثلة الكلمات الكاملة غير متاحة على المنصة دي.
+Words	كلمات
+Sentences	جمل
+Story	قصة
+WORDS	كلمات
+SENTENCES	جمل
+STORY	قصة
+Teacher owl	البومة المعلّمة
+Teacher owl · All clear	البومة المعلّمة · كله تمام
+Your writing passed the local checks.	كتابتك عدّت الفحص المحلي.
+Fix it	تصحيح
+Craft a word	كوّني كلمة
+Won	مكتسبة
+Lost	خاسرة
+Type a word	اكتبي كلمة
+Clear	مسح
+Undo	تراجع
+Saved in your book	تم الحفظ في كتابك
+Waiting for opponent to review…	بانتظار مراجعة الخصم…
+Choose a letter from the tray.	اختاري حرف من الصينية.
+That tile is unavailable.	الحرف ده مش متاح.
+{0} letters · {1}	الحروف: {0} · {1}
+Lost-letter practice · record the word	تدريب الحروف الخاسرة · سجلي الكلمة
+One tile per letter	كل حرف محتاج كارت
+{0} words · {1} sentences	الكلمات: {0} · الجمل: {1}
+Weave a story	اكتبي قصة
+Compose a sentence	كوّني جملة
+Write three sentences…	اكتبي ثلاث جمل…
+Use a saved word…	استخدمي كلمة محفوظة…
+Submit story	إرسال القصة
+Submit sentence	إرسال الجملة
+Saved words	الكلمات المحفوظة
+Saved story	القصة المحفوظة
+Saved sentences	الجمل المحفوظة
+VICTORY	فوز
+MATCH COMPLETE	الماتش خلص
+GOOD EFFORT	مجهود حلو
+Skip	تخطّي
+Winning Zone x{0}	منطقة الفوز ×{0}
+Penalty Zone x{0}	منطقة العقوبة ×{0}
+Again!	دور كمان!
+{0} · {1}/5 stars	{0} · {1}/5 نجوم
+Choose microphone	اختيار الميكروفون
+Profile	البروفايل
+Display name	الاسم الظاهر
+Choose an avatar	اختاري شخصية
+Blue hood	العباءة الزرقاء
+Crimson hood	العباءة الحمراء
+Golden book	الكتاب الذهبي
+Selected avatar: {0}	الشخصية المختارة: {0}
+Save profile	حفظ البروفايل
+Profile saved.	تم حفظ البروفايل.
+Your progress	تقدّمك
+Games: {0} · Wins: {1} · Letters mastered: {2}	الماتشات: {0} · مرات الفوز: {1} · الحروف المتقنة: {2}
+Words built: {0} · Best story score: {1}	الكلمات المكوّنة: {0} · أعلى نقاط للقصة: {1}
+Match summary	ملخص الماتش
+Learning report	تقرير التعلّم
+Letters to practice	حروف محتاجة تدريب
+Words learned	الكلمات اللي اتعلمتيها
+Grammar mistakes by type	أخطاء القواعد حسب النوع
+Letters mastered: {0}	الحروف المتقنة: {0}
+No grammar mistakes recorded.	مفيش أخطاء قواعد متسجلة.
+Grammar report unavailable on this server.	السيرفر ده مش بيوفر تقرير أخطاء القواعد.
+Spelling	الإملاء
+Verb tense	زمن الفعل
+Subject–verb agreement	توافق الفاعل والفعل
+Articles	أدوات التعريف والتنكير
+Capitalization	الحروف الكبيرة
+Punctuation	علامات الترقيم
+Repeated words	الكلمات المتكررة
+Sentence fragments	الجمل الناقصة
+Sentence structure	تركيب الجملة
+Checking microphone permission…	جاري التحقق من إذن الميكروفون…
+Starting microphone… Wait for Speak now.	الميكروفون بيبدأ… استني رسالة اتكلمي دلوقتي.
+Microphone could not start. Check the device in Settings.	الميكروفون مشتغلش. راجعي الجهاز في الإعدادات.
+That take was too short. Wait for Speak now, then try again.	التسجيل قصير. استني رسالة اتكلمي دلوقتي وجرّبي تاني.
+Could not read the microphone. Choose a device in Settings and retry.	تعذر قراءة الميكروفون. اختاري جهاز من الإعدادات وجرّبي تاني.
+Microphone did not return audio. Try again.	الميكروفون مقدّمش صوت. جرّبي تاني.
+Recording ready. Play it back or submit it.	التسجيل جاهز. اسمعيه أو ابعتيه.
+Speak now	اتكلمي دلوقتي
+Submitting recording…	جاري إرسال التسجيل…
+Couldn’t submit. Your take is saved. Try Submit recording again.	الإرسال ما تمش. تسجيلك موجود، جرّبي تبعتيه تاني.
+Stop & submit	إيقاف وإرسال
+Submit recording	إرسال التسجيل
+Stop to preview	إيقاف للاستماع
+Play my recording	اسمعي تسجيلي
+Listen to the example.	اسمعي المثال.
+When you’re ready, tap Record.	لما تبقي جاهزة، اضغطي تسجيل.
+The recording was too quiet. Check the microphone level, then try again.	الصوت واطي أوي. راجعي مؤشر المايك وجرّبي تاني.
+Lost letters cleared	تم مسح الحروف الخاسرة
+Story pending	القصة لسه مستنية القبول
+Quick match rules	قواعد الماتش السريع
+Your book turn	دورك في الكتاب
+Write in the book	اكتبي في الكتاب
+Practice one lost letter · +2 after five sounds	درّبي حرف خسران · نقطتين بعد خمس أصوات
+Pass · 0 points	عدّي الدور · صفر نقاط
+They are choosing a letter. You go next.	اللاعب التاني بيختار حرف. الدور الجاي ليكي.
+They can write, practice, or pass. You go next.	اللاعب التاني هيكتب أو يتدرّب أو يعدّي. الدور الجاي ليكي.
+All turns played. The higher score wins. Equal scores draw.	الأدوار خلصت. أعلى مجموع يكسب. لو المجموع زي بعض تبقى تعادل.
+Letters · Turn {0}/{1}	الحروف · دور {0} من {1}
+Book · Turn {0}/{1}	الكتاب · دور {0} من {1}
+Your letters · Won {0} · Lost {1}	حروفك · كسبتي {0} · خسرانة {1}
+High score wins when turns run out.	لما الأدوار تخلص، أعلى نقاط تكسب.
+Every ask passes the turn.	بعد كل سؤال، الدور بيتبدّل.
+Win checklist	شروط الفوز
+Answer Yes/No	ردّي بأيوه أو لأ
+Choose one letter	اختاري حرف واحد
+Choose a letter your opponent might have.	اختاري حرف ممكن يكون مع اللاعب التاني.
+{0} · won {1} · +1	{0} · كسب {1} · نقطة
+{0} · cleared {1} · +{2}	{0} · خلّص تدريب {1} · {2} نقاط
+{0} · practice word · +{1}	{0} · كلمة تدريب · {1} نقاط
+{0} · saved a word · +{1}	{0} · حفظ كلمة · {1} نقاط
+{0} · saved a sentence · +{1}	{0} · حفظ جملة · {1} نقاط
+{0} · saved a story · +{1}	{0} · حفظ قصة · {1} نقاط
+{0} · ended practice · +0	{0} · أنهى التدريب · صفر نقاط
+{0} · submission declined · +0	{0} · المحاولة اترفضت · صفر نقاط
+{0} · passed · +0	{0} · عدّى الدور · صفر نقاط
+{0} · time ran out · +0	{0} · الوقت خلص · صفر نقاط
+Clear this letter for +2. Two tries per sound.	خلّصي الحرف للنقطتين. ليكي محاولتين لكل صوت.
+Say the practice word for +4. Two tries.	قولي كلمة التدريب لـ٤ نقاط. ليكي محاولتين.
+End practice · 0 points	انهي التدريب · صفر نقاط
+Words · +4	كلمات · ٤ نقاط
+Sentences · +8	جمل · ٨ نقاط
+Story · +16	قصة · ١٦ نقطة
+Practice words	كلمات التدريب
+Take turns. Each player has five letter turns, then three book turns. Each hand has four cards.	الأدوار بالتبادل. لكل لاعب خمس أدوار حروف، وبعدهم تلات أدوار كتاب. كل لاعب معاه أربع كروت.
+Build from won letters: a written word earns +4, a sentence using it earns +8, and a three-sentence story earns +16.	اكتبي من الحروف الكسبانة: كلمة ٤ نقاط، جملة فيها الكلمة ٨، وقصة من تلات جمل ١٦.
+Practice words stay in practice. Use a saved sentence from the winning side of your book in your story.	كلمات التدريب للتدريب. في القصة، استخدمي جملة محفوظة من ناحية الحروف الكسبانة.
+Choose one book move or pass. The owl checks spelling, grammar, and tense as you write.	اختاري حركة واحدة في الكتاب أو عدّي الدور. البومة بتراجع الإملاء والقواعد والزمن وإنتي بتكتبي.
+Win early with an accepted story and no lost letters left. After all turns, the higher score wins. Equal scores draw.	تكسبّي بدري لو قصتك اتقبلت ومبقاش عندك حروف خسرانة. بعد آخر دور، أعلى نقاط تكسب ولو زي بعض يبقى تعادل.
+The opponent had B. You won B and got +1. Now it is their turn. Check your hand for C.	اللاعب التاني كان معاه B، فكسبتي الحرف ونقطة. دلوقتي دوره. شوفي لو معاكي C.
+You cleared the lost letter. Submit the story to win. In a real game, points decide if all turns are used.	خلّصتي الحرف الخسران. ابعتي القصة عشان تكسبّي. في الماتش، لو الأدوار خلصت يبقى النقاط هي اللي بتحسم.
+Write with won letters, practice a lost one, or pass.	اكتبي بالحروف الكسبانة أو اتدرّبي على حرف خسران أو عدّي الدور.
+Your won letters: {0}	حروفك الكسبانة: {0}
+Clear remaining lost letters to win early.	خلّصي الحروف الخسرانة اللي فاضلة عشان تكسبّي بدري.
+Accepted story + no lost letters wins early.	قصة مقبولة وكل الحروف الخسرانة متدرّب عليها = فوز بدري.
+Your turn · choose A–Z	دورك · اختاري حرف من A لـ Z
+Match a card for +1. Miss? Say five sounds, then pass the turn.	لو الحرف مع اللاعب التاني، تكسبي نقطة. لو مش معاه، انطقي خمس أصوات وبعدها الدور يتبدّل.
+{0} · missed {1} · pronounce now	{0} · الحرف {1} مش موجود · وقت النطق
+Check your four cards. Your reply is part of the computer’s turn.	بصّي على الأربع كروت اللي معاكي. ردّك جزء من دور الكمبيوتر.
+The computer missed {0}. Listen to its five sounds.	الكمبيوتر مالقاش حرف {0}. اسمعيه وهو بينطق الخمس أصوات.
+Your turn · pronounce the lost letter	دورك · انطقي الحرف الخسران
+Opponent’s turn · pronunciation	دور اللاعب التاني · تدريب النطق
+Lost letter: {0}	الحرف الخسران: {0}
+Sound {0} of {1}	الصوت {0} من {1}
+Finish all five sounds to earn +2 and hand over the turn.	كمّلي الخمس أصوات عشان تكسبي نقطتين والدور يروح للاعب التاني.
+The turn passes after the last sound.	الدور بيتبدّل بعد آخر صوت.
+Finish the five sounds to hand over your turn.	كمّلي الخمس أصوات عشان الدور يتبدّل.
+Interface language	لغة الواجهة
+Letters, examples, and writing stay in English.	الحروف والأمثلة والكتابة بالإنجليزي.
+A miss starts pronunciation right away. Listen and repeat each sound before the turn passes.	لو الحرف مش موجود، تدريب النطق بيبدأ فورًا. اسمعي كل صوت وكرريه قبل ما الدور يتبدّل.
+Choose any letter A–Z. If they have it, you collect it and earn +1. If they don’t, pronounce it on this turn.	اختاري أي حرف من A لـ Z. لو مع اللاعب التاني تكسبّي الحرف ونقطة. لو مش معاه انطقيه في نفس الدور.
+Finish five sounds after a miss (+2), then pass the turn. In the book you can build and say a practice word (+4).	بعد الحرف الخسران انطقي خمس أصوات لنقطتين. بعدها الدور يتبدّل. في الكتاب تقدري تكوّني وتسجّلي كلمة تدريب لأربع نقاط.
+Listen to the recording, then approve it or ask for another try.	اسمعي التسجيل وبعدها اقبليه أو اطلبي محاولة تانية.
+The other player is practicing the sound.	اللاعب التاني بيتدرّب على الصوت.
+That vowel sounded different. Listen and repeat {0}.	صوت حرف العلة كان مختلف. اسمعي وكرري {0}.
+Try this sound again: {0}.	جرّبي الصوت ده تاني: {0}.
+Listen, then repeat {0}.	اسمعي وبعدها كرري {0}.
+26 cards · one A–Z	٢٦ كارت · نسخة واحدة من كل حرف
+52 cards · two A–Z sets	٥٢ كارت · نسختين من كل حرف
+Deck: {0} cards	عدد كروت المجموعة: {0}
+Draw a replacement	اسحبي كارت بديل
+Waiting for the replacement	في انتظار سحب الكارت البديل
+You gave away a card. Tap the marked draw pile to refill your hand.	إنتِ اديتي كارت. اضغطي على رزمة السحب اللي عليها السهم عشان ترجّعي كروتك لأربعة.
+The computer gave you the letter. Watch it draw a card from the pile.	الكمبيوتر اداكي الحرف. شوفيه وهو بيسحب كارت من الرزمة.
+The other player gave you the letter. They draw a replacement next.	اللاعب التاني اداكي الحرف وهيسحب كارت بديل من الرزمة.
+{0} cards left in the pile	باقي {0} كارت في رزمة السحب
+Draw card ↓	اسحبي كارت ↓
+Your draw	عليكي السحب
+They draw	اللاعب التاني بيسحب
+Drawing a card from the pile	بيسحب كارت من الرزمة
+Computer drew a replacement card.	الكمبيوتر سحب كارت بديل.
+Replacement card drawn.	اتسحب كارت بديل.
+The player who gave the card draws next.	اللاعب اللي ادّى الكارت هو اللي هيسحب.
+When you give away a card, draw a replacement from the pile. In the book, choose one move or pass.	لو اديتي كارت، اسحبي بداله من الرزمة. في الكتاب اختاري حركة واحدة أو عدّي دورك.
+Record only “{0}”.	سجّلي كلمة {0} بس.
+Listen for “{0}”.	اسمعي كلمة {0}.
+Finish all five examples to earn +2 and pass the turn.	كمّلي الأمثلة الخمسة عشان تكسبي نقطتين والدور يتبدّل.
+Listen to the sound and example, then say only “{0}”.	اسمعي الصوت والمثال، وبعد كده انطقي كلمة {0} بس.
+Try this word again: {0}.	جرّبي الكلمة دي تاني: {0}.
+Example word: {0}	كلمة المثال: {0}
+Different word	كلمة مختلفة
+Computer says {0}, then “{1}”.	الكمبيوتر بيقول {0} وبعدها كلمة {1}.
+No clear speech. Check your mic and say the word once.	الصوت مش واضح. اتأكدي من الميكروفون وقولي الكلمة مرة واحدة.
+Sound distorted. Move a little farther from the mic.	الصوت مشوّش. ابعدي شوية عن الميكروفون.
+Practice later · no grade	تدريب بعدين من غير تقييم
+{0} · saved for practice · no grade	{0} · اتحفظ للمراجعة من غير تقييم
+Listen again: {0}.	اسمعي تاني {0}.
+My learning notes	ملاحظاتي
+Hint points {0} · Pages {1}/3	رصيد المساعدة {0} · الصفحات {1}/3
+1 score = 1 hint point. Unlocks last this match. Your score stays.	كل نقطة بتديكي نقطة مساعدة للماتش ده. الشراء مش بيقلل درجتك.
+Unlock clue · 1 point	افتحي تلميح بنقطة
+Reveal spelling · 2 points	اظهري الحروف بنقطتين
+Keep playing to earn points.	كمّلي اللعب عشان تكسبي نقط.
+Find a word with {0} letters.	دوري على كلمة من {0} حروف.
+Starts with {0} · {1} letters	أول حرف {0} · عدد الحروف {1}
+An animal	حيوان
+It says meow.	بيقول مياو.
+It barks.	بينبح.
+Look up outdoors.	بصي للسما.
+It lights the day.	بتنوّر النهار.
+Look around the library.	بصي حواليكي في المكتبة.
+It has pages and a cover.	له صفحات وغلاف.
+A library friend	صديقة في المكتبة
+A bird that hoots.	طائر صوته هو هو.
+On the desk	على المكتب
+You write with it.	بتكتبي بيه.
+Liquid in a pen.	سائل جوه القلم.
+Look inside a book.	بصي جوه الكتاب.
+Turn it to read more.	اقلبيها عشان تكمّلي قراية.
+Open the book · a word is ready!	افتحي الكتاب، تقدري تعملي كلمة!
+Word ready for the book round!	معاكي حروف تكفي كلمة في دور الكتاب!
+Use a saved word in a sentence.	استخدمي كلمة محفوظة في جملة.
+Use your sentence in a story.	استخدمي جملتك في قصة.
+Collect more won letters.	اجمعي حروف كسبانة أكتر.
+Ask Gemini	اسألي Gemini
+Send sentence	ابعتي الجملة
+Send this sentence to Google? Free-tier text may be used for training. Avoid personal details.	تبعتي الجملة لجوجل؟ النص المجاني ممكن يُستخدم للتدريب. بلاش بيانات شخصية.
+Teacher unavailable. Local checks still work.	المدرّس مش متاح دلوقتي. التصحيح المحلي شغّال.
+Cards	الكروت
+Vowel boost: {0}	زيادة الحروف المتحركة: {0}
+52 cards · vowel boost	٥٢ كارت · حروف متحركة أكتر
+52 cards: AEIOU ×3, JQVXZ ×1, all others ×2.	٥٢ كارت. AEIOU ثلاث نسخ، JQVXZ نسخة، والباقي نسختين.
+Host settings apply to new rooms. Book turns always alternate.	إعدادات صاحب الروم بتتطبق على الرومات الجديدة. دور الكتاب دايمًا بالتبادل.
+A hit keeps the turn. Share 10 asks, then alternate for 6 book turns.	لو التخمين صح دورك بيستمر. ليكم ١٠ طلبات مع بعض، بعدها ٦ أدوار للكتاب بالتبادل.
+A hit keeps the turn.	لو خمنتي صح هتلعبي تاني.
+Daily streak: {0}	أيام متتالية: {0}
+Listen and pick the example word. In a match, record just that word for each of the five sounds.	اسمعي واختاري الكلمة. في الماتش سجّلي الكلمة بس لكل صوت من الخمسة.
+Listen again and choose the matching word.	اسمعي تاني واختاري الكلمة اللي سمعتيها.
+Tab or arrows to move. Enter to select. F2 opens rules.	اتنقلي بالأسهم أو Tab واختاري بـ Enter. افتحي القواعد بـ F2.
+They are choosing a letter. A hit keeps their turn.	الخصم بيختار حرف. لو خمّن صح هيلعب تاني.
+Enter the 8-character room code (0–9, A–F).	اكتبي كود الغرفة المكوّن من ٨ خانات من 0–9 و A–F.
+Record five example words after a miss (+2). Your turn ends. Build and record a practice word in the book (+4).	لو خمنتي غلط سجلي ٥ كلمات لنقطتين وبعدها الدور بيتغير. كوّني وسجلي كلمة تدريب في الكتاب لأربع نقط.
+Match a card for +1. Miss? Record five example words for +2.	لو الحرف مع الخصم تاخدي نقطة. لو مش معاه سجّلي ٥ كلمات لنقطتين.
+Word order	ترتيب الكلمات
+Incomplete sentences	جمل ناقصة
+Meaning checks	مراجعة المعنى
+Learn	تعلّم
+Learning language	لغة التعلّم
+Put the tiles in order	رتّب القطع
+Change the learning language before a match.	غيّر لغة التعلم قبل بداية المباراة.
+Each won card unlocks five words. Put the tiles in order. Practice stays separate.	كل كارت تكسبه بيفتح خمس كلمات. رتّب القطع. كلمات التدريب منفصلة.
+Ask for any card. A match wins +1. Otherwise record the five examples.	اطلب أي كارت. لو موجود تكسب نقطة. لو مش موجود سجّل الأمثلة الخمسة.
+Check the order and try again.	راجع الترتيب وجرّب تاني.
+Save a won word first.	احفظ كلمة من كروت الفوز الأول.
+Save a sentence first.	احفظ جملة الأول.
+No more words from won cards. Try practice or pass.	مفيش كلمات فوز متاحة. اختار التدريب أو مرّر الدور.
+No practice words available.	مفيش كلمات تدريب متاحة.
+Hint	تلميح
+Update the room server to play this language.	حدّث سيرفر الروم علشان تلعب باللغة دي.
+Choose the sentence with your word.	اختار الجملة اللي فيها كلمتك.
+Find the story with your sentence.	اختار القصة اللي فيها جملتك.
+1 / 2 · Sound	١ من ٢ · المقطع
+2 / 2 · Word	٢ من ٢ · الكلمة
+Next word · {0}	الكلمة اللي بعدها · {0}
+Finish this word to pass the turn.	بعد الكلمة دي الدور هينتقل.
+Listen first. Record just the part shown.	اسمع الأول، وبعدها سجّل الجزء اللي ظاهر بس.
+Estimated sound match	تقييم تقريبي للنطق
+Stop & rate	وقّف وقيّم
+Next · word	التالي · الكلمة
+Finish practice	إنهاء التدريب
+Send for review	إرسال للمراجعة
+Recording received. Comparing sounds…	الصوت اتسجّل، بنقارنه بالمثال…
+Could not compare this take. Retry or practice later.	مش قادرين نقارن التسجيل. جرّب تاني أو اتدرّب بعدين.
+Great match!	نطق قريب جدًا من المثال!
+Close! Listen again if you like.	قريب! ممكن تسمع المثال تاني.
+Try the vowel again or continue.	جرّب صوت الحركة تاني أو كمّل.
+I heard audio but could not confirm the sound.	الصوت اتسجّل بس مش متأكدين من النطق.
+Listen back, retry or continue.	اسمع تسجيلك، جرّب تاني أو كمّل.
+Retry or continue without mastery credit.	جرّب تاني أو كمّل من غير نقاط الإتقان.
+Retry or send it to your opponent.	جرّب تاني أو ابعت التسجيل لمنافسك.
+Microphone is picking up audio.	الميكروفون لاقط صوت.
+Very low input. Check your microphone in Settings.	الصوت ضعيف جدًا. راجع الميكروفون في الإعدادات.
+Retry or practice later.	جرّب تاني أو اتدرّب بعدين.
+Match a card for +1. Miss? Listen and repeat for up to +2.	لو خمنت صح تاخد نقطة. لو غلط، اسمع وكرّر عشان تكسب لحد نقطتين.
+Practice one lost letter · up to +2	اتدرّب على حرف خسرته · لحد نقطتين
+The computer missed {0}. Listen to its practice.	الكمبيوتر خسر {0}. اسمعه وهو بيتدرّب.
+Listen and choose. In a match, record the sound first when shown, then the word separately.	اسمع واختار. في الماتش سجّل المقطع الأول لو ظهر، وبعده الكلمة لوحدها.
+After a miss, repeat the sound if shown, then the word. Retry or continue. Up to +2 for a match.	بعد الخسارة كرّر المقطع لو ظهر، وبعده الكلمة. تقدر تعيد أو تكمّل. النطق الصح ليه لحد نقطتين.
+Ask for any card. A match wins +1. Otherwise repeat the example.	اطلب أي كارت. لو صح تكسب نقطة، ولو غلط كرّر المثال.
+Say the sound “{0}”.	انطقي المقطع {0} لوحده.
+Mandarin Chinese	الصينية الماندرين
+Spanish	الإسبانية
+Choose learning language · {0}	اختيار لغة التعلّم · {0}
+What do you want to learn?	عايزة تتعلّمي لغة إيه؟
+This changes the cards, pronunciation and book.	اختيارك بيغيّر الكروت والنطق والكتاب
+Selected	اللغة المختارة
+Choose	اختاري
+Menu language is under Settings · Display.	لتغيير لغة القوائم افتحي الإعدادات ثم العرض
+Language & cards	اللغة والكروت
+Change the learning language from the main menu.	اختاري لغة التعلّم من القائمة الرئيسية
+Turn your saved sentence into a story.	استخدمي الجملة اللي حفظتيها عشان تكتبي قصة
+Build a sentence with {0}.	اكتبي جملة فيها كلمة {0}
+No new word yet. Try practice or pass.	مفيش كلمة جديدة دلوقتي، جرّبي التدريب أو مرّري الدور
+Word ready · {0}	تقدري تكوّني كلمة · {0}
+Open book · Write a story	افتحي الكتاب واكتبي قصة
+Open book · Make a sentence	افتحي الكتاب وكوّني جملة
+Open book · Build a word	افتحي الكتاب وكوّني كلمة
+Word unlocked! Open the book after the letter round.	معاكي كلمة! افتحي الكتاب بعد جولة الحروف
+Open the book after the letter round.	افتحي الكتاب بعد جولة الحروف
+Offline AI · Good sound match!	نطقك قريب جدًا من المثال
+Offline AI · Close. Try matching the example.	قريبة! اسمعي المثال وقارني النطق
+Offline AI · Listen and compare the sounds.	اسمعي المثال وقارنيه بتسجيلك
+I heard a different word. Listen and compare.	سمعت كلمة مختلفة، قارني تسجيلك بالمثال
+Uncertain match. Retry or continue ungraded.	مش متأكدة من النطق، أعيدي أو كمّلي من غير درجة
+Winning letters · write only	حروف الفوز · كتابة من غير تسجيل
+Lost letters · build and record	حروف الخسارة · كوّني كلمة وسجّليها
+Build winning word · {0} saved	كوّني كلمة فوز · المحفوظ {0}
+Build lost word · {0} recorded	كوّني كلمة خسارة · المسجّل {0}
+Record this word	سجّلي الكلمة دي
+Build and record a lost word first.	قبل القصة كوّني كلمة من حروف الخسارة وسجّليها
+Save a winning word to unlock sentences.	احفظي كلمة فوز عشان تفتحي الجمل
+Build another word or write a sentence with one saved word.	كوّني كلمة جديدة أو اكتبي جملة بكلمة واحدة من كلمات الفوز
+Write your story or keep building words.	اكتبي قصتك أو كمّلي تكوين كلمات
+New word hint · {0}	تلميح لكلمة جديدة · {0}
+Lost word saved · {0}	اتحفظت كلمة التدريب · {0}
+Word saved · {0}	اتحفظت الكلمة · {0}
+Record the sound only	سجّلي المقطع بس
+Listen only · {0}	مثال للسماع بس · {0}
+Choose any saved winning word for your sentence.	اختاري أي كلمة فوز محفوظة للجملة
+Keep winning letters.	كمّلي جمع حروف الفوز
+Sentence saved. Story is unlocked.	الجملة اتحفظت، تقدري تكتبي قصتك
+No new word from these tiles yet.	مفيش كلمات جديدة بالحروف دي حاليًا
+Meaning · {0}	المعنى · {0}
+Reuse tiles in a new word. A repeated letter needs two cards.	استخدمي الكروت تاني في كلمة جديدة. الحرف المكرر محتاج كارتين
+Sentence · use one winning word	جملة بكلمة فوز واحدة
+Story · use one winning word	قصة بكلمة فوز واحدة
+Use won tiles for writing. Build and record lost words separately.	اكتبي بحروف الفوز. حروف الخسارة لتكوين كلمات وتسجيلها في تدريب منفصل
+Include one saved winning word.	استخدمي كلمة واحدة من كلمات الفوز المحفوظة
+Use your own tiles to make a new word from this course.	كوّني كلمة جديدة من قاموس اللغة بكروتك بس
+Take turns. Share ten asks and up to twelve book turns. Each hand has four cards.	بالتبادل عشر طلبات وبعدها لحد ١٢ دور للكتاب. كل لاعب معاه ٤ كروت
+After a miss, record just the sound. Listen to the example. Build and record your own lost words later.	بعد الخسارة سجّلي المقطع بس واسمعي المثال. في الكتاب كوّني كلمات الخسارة وسجّليها
+A hit keeps the turn. Share 10 asks, then alternate for up to 12 book turns.	الإجابة الصح بتحافظ على الدور. عشر طلبات وبعدها لحد ١٢ دور للكتاب بالتبادل
+Your friend is playing. Practice here for free.	دور صاحبتك. جرّبي تدريب سريع وإنتِ مستنية
+Prepare my next move	جهّزي دورك في الكتاب
+What does this mean?	إيه معنى الكلمة؟
+Practice only · no points	تدريب من غير نقاط
+Try another meaning.	جرّبي معنى تاني
+Correct! Next word	صح! الكلمة الجاية
+Private draft · submit on your turn	مسودة خاصة بيكي. ابعتيها لما ييجي دورك
+Your turn! Review and submit your draft.	دورك! راجعي المسودة وابعتيها
+Next clue	اقتراح تاني
+Hint once for the next tile, twice for spelling. Build it yourself.	اضغطي تلميح مرة للحرف الجاي ومرتين لترتيب الحروف. ركّبي الكلمة بنفسك
+Next tile · {0}   ({1}/{2})	الكارت الجاي {0}   ({1}/{2})
+Match! Read it aloud to yourself · {0}	صح! جرّبي تنطقيها لنفسك {0}
+Different start. Try Undo or make your own word.	بداية مختلفة. ارجعي خطوة أو كمّلي كلمتك
+Try the other tray or review a saved word.	جرّبي المجموعة التانية أو راجعي كلمة حفظتيها
+Plan three sentences	خططي لتلات جمل
+Try a sentence frame	جرّبي شكل الجملة ده
+Who or what?	مين أو إيه؟
+What happened next?	إيه اللي حصل بعد كده؟
+How did it end?	الحكاية انتهت إزاي؟
+Use one winning word anywhere in your story.	استخدمي كلمة فوز واحدة في أي مكان في قصتك
+Replace the blank with a saved winning word. You can also write your own sentence.	حطي كلمة فوز محفوظة مكان الفراغ أو اكتبي جملة من عندك
+Listen	اسمعي
+
+Hear the short sound, then record the whole word. Try each example.	اسمعي المقطع وسجّلي الكلمة كاملة. جرّبي كل مثال.
+After a miss, hear each sound and record its word. Build your own lost words later.	بعد الخسارة اسمعي كل مقطع وسجّلي كلمته. بعدين كوّني كلمات الخسارة بنفسك.
+Ask for any letter. A match earns +1. A miss starts word practice.	اطلبي أي حرف. لو صح تكسبي نقطة ولو غلط تتدرّبي على الكلمات.
+Your turn	دورك
+Update the room server for separate word collections.	حدّثي سيرفر الغرفة لفصل كلمات الفوز والخسارة.
+Your turn · record the whole word	دورك · سجّلي الكلمة كاملة

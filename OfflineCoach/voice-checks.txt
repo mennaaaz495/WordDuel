@@ -1,0 +1,67 @@
+RA as RA 5
+RE as RA 2
+BA as RA 2
+RU as RA 2
+David-apple as rabbit 2  2 wrong
+David-bed as bed 5 5 5 correct
+David-bed as rabbit 2 1 1 other
+David-bed as red 2 2 2 other
+David-cat as cat 5 5 5 correct
+David-cat as rabbit 2 1 1 other
+David-cat as mat 2 2 2 other
+David-dog as dog 5 5 5 correct
+David-dog as rabbit 2 1 1 other
+David-duck as duck 5 5 5 correct
+David-duck as rabbit 2 1 1 other
+David-fish as rabbit 2  2 wrong
+David-hello as rabbit 2  2 wrong
+David-mat as mat 5 5 5 correct
+David-mat as rabbit 2 1 1 other
+David-mat as cat 2 2 2 other
+David-rabbit as rabbit 5 5 5 correct
+David-rat as rat 5 5 5 correct
+David-rat as rabbit 2 2 2 other
+David-rat as red 2 2 2 other
+David-red as red 5 5 5 correct
+David-red as rabbit 2 2 2 other
+David-red as bed 2 2 2 other
+David-rip as rip 5 5 5 correct
+David-rip as rabbit 2 2 2 other
+David-rock as rock 5 4 5 correct
+David-rock as rabbit 2 2 2 other
+David-rush as rush 5 5 5 correct
+David-rush as rabbit 2 2 2 other
+David-sun as sun 5 5 5 correct
+David-sun as rabbit 2 1 1 other
+Zira-apple as rabbit 2  2 wrong
+Zira-bed as bed 2  2 unclear
+Zira-bed as rabbit 2 1 1 other
+Zira-bed as red 2 2 2 other
+Zira-cat as cat 3 3 3 phones
+Zira-cat as rabbit 2 2 2 other
+Zira-cat as mat 2 2 2 other
+Zira-dog as dog 2 4 3 phones
+Zira-dog as rabbit 2 1 1 other
+Zira-duck as duck 3 5 5 phones
+Zira-duck as rabbit 2 1 1 other
+Zira-fish as rabbit 2  2 wrong
+Zira-hello as rabbit 2  2 wrong
+Zira-mat as mat 2 5 5 phones
+Zira-mat as rabbit 2 2 2 other
+Zira-mat as cat 2 2 2 other
+Zira-rabbit as rabbit 5 3 5 correct
+Zira-rat as rat 3 5 5 phones
+Zira-rat as rabbit 2 2 2 other
+Zira-rat as red 2 3 2 unclear
+Zira-red as red 2 4 4 phones
+Zira-red as rabbit 2 2 2 other
+Zira-red as bed 2 2 2 other
+Zira-rip as rip 2  2 unclear
+Zira-rip as rabbit 2 2 2 other
+Zira-rock as rock 5 4 5 correct
+Zira-rock as rabbit 2 2 2 other
+Zira-rush as rush 5 4 5 correct
+Zira-rush as rabbit 2 2 2 other
+Zira-sun as sun 2 4 4 phones
+Zira-sun as rabbit 2 1 1 other
+positive 22/24, false 0, time 00:00:12.3181776

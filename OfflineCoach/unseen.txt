@@ -1,0 +1,85 @@
+Miss en enCA
+Miss en enCE
+Miss en enCI
+Miss en enCO
+Miss en enCU
+Miss en enDA
+Miss en enDE
+Miss en enDI
+Miss en enFA
+Miss en enFE
+Miss en enFI
+Miss en enFO
+Miss en enFU
+Miss en enGA
+Miss en enGI
+Miss en enGO
+Miss en enGU
+Miss en enHA
+Miss en enHE
+Miss en enHU
+Miss en enJA
+Miss en enJE
+Miss en enJI
+Miss en enJO
+Miss en enJU
+Miss en enKA
+Miss en enKI
+Miss en enKO
+Miss en enKU
+Miss en enLA
+Miss en enLE
+Miss en enLI
+Miss en enLU
+Miss en enMA
+Mismatch en enMA as enME
+Miss en enMI
+Miss en enMO
+Miss en enNA
+Miss en enNE
+Miss en enNI
+Miss en enNO
+Miss en enNU
+Miss en enPA
+Mismatch en enPA as enPE
+Miss en enPE
+Miss en enPI
+Miss en enPU
+Miss en enQA
+Mismatch en enQA as enQE
+Miss en enQI
+Miss en enQO
+Miss en enQU
+enRA 2 unclear
+Miss en enRA
+enRE 2 unclear
+Miss en enRE
+enRI 3 syllable
+enRO 3 syllable
+enRU 2 wrong
+Miss en enRU
+Miss en enSE
+Miss en enTA
+Miss en enTE
+Miss en enTU
+Miss en enVA
+Miss en enVE
+Miss en enVU
+Miss en enWA
+Mismatch en enWA as enWE
+Miss en enWU
+Miss en enXA
+Miss en enXO
+Miss en enXU
+Miss en enYA
+Mismatch en enYA as enYE
+Mismatch en enYO as enYU
+Miss en enYU
+Miss en enZA
+Miss en enZE
+Miss en enZI
+Miss en enZO
+Miss en enZU
+Miss en en_A
+Mismatch en en_O as en_U
+en altered matches 38/110, AI alone 10, false accepts 7, elapsed 00:00:33.3020516

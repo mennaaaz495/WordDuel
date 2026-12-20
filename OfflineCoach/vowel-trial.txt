@@ -1,0 +1,12 @@
+Miss en enBA
+Miss en enBI
+Miss en enGA
+Miss en enGE
+Miss en enGU
+enRA 5 correct
+enRE 5 correct
+enRI 5 correct
+enRO 5 correct
+enRU 5 correct
+Miss en enVO
+en altered matches 104/110, AI alone 94, false accepts 0, elapsed 00:00:47.4569906

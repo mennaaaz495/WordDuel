@@ -1,0 +1,14 @@
+English phoneme recogniser for pronunciation scoring (int8 ONNX)
+
+This is a modified version of nrshoudi/speech_ocean_wav2vec_mdd
+(https://huggingface.co/nrshoudi/speech_ocean_wav2vec_mdd, commit
+8b4e2c140f773d6dec403d8db1d2b3ca67203c3c), licensed under the Apache License,
+Version 2.0, which was itself fine-tuned from facebook/wav2vec2-large-xlsr-53
+(Apache License, Version 2.0).
+
+Changes made: the model was exported from PyTorch to ONNX (opset 17) and its
+weights were quantised to 8-bit integers with ONNX Runtime's dynamic
+quantisation. The weights were not retrained. See convert.py for the exact steps.
+
+WordDuel adaptation: ConvInteger signed filter tensors and zero points moved to unsigned representation by adding 128. Source https://huggingface.co/vksbhandary/pronunciation-en revision 1fbf522b4a99cb5798c8a3f86a4d7707cd1ee1c2.
+Multilingual features: shortened encoder and log-mel front end derived from https://huggingface.co/onnx-community/whisper-tiny revision ff4177021cc41f7db950912b73ea4fdf7d01d8e7. See Whisper-License.txt.

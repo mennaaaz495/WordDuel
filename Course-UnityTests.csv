@@ -1,0 +1,14 @@
+Test,Result,Seconds
+LibraryTests.BatchLibrarySmoke,Passed,12.806194
+"LibraryTests.CourseAssets(""es"",27)",Passed,0.058780
+"LibraryTests.CourseAssets(""ar"",28)",Passed,0.048336
+"LibraryTests.CourseAssets(""zh"",28)",Passed,0.053038
+LibraryTests.EnglishInsideArabic,Passed,0.001307
+LibraryTests.SceneWiring,Passed,0.040558
+StateTests.BadStepIsRejected,Passed,0.012487
+StateTests.ChallengeAndVictory,Passed,0.001192
+StateTests.KeysInsidePanel(True),Passed,0.005233
+StateTests.KeysInsidePanel(False),Passed,0.000545
+StateTests.NestedFields,Passed,0.005186
+StateTests.ReplayedAndOutOfOrderSnapshots,Passed,0.006738
+StateTests.Streak,Passed,0.001423

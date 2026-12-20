@@ -1,0 +1,219 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!21 &2100000
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: Sphere_Element1 1 Crimson
+  m_Shader: {fileID: 4800000, guid: 942089c970d2c8c47938d6123a58cd4e, type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords:
+  - ALPHA_FROM_GRAYSCALE
+  - ENABLE_DISSOLVE_VERTEX_COLOR
+  - ENABLE_MASK_NOISE
+  - ENABLE_UV_NOISE
+  m_InvalidKeywords:
+  - ENABLE_COLOR_RAMP
+  - ENABLE_DISSLOVE
+  - ENABLE_DISSLOVE_VERTEX_COLOR
+  - _ALPHA_BLEND
+  - _MASKROTATION_ROTATE0
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: -1
+  stringTagMap: {}
+  disabledShaderPasses: []
+  m_LockedProperties: 
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+    - _BumpMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _DetailAlbedoMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _DetailMask:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _DetailNormalMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _DissloveTex:
+        m_Texture: {fileID: 2800000, guid: 9e0bb7e4bafa44149b08e6ad05eb3cd8, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _DissolveTex:
+        m_Texture: {fileID: 2800000, guid: c2b9b786d251b9647b800faad9a44065, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _DistortionTex:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _EmissionMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _GlowTex:
+        m_Texture: {fileID: 2800000, guid: 486be1b4422eb0f49900c9315e35730c, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _GradientTex:
+        m_Texture: {fileID: 5074967639354496454, guid: 9f78373024203d447974fd6815cf32b7, type: 2}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _MainTex:
+        m_Texture: {fileID: 2800000, guid: 7e5a9cb82d165924f8aa1a9002cb726c, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _MaskFlowTex:
+        m_Texture: {fileID: 2800000, guid: 6e56dd3209aa9214ebe69e667df34584, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _MaskNoiseTex:
+        m_Texture: {fileID: 2800000, guid: d22e8d1306599b848b4078d830ecf224, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _MaskTex:
+        m_Texture: {fileID: 2800000, guid: 5c762a1c4c6f0554fb1fe29aa2284f9d, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _MetallicGlossMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _OcclusionMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _OffsetNoiseTex:
+        m_Texture: {fileID: 2800000, guid: 1f62bf3818896d1459e684fc0e6bd969, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _ParallaxMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _ShineMask:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _UVNoise:
+        m_Texture: {fileID: 2800000, guid: f0520e17105af433d81a8c1b7612b405, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Ints: []
+    m_Floats:
+    - _Alpha: 1
+    - _AlphaFactor: 1
+    - _ApplicationMode: 0
+    - _BumpScale: 1
+    - _ColorMask: 15
+    - _ColorSmoothness: 0.1
+    - _ColorThreshold: 0.5
+    - _CullMode: 0
+    - _Cutoff: 0.5
+    - _DetailNormalMapScale: 1
+    - _DissloveAmount: 0
+    - _DissloveOutlineStep: 0.65
+    - _DissloveRemapMax: 1
+    - _DissloveRemapMin: 0
+    - _DissolveAmount: 0.1
+    - _DissolveOutlineStep: 0.1
+    - _DissolveRemapMax: 1
+    - _DissolveRemapMin: 0
+    - _DissolveSmoothness: 1
+    - _DistortionIntensity: 0.5
+    - _DstBlend: 1
+    - _DualColorsEnabled: 0
+    - _DualColorsState: 0
+    - _GlobalAlpha: 1
+    - _GlossMapScale: 1
+    - _Glossiness: 0.5
+    - _GlossyReflections: 1
+    - _GlowBlinkEnabled: 0
+    - _GlowBlinkMaxAlpha: 1
+    - _GlowBlinkMinAlpha: 0.2
+    - _GlowBlinkSpeed: 1
+    - _GlowSpeedX: 0
+    - _GlowSpeedY: 0
+    - _GradientBlend: 1
+    - _GradientData: 0
+    - _GradientLuminosity: 1
+    - _GrayscaleAlphaPower: 0.64
+    - _InvFade: 1
+    - _MainTexBrightness: 3.07
+    - _MainTexContrast: 0.037
+    - _MainTexSpeedX: -1
+    - _MainTexSpeedY: -0.2
+    - _MaskFlowSmoothness: 0.637
+    - _MaskFlowStrength: 6.08
+    - _MaskNoiseIntensity: 0.25
+    - _MaskRotation: 0
+    - _Metallic: 0
+    - _Mode: 0
+    - _OcclusionStrength: 1
+    - _OffsetAmount: 0.149
+    - _OffsetPower: 0.49
+    - _Parallax: 0.02
+    - _RenderQueue: 3000
+    - _RenderingMode: 1
+    - _RimFresnel: 2.88
+    - _RimIntensity: 4.26
+    - _RimLightFresnel: 3
+    - _RimLightIntensity: 2.27
+    - _ScrollSpeedX: 0.5
+    - _ScrollSpeedY: 0.5
+    - _ShineDelay: 0
+    - _ShineEnabled: 0
+    - _ShineIntensity: 1
+    - _ShineSharpnessLeft: 5
+    - _ShineSharpnessRight: 3
+    - _ShineSpeed: 1
+    - _ShineWidth: 0.4
+    - _ShineWorldSpace: 0
+    - _SmoothnessTextureChannel: 0
+    - _SoftParticlesFarFadeDistance: 1
+    - _SoftParticlesNearFadeDistance: 0
+    - _SpecularHighlights: 1
+    - _SrcBlend: 1
+    - _UIMode: 0
+    - _UVNoiseBias: 0
+    - _UVNoiseIntensity: 0.2
+    - _UVSec: 0
+    - _UseGradient: 1
+    - _ZTestMode: 4
+    - _ZWrite: 0
+    m_Colors:
+    - _Color: {r: 1, g: 1, b: 1, a: 1}
+    - _ColorA: {r: 1, g: 0, b: 0, a: 1}
+    - _ColorB: {r: 0, g: 0, b: 1, a: 1}
+    - _DissloveOutlineColor: {r: 0.5993309, g: 0, b: 1, a: 1}
+    - _DissolveOutlineColor: {r: 1, g: 1, b: 1, a: 1}
+    - _DistortionSpeed: {r: 0.1, g: 0.1, b: 0, a: 0}
+    - _EmissionColor: {r: 0, g: 0, b: 0, a: 1}
+    - _GlowColor: {r: 0.8603976, g: 0.047321867, b: 0.02150994, a: 1}
+    - _GlowSpeed: {r: 0, g: 0, b: 0, a: 0}
+    - _MaskFlowSpeed: {r: 0.5, g: 0.5, b: 0, a: 0}
+    - _MaskNoiseSpeed: {r: 0, g: 0, b: 0, a: 0}
+    - _OffsetNoiseOffset: {r: 0, g: 0, b: 0, a: 0}
+    - _OffsetNoiseTiling: {r: 1, g: 1, b: 0, a: 0}
+    - _RimColor: {r: 1, g: 0.055, b: 0.025, a: 1}
+    - _RimLightColor: {r: 4, g: 0.22, b: 0.1, a: 1}
+    - _ShineColor: {r: 3, g: 3, b: 3, a: 1}
+    - _ShineRotation: {r: 1, g: 0, b: 0, a: 0}
+    - _ShineWorldDirection: {r: 1, g: 0, b: 0, a: 0}
+    - _TintColor: {r: 1.4980392, g: 0.082392156, b: 0.03745098, a: 1}
+    - _UVNoiseSpeed: {r: 0, g: 0, b: 0, a: -0.4}
+  m_BuildTextureStacks: []
+  m_AllowLocking: 1

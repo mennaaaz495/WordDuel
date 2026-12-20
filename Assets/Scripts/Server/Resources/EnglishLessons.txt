@@ -1,0 +1,118 @@
+A|ant|a|en_A|The next consonant closes this syllable. Listen for short A.|الصوت الساكن بيقفل المقطع هنا فصوت A قصير.
+A|ape|long A|cue_ape|Silent e makes A say its name here.|حرف e الساكت هنا بيخلّي A تتنطق باسمها.
+B|bat|ba|enBA|The next consonant closes this syllable. Listen for short A.|الصوت الساكن بيقفل المقطع هنا فصوت A قصير.
+B|bed|be|enBE|The next consonant closes this syllable. Listen for short E.|الصوت الساكن بيقفل المقطع هنا فصوت E قصير.
+B|bit|bi|enBI|The next consonant closes this syllable. Listen for short I.|الصوت الساكن بيقفل المقطع هنا فصوت I قصير.
+B|box|bo|enBO|The next consonant closes this syllable. Listen for short O.|الصوت الساكن بيقفل المقطع هنا فصوت O قصير.
+B|bun|bu|enBU|The next consonant closes this syllable. Listen for short U.|الصوت الساكن بيقفل المقطع هنا فصوت U قصير.
+C|cat|ca|enCA|The next consonant closes this syllable. Listen for short A.|الصوت الساكن بيقفل المقطع هنا فصوت A قصير.
+C|cent|ce|cue_cent|C often sounds like S before E.|قبل E غالبا بننطق C زي S.
+C|city|ci|cue_city|C often sounds like S before I.|قبل I غالبا بننطق C زي S.
+C|cot|co|enCO|The next consonant closes this syllable. Listen for short O.|الصوت الساكن بيقفل المقطع هنا فصوت O قصير.
+C|cup|cu|enCU|The next consonant closes this syllable. Listen for short U.|الصوت الساكن بيقفل المقطع هنا فصوت U قصير.
+D|dad|da|enDA|The next consonant closes this syllable. Listen for short A.|الصوت الساكن بيقفل المقطع هنا فصوت A قصير.
+D|den|de|enDE|The next consonant closes this syllable. Listen for short E.|الصوت الساكن بيقفل المقطع هنا فصوت E قصير.
+D|dip|di|enDI|The next consonant closes this syllable. Listen for short I.|الصوت الساكن بيقفل المقطع هنا فصوت I قصير.
+D|dog|do|enDO|The next consonant closes this syllable. Listen for short O.|الصوت الساكن بيقفل المقطع هنا فصوت O قصير.
+D|duck|du|enDU|The next consonant closes this syllable. Listen for short U.|الصوت الساكن بيقفل المقطع هنا فصوت U قصير.
+E|egg|e|en_E|The next consonant closes this syllable. Listen for short E.|الصوت الساكن بيقفل المقطع هنا فصوت E قصير.
+E|eagle|long E|cue_eagle|The letters ea together make a long E here.|الحرفين ea مع بعض هنا صوتهم إي طويلة.
+F|fan|fa|enFA|The next consonant closes this syllable. Listen for short A.|الصوت الساكن بيقفل المقطع هنا فصوت A قصير.
+F|fed|fe|enFE|The next consonant closes this syllable. Listen for short E.|الصوت الساكن بيقفل المقطع هنا فصوت E قصير.
+F|fin|fi|enFI|The next consonant closes this syllable. Listen for short I.|الصوت الساكن بيقفل المقطع هنا فصوت I قصير.
+F|fox|fo|enFO|The next consonant closes this syllable. Listen for short O.|الصوت الساكن بيقفل المقطع هنا فصوت O قصير.
+F|fun|fu|enFU|The next consonant closes this syllable. Listen for short U.|الصوت الساكن بيقفل المقطع هنا فصوت U قصير.
+G|gap|ga|enGA|The next consonant closes this syllable. Listen for short A.|الصوت الساكن بيقفل المقطع هنا فصوت A قصير.
+G|get|ge|cue_get|G stays hard in get, even before E.|هنا G زي الجيم المصرية حتى قبل E.
+G|gift|gi|cue_gift|G stays hard in gift, even before I.|هنا G زي الجيم المصرية حتى قبل I.
+G|got|go|enGO|The next consonant closes this syllable. Listen for short O.|الصوت الساكن بيقفل المقطع هنا فصوت O قصير.
+G|gum|gu|enGU|The next consonant closes this syllable. Listen for short U.|الصوت الساكن بيقفل المقطع هنا فصوت U قصير.
+G|gem|ge|cue_gem|G can sound like J before E, unlike get.|هنا G قبل E زي J بعكس get.
+G|giant|gi|cue_giant|Here G sounds like J and I says its name.|هنا G زي J وحرف I بيتنطق باسمه.
+H|hat|ha|enHA|The next consonant closes this syllable. Listen for short A.|الصوت الساكن بيقفل المقطع هنا فصوت A قصير.
+H|hen|he|enHE|The next consonant closes this syllable. Listen for short E.|الصوت الساكن بيقفل المقطع هنا فصوت E قصير.
+H|hip|hi|enHI|The next consonant closes this syllable. Listen for short I.|الصوت الساكن بيقفل المقطع هنا فصوت I قصير.
+H|hot|ho|enHO|The next consonant closes this syllable. Listen for short O.|الصوت الساكن بيقفل المقطع هنا فصوت O قصير.
+H|hug|hu|enHU|The next consonant closes this syllable. Listen for short U.|الصوت الساكن بيقفل المقطع هنا فصوت U قصير.
+I|ink|i|en_I|The next consonant closes this syllable. Listen for short I.|الصوت الساكن بيقفل المقطع هنا فصوت I قصير.
+I|ice|long I|cue_ice|Silent e changes I to its long sound.|حرف e الساكت هنا بيخلّي I تتنطق آي.
+J|jam|ja|enJA|The next consonant closes this syllable. Listen for short A.|الصوت الساكن بيقفل المقطع هنا فصوت A قصير.
+J|jet|je|enJE|The next consonant closes this syllable. Listen for short E.|الصوت الساكن بيقفل المقطع هنا فصوت E قصير.
+J|jig|ji|enJI|The next consonant closes this syllable. Listen for short I.|الصوت الساكن بيقفل المقطع هنا فصوت I قصير.
+J|jog|jo|enJO|The next consonant closes this syllable. Listen for short O.|الصوت الساكن بيقفل المقطع هنا فصوت O قصير.
+J|jug|ju|enJU|The next consonant closes this syllable. Listen for short U.|الصوت الساكن بيقفل المقطع هنا فصوت U قصير.
+K|kangaroo|ka|cue_kangaroo|The first A is short before the ng sound.|أول A قصيرة قبل صوت ng.
+K|kelp|ke|enKE|The next consonant closes this syllable. Listen for short E.|الصوت الساكن بيقفل المقطع هنا فصوت E قصير.
+K|kit|ki|enKI|The next consonant closes this syllable. Listen for short I.|الصوت الساكن بيقفل المقطع هنا فصوت I قصير.
+K|koala|ko|cue_koala|The first syllable ends in O. Listen for long O.|أول مقطع بينتهي بحرف O وصوته طويل.
+K|kung|ku|cue_kung|In kung fu, U sounds like the oo in book.|في كونغ فو صوت U زي صوت oo في book.
+L|lap|la|enLA|The next consonant closes this syllable. Listen for short A.|الصوت الساكن بيقفل المقطع هنا فصوت A قصير.
+L|leg|le|enLE|The next consonant closes this syllable. Listen for short E.|الصوت الساكن بيقفل المقطع هنا فصوت E قصير.
+L|lid|li|enLI|The next consonant closes this syllable. Listen for short I.|الصوت الساكن بيقفل المقطع هنا فصوت I قصير.
+L|log|lo|enLO|The next consonant closes this syllable. Listen for short O.|الصوت الساكن بيقفل المقطع هنا فصوت O قصير.
+L|luck|lu|enLU|The next consonant closes this syllable. Listen for short U.|الصوت الساكن بيقفل المقطع هنا فصوت U قصير.
+M|mat|ma|enMA|The next consonant closes this syllable. Listen for short A.|الصوت الساكن بيقفل المقطع هنا فصوت A قصير.
+M|met|me|enME|The next consonant closes this syllable. Listen for short E.|الصوت الساكن بيقفل المقطع هنا فصوت E قصير.
+M|milk|mi|enMI|The next consonant closes this syllable. Listen for short I.|الصوت الساكن بيقفل المقطع هنا فصوت I قصير.
+M|mop|mo|enMO|The next consonant closes this syllable. Listen for short O.|الصوت الساكن بيقفل المقطع هنا فصوت O قصير.
+M|mud|mu|enMU|The next consonant closes this syllable. Listen for short U.|الصوت الساكن بيقفل المقطع هنا فصوت U قصير.
+N|nap|na|enNA|The next consonant closes this syllable. Listen for short A.|الصوت الساكن بيقفل المقطع هنا فصوت A قصير.
+N|net|ne|enNE|The next consonant closes this syllable. Listen for short E.|الصوت الساكن بيقفل المقطع هنا فصوت E قصير.
+N|nip|ni|enNI|The next consonant closes this syllable. Listen for short I.|الصوت الساكن بيقفل المقطع هنا فصوت I قصير.
+N|nod|no|enNO|The next consonant closes this syllable. Listen for short O.|الصوت الساكن بيقفل المقطع هنا فصوت O قصير.
+N|nut|nu|enNU|The next consonant closes this syllable. Listen for short U.|الصوت الساكن بيقفل المقطع هنا فصوت U قصير.
+O|ox|o|en_O|The next consonant closes this syllable. Listen for short O.|الصوت الساكن بيقفل المقطع هنا فصوت O قصير.
+O|open|long O|cue_open|The first syllable ends in O, so O says its name.|المقطع الأول بينتهي بحرف O فبننطقه باسمه.
+P|pan|pa|enPA|The next consonant closes this syllable. Listen for short A.|الصوت الساكن بيقفل المقطع هنا فصوت A قصير.
+P|pet|pe|enPE|The next consonant closes this syllable. Listen for short E.|الصوت الساكن بيقفل المقطع هنا فصوت E قصير.
+P|pig|pi|enPI|The next consonant closes this syllable. Listen for short I.|الصوت الساكن بيقفل المقطع هنا فصوت I قصير.
+P|pot|po|enPO|The next consonant closes this syllable. Listen for short O.|الصوت الساكن بيقفل المقطع هنا فصوت O قصير.
+P|puff|pu|enPU|The next consonant closes this syllable. Listen for short U.|الصوت الساكن بيقفل المقطع هنا فصوت U قصير.
+Q|quack|qua|enQA|QU works together as kw before the vowel.|الحرفين QU مع بعض قبل الصوت المتحرك زي أول quick.
+Q|quest|que|enQE|QU works together as kw before the vowel.|الحرفين QU مع بعض قبل الصوت المتحرك زي أول quick.
+Q|quick|qui|enQI|QU works together as kw before the vowel.|الحرفين QU مع بعض قبل الصوت المتحرك زي أول quick.
+Q|quote|quo|cue_quote|QU sounds like kw. Silent e makes O long.|هنا QU صوتها كو و O طويلة بسبب e الساكتة.
+Q|queen|quee|cue_queen|U belongs to QU. The two Es make one long sound.|حرف U جزء من QU و ee صوت واحد طويل.
+R|rabbit|ra|enRA|The next consonant closes this syllable. Listen for short A.|الصوت الساكن بيقفل المقطع هنا فصوت A قصير.
+R|red|re|enRE|The next consonant closes this syllable. Listen for short E.|الصوت الساكن بيقفل المقطع هنا فصوت E قصير.
+R|rip|ri|enRI|The next consonant closes this syllable. Listen for short I.|الصوت الساكن بيقفل المقطع هنا فصوت I قصير.
+R|rock|ro|enRO|The next consonant closes this syllable. Listen for short O.|الصوت الساكن بيقفل المقطع هنا فصوت O قصير.
+R|rush|ru|enRU|The next consonant closes this syllable. Listen for short U.|الصوت الساكن بيقفل المقطع هنا فصوت U قصير.
+S|sat|sa|enSA|The next consonant closes this syllable. Listen for short A.|الصوت الساكن بيقفل المقطع هنا فصوت A قصير.
+S|set|se|enSE|The next consonant closes this syllable. Listen for short E.|الصوت الساكن بيقفل المقطع هنا فصوت E قصير.
+S|sit|si|enSI|The next consonant closes this syllable. Listen for short I.|الصوت الساكن بيقفل المقطع هنا فصوت I قصير.
+S|sock|so|enSO|The next consonant closes this syllable. Listen for short O.|الصوت الساكن بيقفل المقطع هنا فصوت O قصير.
+S|sun|su|enSU|The next consonant closes this syllable. Listen for short U.|الصوت الساكن بيقفل المقطع هنا فصوت U قصير.
+T|tap|ta|enTA|The next consonant closes this syllable. Listen for short A.|الصوت الساكن بيقفل المقطع هنا فصوت A قصير.
+T|ten|te|enTE|The next consonant closes this syllable. Listen for short E.|الصوت الساكن بيقفل المقطع هنا فصوت E قصير.
+T|tip|ti|enTI|The next consonant closes this syllable. Listen for short I.|الصوت الساكن بيقفل المقطع هنا فصوت I قصير.
+T|top|to|enTO|The next consonant closes this syllable. Listen for short O.|الصوت الساكن بيقفل المقطع هنا فصوت O قصير.
+T|tub|tu|enTU|The next consonant closes this syllable. Listen for short U.|الصوت الساكن بيقفل المقطع هنا فصوت U قصير.
+U|up|u|en_U|The next consonant closes this syllable. Listen for short U.|الصوت الساكن بيقفل المقطع هنا فصوت U قصير.
+U|use|long U|cue_use|Silent e gives U a yoo sound. The verb ends in z.|مع e الساكتة بنقول يو. الفعل بمعنى يستخدم آخره زاي.
+U|rule|long U after R|cue_rule|After R, long U sounds like oo without the y.|بعد R صوت U هنا أوو من غير ياء.
+V|van|va|enVA|The next consonant closes this syllable. Listen for short A.|الصوت الساكن بيقفل المقطع هنا فصوت A قصير.
+V|vet|ve|enVE|The next consonant closes this syllable. Listen for short E.|الصوت الساكن بيقفل المقطع هنا فصوت E قصير.
+V|visit|vi|enVI|The next consonant closes this syllable. Listen for short I.|الصوت الساكن بيقفل المقطع هنا فصوت I قصير.
+V|volleyball|vo|enVO|The next consonant closes this syllable. Listen for short O.|الصوت الساكن بيقفل المقطع هنا فصوت O قصير.
+V|vulture|vu|enVU|The next consonant closes this syllable. Listen for short U.|الصوت الساكن بيقفل المقطع هنا فصوت U قصير.
+W|wag|wa|enWA|The next consonant closes this syllable. Listen for short A.|الصوت الساكن بيقفل المقطع هنا فصوت A قصير.
+W|wet|we|enWE|The next consonant closes this syllable. Listen for short E.|الصوت الساكن بيقفل المقطع هنا فصوت E قصير.
+W|wig|wi|enWI|The next consonant closes this syllable. Listen for short I.|الصوت الساكن بيقفل المقطع هنا فصوت I قصير.
+W|wok|wo|enWO|The next consonant closes this syllable. Listen for short O.|الصوت الساكن بيقفل المقطع هنا فصوت O قصير.
+W|wonder|wu|enWU|The O in wonder sounds like short U in up.|هنا حرف O في wonder صوته زي U في up.
+X|wax|ax|cue_wax|X sounds like ks here. Hear it after the vowel.|صوت X هنا كاف وسين بعد الحرف المتحرك.
+X|next|ex|cue_next|X sounds like ks here. Hear it after the vowel.|صوت X هنا كاف وسين بعد الحرف المتحرك.
+X|mix|ix|cue_mix|X sounds like ks here. Hear it after the vowel.|صوت X هنا كاف وسين بعد الحرف المتحرك.
+X|box|ox|cue_box|X sounds like ks here. Hear it after the vowel.|صوت X هنا كاف وسين بعد الحرف المتحرك.
+X|tux|ux|cue_tux|X sounds like ks here. Hear it after the vowel.|صوت X هنا كاف وسين بعد الحرف المتحرك.
+Y|yam|ya|enYA|The next consonant closes this syllable. Listen for short A.|الصوت الساكن بيقفل المقطع هنا فصوت A قصير.
+Y|yes|ye|enYE|The next consonant closes this syllable. Listen for short E.|الصوت الساكن بيقفل المقطع هنا فصوت E قصير.
+Y|yip|yi|enYI|The next consonant closes this syllable. Listen for short I.|الصوت الساكن بيقفل المقطع هنا فصوت I قصير.
+Y|yonder|yo|enYO|The next consonant closes this syllable. Listen for short O.|الصوت الساكن بيقفل المقطع هنا فصوت O قصير.
+Y|yuck|yu|enYU|The next consonant closes this syllable. Listen for short U.|الصوت الساكن بيقفل المقطع هنا فصوت U قصير.
+Z|zap|za|enZA|The next consonant closes this syllable. Listen for short A.|الصوت الساكن بيقفل المقطع هنا فصوت A قصير.
+Z|zest|ze|enZE|The next consonant closes this syllable. Listen for short E.|الصوت الساكن بيقفل المقطع هنا فصوت E قصير.
+Z|zip|zi|enZI|The next consonant closes this syllable. Listen for short I.|الصوت الساكن بيقفل المقطع هنا فصوت I قصير.
+Z|zombie|zo|enZO|The next consonant closes this syllable. Listen for short O.|الصوت الساكن بيقفل المقطع هنا فصوت O قصير.
+Z|zucchini|zu|cue_zucchini|This borrowed word starts with the oo sound after Z.|دي كلمة من الإيطالي وفيها U طويلة بعد Z.

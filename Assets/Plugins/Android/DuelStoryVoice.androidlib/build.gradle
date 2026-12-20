@@ -1,0 +1,10 @@
+apply plugin: 'com.android.library'
+android {
+    namespace 'com.wordduel.storyvoice'
+    compileSdk getProperty('unity.compileSdkVersion') as int
+    defaultConfig {
+        consumerProguardFiles 'consumer-rules.pro'
+        minSdk getProperty('unity.minSdkVersion') as int
+        targetSdk getProperty('unity.targetSdkVersion') as int
+    }
+}

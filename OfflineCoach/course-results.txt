@@ -1,0 +1,4 @@
+es reference matches 131/131, AI alone 131, false accepts 0, elapsed 00:00:18.0888435
+ar reference matches 140/140, AI alone 140, false accepts 0, elapsed 00:00:44.4222454
+zh reference matches 122/122, AI alone 122, false accepts 0, elapsed 00:01:13.6976471
+en reference matches 110/110, AI alone 110, false accepts 0, elapsed 00:01:23.9314998

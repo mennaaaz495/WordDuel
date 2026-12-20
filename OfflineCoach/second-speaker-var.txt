@@ -1,0 +1,10 @@
+Miss en enBA
+Miss en enBI
+Miss en enGE
+Mismatch en enLA as enLE
+enRA 5 correct
+enRE 5 correct
+enRI 5 correct
+enRO 5 correct
+enRU 5 correct
+en altered matches 107/110, AI alone 96, false accepts 1, elapsed 00:00:38.4378585

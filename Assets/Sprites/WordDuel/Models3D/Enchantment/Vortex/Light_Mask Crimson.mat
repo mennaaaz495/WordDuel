@@ -1,0 +1,190 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!21 &2100000
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: Light_Mask Crimson
+  m_Shader: {fileID: 4800000, guid: 942089c970d2c8c47938d6123a58cd4e, type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords:
+  - ALPHA_FROM_GRAYSCALE
+  - ENABLE_MASK
+  m_InvalidKeywords:
+  - ADDITIVECONFIG_ON
+  - ENABLE_COLOR_RAMP
+  - ENABLE_DECAL
+  - ENABLE_DISSLOVE_VERTEX_COLOR
+  - ENABLE_FOG
+  - ENABLE_MAIN_TEXTURE
+  - ENABLE_SECOND_LAYER
+  - SOFTPARTICLES_ON
+  - _ALPHASOURCE_DEFAULT
+  - _ALPHASOURCE_MAIN
+  - _ALPHA_ADDITIVE
+  - _MAINALPHACHANNEL_A
+  - _MASKROTATION_ROTATE0
+  - _SECONDALPHACHANNEL_A
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: -1
+  stringTagMap: {}
+  disabledShaderPasses: []
+  m_LockedProperties: 
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+    - _DissloveTex:
+        m_Texture: {fileID: 2800000, guid: 275633a6012758545a424f43c515e5c9, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _DissolveTex:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _DistortionTex:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _GlowTex:
+        m_Texture: {fileID: 2800000, guid: 52840ed49ebd2bb448885adacf1831bf, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _GradientTex:
+        m_Texture: {fileID: 4557576151422641482, guid: bbed5b5756a5745448497f43840bba70, type: 2}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _MainTex:
+        m_Texture: {fileID: 2800000, guid: 21c1925ab135d514d840f2ec8735726a, type: 3}
+        m_Scale: {x: 1, y: 0.2}
+        m_Offset: {x: 0, y: 0}
+    - _MaskFlowTex:
+        m_Texture: {fileID: 2800000, guid: 750e50b197f90884ba9d1111899bf90d, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _MaskNoiseTex:
+        m_Texture: {fileID: 2800000, guid: 83e0378cffd3fe349b53df619fc4ba2b, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _MaskTex:
+        m_Texture: {fileID: 2800000, guid: 27369b77e44ed9a41af6c1cd1b631045, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _OffsetNoiseTex:
+        m_Texture: {fileID: 2800000, guid: 9b9f0afc4ae6dbd498aef5b891b4f37f, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _ShineMask:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _ShineTex:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _UVNoise:
+        m_Texture: {fileID: 2800000, guid: f0520e17105af433d81a8c1b7612b405, type: 3}
+        m_Scale: {x: 0, y: 0}
+        m_Offset: {x: 0, y: 0}
+    m_Ints: []
+    m_Floats:
+    - _Alpha: 1
+    - _AlphaFactor: 2
+    - _ApplicationMode: 0
+    - _ColorMask: 15
+    - _ColorSmoothness: 0.675
+    - _ColorThreshold: 0.539
+    - _CullMode: 0
+    - _Cutoff: 0.592
+    - _DisableHDR: 0
+    - _DissloveAmount: 0.16
+    - _DissloveOutlineStep: 0.1
+    - _DissloveRemapMax: 1
+    - _DissloveRemapMin: 0
+    - _DissolveAmount: 0.1
+    - _DissolveOutlineStep: 0.1
+    - _DissolveRemapMax: 1
+    - _DissolveRemapMin: 0
+    - _DissolveSmoothness: 0.1
+    - _DistortionIntensity: 0.5
+    - _DstBlend: 1
+    - _DualColorsEnabled: 0
+    - _DualColorsState: 0
+    - _ForceLDR: 0
+    - _GlobalAlpha: 1
+    - _GlowBlinkEnabled: 0
+    - _GlowBlinkMaxAlpha: 0.5
+    - _GlowBlinkMinAlpha: 0.2
+    - _GlowBlinkSpeed: 1
+    - _GlowSpeedX: 0
+    - _GlowSpeedY: 0
+    - _GradientBlend: 1
+    - _GradientData: 0
+    - _GradientLuminosity: 1
+    - _GrayscaleAlphaPower: 0.17
+    - _InvFade: 5
+    - _MainTexBrightness: 1
+    - _MainTexContrast: 1
+    - _MainTexSpeedX: 0
+    - _MainTexSpeedY: -0.2
+    - _MaskFlowSmoothness: 0.02
+    - _MaskFlowStrength: 0.42
+    - _MaskNoiseIntensity: 1
+    - _MaskRotation: 0
+    - _OffsetAmount: 0.149
+    - _OffsetPower: 1.07
+    - _RenderQueue: 3000
+    - _RenderingMode: 1
+    - _RimFresnel: 5
+    - _RimIntensity: 10
+    - _RimLightFresnel: 5
+    - _RimLightIntensity: 0.55
+    - _ScrollSpeedX: 0
+    - _ScrollSpeedY: 1
+    - _ShineDelay: 0
+    - _ShineEnabled: 0
+    - _ShineGlobalTime: 0
+    - _ShineIntensity: 1
+    - _ShineOffset: 0
+    - _ShineSharpnessLeft: 5
+    - _ShineSharpnessRight: 3
+    - _ShineSpeed: 1
+    - _ShineSyncMode: 0
+    - _ShineWidth: 0.2
+    - _ShineWorldSpace: 0
+    - _SoftParticlesFarFadeDistance: 1
+    - _SoftParticlesNearFadeDistance: 0
+    - _SrcBlend: 1
+    - _UIMode: 0
+    - _UVNoiseBias: 0
+    - _UVNoiseIntensity: 0.1
+    - _UseGradient: 1
+    - _ZTestMode: 4
+    - _ZWrite: 0
+    m_Colors:
+    - _ColorA: {r: 1.4980392, g: 0.25882354, b: 0, a: 1}
+    - _ColorB: {r: 1.4980392, g: 0, b: 0.04355571, a: 1}
+    - _DissloveOutlineColor: {r: 1, g: 1, b: 1, a: 1}
+    - _DissolveOutlineColor: {r: 1, g: 1, b: 1, a: 1}
+    - _DistortionSpeed: {r: 0.1, g: 0.1, b: 0, a: 0}
+    - _GlowColor: {r: 6.3541465, g: 0.34947807, b: 0.15885366, a: 1}
+    - _GlowSpeed: {r: 0.5, g: 0, b: 0, a: 0}
+    - _MaskFlowSpeed: {r: 0, g: 0.5, b: 0, a: 0}
+    - _MaskNoiseSpeed: {r: 1, g: 1, b: 0, a: 0}
+    - _OffsetNoiseOffset: {r: 0, g: 0, b: 0, a: 0}
+    - _OffsetNoiseTiling: {r: 1, g: 1, b: 0, a: 0}
+    - _RimColor: {r: 5.3403134, g: 0.29371724, b: 0.13350783, a: 1}
+    - _RimLightColor: {r: 1, g: 0.055, b: 0.025, a: 1}
+    - _ShineColor: {r: 1, g: 1, b: 1, a: 1}
+    - _ShineDirection: {r: 1, g: 0, b: 0, a: 0}
+    - _ShineRotation: {r: 1, g: 0, b: 0, a: 0}
+    - _ShineWorldDirection: {r: 1, g: 0, b: 0, a: 0}
+    - _TintColor: {r: 0.7490196, g: 0.041196078, b: 0.01872549, a: 1}
+    - _UVNoiseSpeed: {r: 0, g: 0, b: 0, a: -1}
+  m_BuildTextureStacks: []
+  m_AllowLocking: 1

@@ -1,0 +1,20 @@
+{
+  "name": "wordduel-lingolix",
+  "deadline_ms": 9000,
+  "hops": [
+    {
+      "service": "unity",
+      "calls": "speech-bridge",
+      "timeout_ms": 9000,
+      "max_attempts": 1,
+      "idempotent": false
+    },
+    {
+      "service": "speech-bridge",
+      "calls": "lingolix",
+      "timeout_ms": 7000,
+      "max_attempts": 1,
+      "idempotent": false
+    }
+  ]
+}

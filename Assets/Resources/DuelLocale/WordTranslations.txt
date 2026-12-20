@@ -1,0 +1,768 @@
+esagua|water|ماء|agua|水|
+esamigo|friend|صديق|amigo|朋友|
+esavión|airplane|طائرة|avión|飞机|
+esárbol|tree|شجرة|árbol|树|
+esazul|blue|أزرق|azul|蓝色|
+esbarco|boat|قارب|barco|船|
+esbebé|baby|رضيع|bebé|婴儿|
+esboca|mouth|فم|boca|嘴|
+esburro|donkey|حمار|burro|驴|
+esbalón|ball|كرة|balón|球|
+escasa|house|منزل|casa|房子|
+escama|bed|سرير|cama|床|
+escielo|sky|سماء|cielo|天空|
+escine|cinema|سينما|cine|电影院|
+escoco|coconut|جوز الهند|coco|椰子|
+esdedo|finger|إصبع|dedo|手指|
+esdía|day|يوم|día|白天|
+esdado|die|نرد|dado|骰子|
+esdulce|sweet|حلو|dulce|糖果|
+esdiente|tooth|سن|diente|牙齿|
+esestrella|star|نجمة|estrella|星星|
+esescuela|school|مدرسة|escuela|学校|
+eselefante|elephant|فيل|elefante|大象|
+esenero|January|يناير|enero|一月|
+eserizo|hedgehog|قنفذ|erizo|刺猬|
+esflor|flower|زهرة|flor|花|
+esfeliz|happy|سعيد|feliz|快乐|
+esfamilia|family|عائلة|familia|家人|
+esfuego|fire|نار|fuego|火|
+esfruta|fruit|فاكهة|fruta|水果|
+esgato|cat|قط|gato|猫|
+esgallo|rooster|ديك|gallo|公鸡|
+esgente|people|ناس|gente|人们|
+esgol|goal|هدف|gol|进球|
+esgoma|rubber|مطاط|goma|橡皮|
+eshoja|leaf|ورقة|hoja|叶子|
+eshielo|ice|ثلج|hielo|冰|
+eshilo|thread|خيط|hilo|线|
+eshuevo|egg|بيضة|huevo|鸡蛋|
+eshora|hour|ساعة|hora|小时|
+esisla|island|جزيرة|isla|岛|
+esinvierno|winter|شتاء|invierno|冬天|
+esiglesia|church|كنيسة|iglesia|教堂|
+esimán|magnet|مغناطيس|imán|磁铁|
+esidea|idea|فكرة|idea|想法|
+esjardín|garden|حديقة|jardín|花园|
+esjuego|game|لعبة|juego|游戏|
+esjabón|soap|صابون|jabón|肥皂|
+esjirafa|giraffe|زرافة|jirafa|长颈鹿|
+esjugo|juice|عصير|jugo|果汁|
+eskilo|kilogram|كيلوغرام|kilo|千克|
+eskiwi|kiwi|كيوي|kiwi|猕猴桃|
+eskarate|karate|كاراتيه|karate|空手道|
+eskoala|koala|كوالا|koala|考拉|
+eskiosco|kiosk|كشك|kiosco|报刊亭|
+esluna|moon|قمر|luna|月亮|
+esleche|milk|حليب|leche|牛奶|
+eslibro|book|كتاب|libro|书|
+esluz|light|ضوء|luz|光|
+eslápiz|pencil|قلم رصاص|lápiz|铅笔|
+esmano|hand|يد|mano|手|
+esmar|sea|بحر|mar|大海|
+esmesa|table|طاولة|mesa|桌子|
+esmundo|world|عالم|mundo|世界|
+esmono|monkey|قرد|mono|猴子|
+esnube|cloud|سحابة|nube|云|
+esnoche|night|ليل|noche|夜晚|
+esnariz|nose|أنف|nariz|鼻子|
+esnido|nest|عش|nido|鸟巢|
+esniño|boy|ولد|niño|男孩|
+esñandú|rhea|طائر الريا|ñandú|美洲鸵鸟|
+esñame|yam|يام|ñame|山药|
+esaño|year|عام|año|年|
+espiña|pineapple|أناناس|piña|菠萝|
+essueño|dream|حلم|sueño|梦|
+esojo|eye|عين|ojo|眼睛|
+esoso|bear|دب|oso|熊|
+esoro|gold|ذهب|oro|金子|
+esola|wave|موجة|ola|波浪|
+esoveja|sheep|خروف|oveja|绵羊|
+espato|duck|بطة|pato|鸭子|
+espan|bread|خبز|pan|面包|
+espelo|hair|شعر|pelo|头发|
+esperro|dog|كلب|perro|狗|
+esplaya|beach|شاطئ|playa|海滩|
+esqueso|cheese|جبن|queso|奶酪|
+esquince|fifteen|خمسة عشر|quince|十五|
+esquerer|want|يريد|querer|想要|
+esequipo|team|فريق|equipo|队伍|
+esparque|park|حديقة|parque|公园|
+esrana|frog|ضفدع|rana|青蛙|
+esrojo|red|أحمر|rojo|红色|
+esrío|river|نهر|río|河流|
+esrosa|rose|وردة|rosa|玫瑰|
+esreloj|clock|ساعة|reloj|时钟|
+essol|sun|شمس|sol|太阳|
+essilla|chair|كرسي|silla|椅子|
+essopa|soup|حساء|sopa|汤|
+essal|salt|ملح|sal|盐|
+essalto|jump|قفزة|salto|跳|
+estren|train|قطار|tren|火车|
+estaza|cup|كوب|taza|杯子|
+estomate|tomato|طماطم|tomate|西红柿|
+estoro|bull|ثور|toro|公牛|
+estierra|earth|أرض|tierra|地球|
+esuva|grape|عنب|uva|葡萄|
+esuno|one|واحد|uno|一|
+esuniforme|uniform|زي موحد|uniforme|制服|
+esunir|join|يربط|unir|连接|
+esuñas|nails|أظافر|uñas|指甲|
+esvaca|cow|بقرة|vaca|奶牛|
+esvaso|glass|كأس|vaso|玻璃杯|
+esvela|candle|شمعة|vela|蜡烛|
+esvida|life|حياة|vida|生命|
+esverde|green|أخضر|verde|绿色|
+esweb|web|ويب|web|网络|
+eswifi|Wi Fi|واي فاي|wifi|无线网络|
+eswaterpolo|water polo|كرة الماء|waterpolo|水球|
+eswok|wok|مقلاة|wok|炒锅|
+esxilófono|xylophone|إكسيلوفون|xilófono|木琴|
+estaxi|taxi|تاكسي|taxi|出租车|
+eséxito|success|نجاح|éxito|成功|
+esexamen|exam|امتحان|examen|考试|
+estexto|text|نص|texto|文本|
+esyate|yacht|يخت|yate|游艇|
+esyema|yolk|صفار البيض|yema|蛋黄|
+esyogur|yogurt|زبادي|yogur|酸奶|
+esayer|yesterday|أمس|ayer|昨天|
+eszapato|shoe|حذاء|zapato|鞋子|
+eszorro|fox|ثعلب|zorro|狐狸|
+eszanahoria|carrot|جزرة|zanahoria|胡萝卜|
+arأسد|lion|أسد|león|狮子|
+arأمل|hope|أمل|esperanza|希望|
+arاسم|name|اسم|nombre|名字|
+arابن|son|ابن|hijo|儿子|
+arاثنان|two|اثنان|dos|二|
+arباب|door|باب|puerta|门|
+arبيت|house|بيت|casa|房子|
+arبحر|sea|بحر|mar|大海|
+arبطة|duck|بطة|pato|鸭子|
+arبستان|garden|بستان|jardín|花园|
+arتفاح|apples|تفاح|manzanas|苹果|
+arتمر|dates|تمر|dátiles|椰枣|
+arتاج|crown|تاج|corona|王冠|
+arتوت|berries|توت|bayas|浆果|
+arتين|figs|تين|higos|无花果|
+arثعلب|fox|ثعلب|zorro|狐狸|
+arثوب|garment|ثوب|prenda|衣服|
+arثلج|snow|ثلج|nieve|雪|
+arثور|bull|ثور|toro|公牛|
+arثلاثة|three|ثلاثة|tres|三|
+arجمل|camel|جمل|camello|骆驼|
+arجسر|bridge|جسر|puente|桥|
+arجبل|mountain|جبل|montaña|山|
+arجزر|carrots|جزر|zanahorias|胡萝卜|
+arجرس|bell|جرس|campana|铃铛|
+arحصان|horse|حصان|caballo|马|
+arحوت|whale|حوت|ballena|鲸鱼|
+arحليب|milk|حليب|leche|牛奶|
+arحديقة|garden|حديقة|jardín|花园|
+arحبل|rope|حبل|cuerda|绳子|
+arخبز|bread|خبز|pan|面包|
+arخروف|sheep|خروف|oveja|绵羊|
+arخيار|cucumber|خيار|pepino|黄瓜|
+arخاتم|ring|خاتم|anillo|戒指|
+arخوخ|peach|خوخ|melocotón|桃子|
+arدب|bear|دب|oso|熊|
+arدفتر|notebook|دفتر|cuaderno|笔记本|
+arدراجة|bicycle|دراجة|bicicleta|自行车|
+arدجاجة|chicken|دجاجة|pollo|鸡|
+arدار|home|دار|hogar|家|
+arذهب|gold|ذهب|oro|金子|
+arذرة|corn|ذرة|maíz|玉米|
+arذئب|wolf|ذئب|lobo|狼|
+arذيل|tail|ذيل|cola|尾巴|
+arذراع|arm|ذراع|brazo|手臂|
+arرمان|pomegranate|رمان|granada|石榴|
+arريشة|feather|ريشة|pluma|羽毛|
+arرمل|sand|رمل|arena|沙子|
+arرجل|man|رجل|hombre|男人|
+arربيع|spring|ربيع|primavera|春天|
+arزهرة|flower|زهرة|flor|花|
+arزرافة|giraffe|زرافة|jirafa|长颈鹿|
+arزيتون|olives|زيتون|aceitunas|橄榄|
+arزجاج|glass|زجاج|vaso|玻璃杯|
+arزورق|boat|زورق|barco|船|
+arسمكة|fish|سمكة|pez|鱼|
+arسماء|sky|سماء|cielo|天空|
+arساعة|clock|ساعة|reloj|时钟|
+arسفينة|ship|سفينة|buque|轮船|
+arسوق|market|سوق|mercado|市场|
+arشمس|sun|شمس|sol|太阳|
+arشجرة|tree|شجرة|árbol|树|
+arشاي|tea|شاي|té|茶|
+arشارع|street|شارع|calle|街道|
+arشمعة|candle|شمعة|vela|蜡烛|
+arصورة|picture|صورة|imagen|图片|
+arصقر|falcon|صقر|halcón|猎鹰|
+arصندوق|box|صندوق|caja|盒子|
+arصابون|soap|صابون|jabón|肥皂|
+arصديق|friend|صديق|amigo|朋友|
+arضفدع|frog|ضفدع|rana|青蛙|
+arضرس|tooth|ضرس|diente|牙齿|
+arضوء|light|ضوء|luz|光|
+arضيف|guest|ضيف|invitado|客人|
+arضحك|laughter|ضحك|risa|笑声|
+arطائر|bird|طائر|pájaro|鸟|
+arطاولة|table|طاولة|mesa|桌子|
+arطفل|child|طفل|niño|小孩|
+arطريق|road|طريق|camino|道路|
+arطائرة|airplane|طائرة|avión|飞机|
+arظرف|envelope|ظرف|sobre|信封|
+arظل|shadow|ظل|sombra|影子|
+arظبي|gazelle|ظبي|gacela|瞪羚|
+arظهر|back|ظهر|espalda|背部|
+arنظارة|glasses|نظارة|gafas|眼镜|
+arعين|eye|عين|ojo|眼睛|
+arعصفور|bird|عصفور|pájaro|鸟|
+arعسل|honey|عسل|miel|蜂蜜|
+arعنب|grapes|عنب|uvas|葡萄|
+arعلم|flag|علم|bandera|旗帜|
+arغزال|gazelle|غزال|gacela|瞪羚|
+arغيمة|cloud|غيمة|nube|云|
+arغابة|forest|غابة|bosque|森林|
+arغراب|crow|غراب|cuervo|乌鸦|
+arغروب|sunset|غروب|atardecer|日落|
+arفيل|elephant|فيل|elefante|大象|
+arفم|mouth|فم|boca|嘴|
+arفراشة|butterfly|فراشة|mariposa|蝴蝶|
+arفاكهة|fruit|فاكهة|fruta|水果|
+arفنجان|cup|فنجان|taza|杯子|
+arقمر|moon|قمر|luna|月亮|
+arقلم|pen|قلم|bolígrafo|笔|
+arقطة|cat|قطة|gato|猫|
+arقرد|monkey|قرد|mono|猴子|
+arقارب|boat|قارب|barco|船|
+arكتاب|book|كتاب|libro|书|
+arكرة|ball|كرة|pelota|球|
+arكلب|dog|كلب|perro|狗|
+arكرسي|chair|كرسي|silla|椅子|
+arكوب|cup|كوب|taza|杯子|
+arليمون|lemon|ليمون|limón|柠檬|
+arليل|night|ليل|noche|夜晚|
+arلعبة|toy|لعبة|juguete|玩具|
+arلسان|tongue|لسان|lengua|舌头|
+arلوز|almonds|لوز|almendras|杏仁|
+arموز|bananas|موز|plátanos|香蕉|
+arماء|water|ماء|agua|水|
+arمفتاح|key|مفتاح|llave|钥匙|
+arمدرسة|school|مدرسة|escuela|学校|
+arمركب|boat|مركب|barco|船|
+arنجم|star|نجم|estrella|星星|
+arنحلة|bee|نحلة|abeja|蜜蜂|
+arنهر|river|نهر|río|河流|
+arنافذة|window|نافذة|ventana|窗户|
+arنور|light|نور|luz|光|
+arهلال|crescent|هلال|luna creciente|新月|
+arهاتف|phone|هاتف|teléfono|电话|
+arهدية|gift|هدية|regalo|礼物|
+arهواء|air|هواء|aire|空气|
+arهرم|pyramid|هرم|pirámide|金字塔|
+arورد|roses|ورد|rosas|玫瑰花|
+arولد|boy|ولد|niño|男孩|
+arورقة|paper|ورقة|papel|纸|
+arوجه|face|وجه|cara|脸|
+arوقت|time|وقت|tiempo|时间|
+arيد|hand|يد|mano|手|
+arيوم|day|يوم|día|白天|
+arيمامة|dove|يمامة|paloma|鸽子|
+arياسمين|jasmine|ياسمين|jazmín|茉莉花|
+arيمين|right|يمين|derecha|右边|
+zh人们|people|ناس|gente|人们|rénmen
+zh人口|population|سكان|población|人口|rénkǒu
+zh工人|worker|عامل|trabajador|工人|gōngrén
+zh大人|adult|بالغ|adulto|大人|dàren
+zh好人|good person|شخص طيب|buena persona|好人|hǎorén
+zh高山|high mountain|جبل عال|montaña alta|高山|gāoshān
+zh山水|landscape|منظر طبيعي|paisaje|山水|shānshuǐ
+zh山顶|summit|قمة|cima|山顶|shāndǐng
+zh山路|mountain path|طريق جبلي|sendero de montaña|山路|shānlù
+zh火山|volcano|بركان|volcán|火山|huǒshān
+zh水果|fruit|فاكهة|fruta|水果|shuǐguǒ
+zh开水|boiled water|ماء مغلي|agua hervida|开水|kāishuǐ
+zh水杯|cup|كوب|taza|水杯|shuǐbēi
+zh河水|river water|مياه النهر|agua de río|河水|héshuǐ
+zh雨水|rainwater|ماء المطر|agua de lluvia|雨水|yǔshuǐ
+zh火车|train|قطار|tren|火车|huǒchē
+zh火柴|match|عود ثقاب|cerilla|火柴|huǒchái
+zh大火|big fire|حريق|gran incendio|大火|dàhuǒ
+zh火花|spark|شرارة|chispa|火花|huǒhuā
+zh生日|birthday|عيد ميلاد|cumpleaños|生日|shēngrì
+zh日记|diary|مذكرات|diario|日记|rìjì
+zh日出|sunrise|شروق|amanecer|日出|rìchū
+zh日子|days|أيام|días|日子|rìzi
+zh日光|sunlight|ضوء الشمس|luz solar|日光|rìguāng
+zh月亮|moon|قمر|luna|月亮|yuèliang
+zh月光|moonlight|ضوء القمر|luz de luna|月光|yuèguāng
+zh月饼|mooncake|كعكة القمر|pastel de luna|月饼|yuèbǐng
+zh月份|month|شهر|mes|月份|yuèfèn
+zh一月|January|يناير|enero|一月|yīyuè
+zh天空|sky|سماء|cielo|天空|tiānkōng
+zh今天|today|اليوم|hoy|今天|jīntiān
+zh天天|every day|يوميًا|cada día|天天|tiāntiān
+zh明天|tomorrow|غدًا|mañana|明天|míngtiān
+zh天气|weather|طقس|clima|天气|tiānqì
+zh大家|everyone|الجميع|todos|大家|dàjiā
+zh大门|gate|بوابة|portón|大门|dàmén
+zh大山|mountain|جبل|montaña|大山|dàshān
+zh大象|elephant|فيل|elefante|大象|dàxiàng
+zh小鸟|bird|عصفور|pájaro|小鸟|xiǎoniǎo
+zh小猫|kitten|قطة صغيرة|gatito|小猫|xiǎomāo
+zh小狗|puppy|جرو|cachorro|小狗|xiǎogǒu
+zh小手|little hand|يد صغيرة|manita|小手|xiǎoshǒu
+zh小鱼|little fish|سمكة صغيرة|pececito|小鱼|xiǎoyú
+zh好吃|tasty|لذيذ|sabroso|好吃|hǎochī
+zh你好|hello|مرحبًا|hola|你好|nǐhǎo
+zh好看|beautiful|جميل|hermoso|好看|hǎokàn
+zh好听|pleasant sounding|عذب|agradable al oído|好听|hǎotīng
+zh学生|student|طالب|estudiante|学生|xuésheng
+zh学校|school|مدرسة|escuela|学校|xuéxiào
+zh学习|study|دراسة|estudiar|学习|xuéxí
+zh同学|classmate|زميل|compañero de clase|同学|tóngxué
+zh上学|attend school|يدرس بالمدرسة|ir a la escuela|上学|shàngxué
+zh生活|life|حياة|vida|生活|shēnghuó
+zh生气|angry|غاضب|enfadado|生气|shēngqì
+zh医生|doctor|طبيب|médico|医生|yīshēng
+zh书包|schoolbag|حقيبة مدرسة|mochila escolar|书包|shūbāo
+zh看书|read|يقرأ|leer|看书|kànshū
+zh书店|bookstore|مكتبة بيع|librería|书店|shūdiàn
+zh书本|books|كتب|libros|书本|shūběn
+zh读书|read|يقرأ|leer|读书|dúshū
+zh家人|family|عائلة|familia|家人|jiārén
+zh回家|return home|يعود للبيت|volver a casa|回家|huíjiā
+zh家里|at home|في البيت|en casa|家里|jiālǐ
+zh国家|country|دولة|país|国家|guójiā
+zh手机|phone|هاتف|teléfono|手机|shǒujī
+zh手表|watch|ساعة يد|reloj de pulsera|手表|shǒubiǎo
+zh洗手|wash hands|يغسل يديه|lavarse las manos|洗手|xǐshǒu
+zh左手|left hand|يد يسرى|mano izquierda|左手|zuǒshǒu
+zh门口|doorway|مدخل الباب|entrada de la casa|门口|ménkǒu
+zh出口|exit|مخرج|salida|出口|chūkǒu
+zh入口|entrance|مدخل|entrada|入口|rùkǒu
+zh口水|saliva|لعاب|saliva|口水|kǒushuǐ
+zh汽车|car|سيارة|coche|汽车|qìchē
+zh车站|station|محطة|estación|车站|chēzhàn
+zh开车|drive|يقود|conducir|开车|kāichē
+zh车门|car door|باب السيارة|puerta del coche|车门|chēmén
+zh开门|open door|يفتح الباب|abrir la puerta|开门|kāimén
+zh关门|close door|يغلق الباب|cerrar la puerta|关门|guānmén
+zh房门|room door|باب الغرفة|puerta de la habitación|房门|fángmén
+zh木头|wood|خشب|madera|木头|mùtou
+zh木马|rocking horse|حصان هزاز|caballito de madera|木马|mùmǎ
+zh木门|wooden door|باب خشبي|puerta de madera|木门|mùmén
+zh木工|carpentry|نجارة|carpintería|木工|mùgōng
+zh树木|trees|أشجار|árboles|树木|shùmù
+zh花园|garden|حديقة|jardín|花园|huāyuán
+zh花朵|blossom|زهرة|flor|花朵|huāduǒ
+zh花生|peanut|فول سوداني|cacahuete|花生|huāshēng
+zh红花|red flower|زهرة حمراء|flor roja|红花|hónghuā
+zh开花|bloom|يزهر|florecer|开花|kāihuā
+zh下雨|rain|تمطر|lluvia|下雨|xiàyǔ
+zh雨衣|raincoat|معطف مطر|impermeable|雨衣|yǔyī
+zh雨伞|umbrella|مظلة|paraguas|雨伞|yǔsǎn
+zh大雨|heavy rain|مطر غزير|lluvia fuerte|大雨|dàyǔ
+zh白色|white|أبيض|blanco|白色|báisè
+zh白天|daytime|نهار|de día|白天|báitiān
+zh白云|white cloud|سحابة بيضاء|nube blanca|白云|báiyún
+zh白纸|white paper|ورق أبيض|papel blanco|白纸|báizhǐ
+zh白菜|cabbage|ملفوف|col|白菜|báicài
+zh红色|red|أحمر|rojo|红色|hóngsè
+zh红茶|black tea|شاي أسود|té negro|红茶|hóngchá
+zh红包|envelope|ظرف أحمر|sobre|红包|hóngbāo
+zh红灯|traffic light|إشارة حمراء|semáforo|红灯|hóngdēng
+zh白猫|white cat|قط أبيض|gato blanco|白猫|báimāo
+zh黑猫|black cat|قط أسود|gato negro|黑猫|hēimāo
+zh花猫|spotted cat|قط مرقط|gato manchado|花猫|huāmāo
+zh熊猫|panda|باندا|panda|熊猫|xióngmāo
+zh大狗|big dog|كلب كبير|perro grande|大狗|dàgǒu
+zh黑狗|black dog|كلب أسود|perro negro|黑狗|hēigǒu
+zh白狗|white dog|كلب أبيض|perro blanco|白狗|báigǒu
+zh狗熊|bear|دب|oso|狗熊|gǒuxióng
+zh金鱼|goldfish|سمكة ذهبية|pez dorado|金鱼|jīnyú
+zh鱼肉|fish meat|لحم السمك|carne de pescado|鱼肉|yúròu
+zh大鱼|big fish|سمكة كبيرة|pez grande|大鱼|dàyú
+zh钓鱼|fishing|صيد السمك|pescar|钓鱼|diàoyú
+zh飞鸟|flying bird|طائر محلق|pájaro en vuelo|飞鸟|fēiniǎo
+zh鸟儿|birds|طيور|pájaros|鸟儿|niǎor
+zh鸟蛋|eggs|بيض الطيور|huevos|鸟蛋|niǎodàn
+zh鸟巢|nest|عش|nido|鸟巢|niǎocháo
+zh小马|pony|مهر|poni|小马|xiǎomǎ
+zh马车|carriage|عربة حصان|carruaje|马车|mǎchē
+zh马路|road|طريق|camino|马路|mǎlù
+zh白马|white horse|حصان أبيض|caballo blanco|白马|báimǎ
+esaire|air|هواء|aire|空气|
+esal|to the|إلى الـ|al|到|
+esala|wing|جناح|ala|翅膀|
+esalto|tall|طويل|alto|高|
+esamar|to love|يحب|amar|爱|
+esamo|I love|أحب|amo|我爱|
+esamor|love|حب|amor|爱情|
+esarte|art|فن|arte|艺术|
+esbeso|kiss|قبلة|beso|吻|
+esbien|well|بخير|bien|好|
+esbota|boot|حذاء برقبة|bota|靴子|
+esbus|bus|حافلة|bus|公共汽车|
+escafé|coffee|قهوة|café|咖啡|
+escal|lime|جير|cal|青柠|
+escara|face|وجه|cara|脸|
+escarta|letter|رسالة|carta|信|
+escola|tail|ذيل|cola|尾巴|
+escome|eats|يأكل|come|吃|
+escon|with|مع|con|和|
+esda|gives|يعطي|da|给|
+esdar|to give|يعطي|dar|给予|
+esde|of|من|de|的|
+esdel|of the|من الـ|del|的|
+esdos|two|اثنان|dos|二|
+esel|the|الـ|el|定冠词|
+esen|in|في|en|在|
+eses|is|يكون|es|是|
+esfin|end|نهاية|fin|结束|
+esfue|was|كان|fue|曾是|
+esgas|gas|غاز|gas|气体|
+eshay|there is|يوجد|hay|有|
+eshoy|today|اليوم|hoy|今天|
+esir|to go|يذهب|ir|去|
+esjuega|plays|يلعب|juega|玩|
+esla|the|الـ|la|定冠词|
+eslado|side|جانب|lado|旁边|
+eslago|lake|بحيرة|lago|湖|
+eslas|the (plural)|الـ للجمع|las|复数定冠词|
+esle|to him or her|له أو لها|le|给他或她|
+eslo|it|إياه|lo|它|
+esloca|crazy (feminine)|مجنونة|loca|疯狂的（阴性）|
+esloco|crazy|مجنون|loco|疯狂的|
+eslos|the (plural)|الـ للجمع|los|复数定冠词|
+esmal|badly|بشكل سيئ|mal|糟糕地|
+esmalo|bad|سيئ|malo|坏的|
+esmapa|map|خريطة|mapa|地图|
+esme|me|إياي|me|我|
+esmes|month|شهر|mes|月|
+esmi|my|خاصتي|mi|我的|
+esmiel|honey|عسل|miel|蜂蜜|
+esmis|my (plural)|خاصتي للجمع|mis|我的（复数）|
+esmuy|very|جدا|muy|非常|
+esmás|more|أكثر|más|更多|
+esmí|me|أنا|mí|我|
+esniña|girl|فتاة|niña|女孩|
+esno|no|لا|no|不|
+esnos|us|نحن|nos|我们|
+esos|you (plural)|أنتم|os|你们|
+espalo|stick|عصا|palo|棍子|
+espaso|step|خطوة|paso|步|
+espaz|peace|سلام|paz|和平|
+espera|pear|كمثرى|pera|梨|
+espeso|weight|وزن|peso|重量|
+espez|fish|سمكة|pez|鱼|
+espie|foot|قدم|pie|脚|
+espiso|floor|طابق|piso|地板|
+espor|through|عبر|por|通过|
+espuro|pure|نقي|puro|纯净的|
+esreal|real|حقيقي|real|真实的|
+esrey|king|ملك|rey|国王|
+esrico|rich|غني|rico|富有的|
+esrisa|laughter|ضحك|risa|笑声|
+esropa|clothes|ملابس|ropa|衣服|
+essaber|to know|يعرف|saber|知道|
+esse|oneself|نفسه|se|自己|
+essea|may be|قد يكون|sea|可能是|
+esser|to be|يكون|ser|是|
+essi|if|إذا|si|如果|
+essin|without|بدون|sin|没有|
+esson|they are|هم|son|他们是|
+essu|his or her|له أو لها|su|他或她的|
+essur|south|جنوب|sur|南方|
+essus|their|لهم|sus|他们的|
+essí|yes|نعم|sí|是的|
+estan|so|بهذا القدر|tan|如此|
+este|you|إياك|te|你|
+estres|three|ثلاثة|tres|三|
+estu|your|خاصتك|tu|你的|
+estus|your (plural)|خاصتك للجمع|tus|你的（复数）|
+esté|tea|شاي|té|茶|
+estú|you|أنت|tú|你|
+esun|a|أداة نكرة|un|一个|
+esva|goes|يذهب|va|去|
+esver|to see|يرى|ver|看见|
+esvino|wine|نبيذ|vino|葡萄酒|
+esvoy|I go|أذهب|voy|我去|
+esvoz|voice|صوت|voz|嗓音|
+esyo|I|أنا|yo|我|
+esél|he|هو|él|他|
+arأب|father|أب|padre|父亲|
+arأخ|brother|أخ|hermano|兄弟|
+arأخت|sister|أخت|hermana|姐妹|
+arأرض|earth|أرض|tierra|地球|
+arأكل|ate|أكل|comió|吃了|
+arأم|mother|أم|madre|母亲|
+arأو|or|أو|o|或者|
+arبر|land|بر|tierra|陆地|
+arبرد|cold|برد|frío|寒冷|
+arبل|rather|بل|más bien|而是|
+arبنت|girl|بنت|niña|女孩|
+arثمر|fruit|ثمر|fruta|水果|
+arجد|grandfather|جد|abuelo|爷爷|
+arحب|love|حب|amor|爱情|
+arحبر|ink|حبر|tinta|墨水|
+arحجر|stone|حجر|piedra|石头|
+arحر|heat|حر|calor|热|
+arحرف|letter|حرف|carta|信|
+arحلم|dream|حلم|sueño|梦|
+arحمل|carried|حمل|llevó|搬了|
+arخال|maternal uncle|خال|tío materno|舅舅|
+arخبر|news|خبر|noticias|新闻|
+arخير|goodness|خير|bondad|善良|
+arدرس|lesson|درس|lección|课|
+arدم|blood|دم|sangre|血|
+arدين|religion|دين|religión|宗教|
+arرأس|head|رأس|cabeza|头|
+arربح|profit|ربح|ganancia|利润|
+arرز|rice|رز|arroz|米饭|
+arرسم|drawing|رسم|dibujo|图画|
+arروح|spirit|روح|espíritu|精神|
+arسر|secret|سر|secreto|秘密|
+arسفر|travel|سفر|viaje|旅行|
+arسمك|fish|سمك|pez|鱼|
+arسنة|year|سنة|año|年|
+arشجر|trees|شجر|árboles|树木|
+arشرب|drank|شرب|bebió|喝了|
+arشهر|month|شهر|mes|月|
+arصوت|sound|صوت|sonido|声音|
+arضرب|hit|ضرب|golpeó|打了|
+arطير|birds|طير|pájaros|鸟类|
+arعم|paternal uncle|عم|tío paterno|叔叔|
+arعمل|work|عمل|trabajo|工作|
+arعن|about|عن|sobre|关于|
+arعيد|festival|عيد|fiesta|节日|
+arفتح|opened|فتح|abrió|打开了|
+arفرح|joy|فرح|alegría|喜悦|
+arفكر|thought|فكر|pensamiento|思想|
+arفن|art|فن|arte|艺术|
+arفي|in|في|en|在|
+arقد|may|قد|puede|可能|
+arقدم|foot|قدم|pie|脚|
+arقرأ|read|قرأ|leer|阅读|
+arقط|cat|قط|gato|猫|
+arقلب|heart|قلب|corazón|心|
+arكان|was|كان|era|曾是|
+arكتب|books|كتب|libros|书本|
+arكم|how many|كم|cuántos|多少|
+arلا|no|لا|no|不|
+arلبن|milk|لبن|leche|牛奶|
+arلعب|played|لعب|jugó|玩了|
+arلم|did not|لم|no hizo|没有做|
+arلن|will not|لن|no hará|将不会|
+arلو|if|لو|si|如果|
+arما|what|ما|qué|什么|
+arمطر|rain|مطر|lluvia|雨|
+arمع|with|مع|con|和|
+arملك|king|ملك|rey|国王|
+arمن|from|من|de|来自|
+arنار|fire|نار|fuego|火|
+arنمل|ants|نمل|hormigas|蚂蚁|
+arهل|question marker|هل|partícula interrogativa|疑问词|
+arهم|they|هم|ellos|他们|
+arهن|they (feminine)|هن|ellas|她们|
+arهو|he|هو|él|他|
+arهي|she|هي|ella|她|
+arوردة|rose|وردة|rosa|玫瑰|
+arوطن|homeland|وطن|patria|祖国|
+arيا|calling someone|يا|para llamar a alguien|呼唤某人|
+zh书|book|كتاب|libro|书|shū
+zh书生|scholar|دارس|sabio|书生|shūshēng
+zh人|person|شخص|persona|人|rén
+zh口|mouth|فم|boca|口|kǒu
+zh大|big|كبير|grande|大|dà
+zh大学|university|جامعة|universidad|大学|dàxué
+zh大手|big hand|يد كبيرة|mano grande|大手|dà shǒu
+zh大水|flood|فيضان|inundación|大水|dàshuǐ
+zh大猫|big cat|قطة كبيرة|gato grande|大猫|dà māo
+zh大车|large vehicle|عربة كبيرة|vehículo grande|大车|dàchē
+zh大马|big horse|حصان كبير|caballo grande|大马|dà mǎ
+zh天|sky|سماء|cielo|天|tiān
+zh天山|Tian Shan mountains|جبال تيان شان|montañas Tian Shan|天山|Tiānshān
+zh天水|Tianshui city|مدينة تيانشوي|ciudad de Tianshui|天水|Tiānshuǐ
+zh天生|natural|فطري|natural|天生|tiānshēng
+zh好|good|جيد|bueno|好|hǎo
+zh好书|good book|كتاب جيد|buen libro|好书|hǎo shū
+zh好天|fine day|يوم جميل|buen día|好天|hǎo tiān
+zh学|to learn|يتعلم|aprender|学|xué
+zh家|home|بيت|hogar|家|jiā
+zh家门|front door|باب البيت|puerta principal|家门|jiāmén
+zh小|small|صغير|pequeño|小|xiǎo
+zh小人|petty person|شخص دنيء|persona mezquina|小人|xiǎorén
+zh小学|primary school|مدرسة ابتدائية|escuela primaria|小学|xiǎoxué
+zh小山|hill|تل|colina|小山|xiǎoshān
+zh小车|small car|سيارة صغيرة|coche pequeño|小车|xiǎochē
+zh小雨|light rain|مطر خفيف|lluvia ligera|小雨|xiǎoyǔ
+zh山|mountain|جبل|montaña|山|shān
+zh山火|wildfire|حريق جبلي|incendio forestal|山火|shānhuǒ
+zh手|hand|يد|mano|手|shǒu
+zh日|day|يوم|día|日|rì
+zh日月|sun and moon|الشمس والقمر|sol y luna|日月|rìyuè
+zh月|moon|قمر|luna|月|yuè
+zh木|wood|خشب|madera|木|mù
+zh水|water|ماء|agua|水|shuǐ
+zh水手|sailor|بحار|marinero|水手|shuǐshǒu
+zh火|fire|نار|fuego|火|huǒ
+zh狗|dog|كلب|perro|狗|gǒu
+zh猫|cat|قطة|gato|猫|māo
+zh生|birth|ولادة|nacimiento|生|shēng
+zh白|white|أبيض|blanco|白|bái
+zh白日|daytime|نهار|de día|白日|báirì
+zh白花|white flower|زهرة بيضاء|flor blanca|白花|bái huā
+zh白鸟|white bird|طائر أبيض|pájaro blanco|白鸟|bái niǎo
+zh红|red|أحمر|rojo|红|hóng
+zh花|flower|زهرة|flor|花|huā
+zh花木|flowers and trees|زهور وأشجار|flores y árboles|花木|huāmù
+zh车|vehicle|عربة|vehículo|车|chē
+zh门|door|باب|puerta|门|mén
+zh雨|rain|مطر|lluvia|雨|yǔ
+zh马|horse|حصان|caballo|马|mǎ
+zh鱼|fish|سمكة|pez|鱼|yú
+zh鱼口|fish mouth|فم سمكة|boca del pez|鱼口|yú kǒu
+zh鸟|bird|طائر|pájaro|鸟|niǎo
+encat|pet that meows|قطة|gato|猫|
+endog|pet that barks|كلب|perro|狗|
+ensun|lights the day|شمس|sol|太阳|
+enbook|pages to read|كتاب|libro|书|
+enpen|writing tool|قلم|bolígrafo|笔|
+enink|liquid for writing|حبر|tinta|墨水|
+encup|holds a drink|كوب|taza|杯子|
+enhat|worn on your head|قبعة|sombrero|帽子|
+enbat|flying mammal|خفاش|murciélago|蝙蝠|
+enbed|furniture for sleeping|سرير|cama|床|
+enred|color of a ripe tomato|أحمر|rojo|红色|
+enrun|move fast on foot|يجري|correr|跑|
+ensit|rest on a chair|يجلس|sentarse|坐|
+enbox|container with sides|صندوق|caja|盒子|
+enbag|carries things|حقيبة|bolsa|袋子|
+enrat|large rodent|جرذ|rata|老鼠|
+enfox|animal with a bushy tail|ثعلب|zorro|狐狸|
+enfish|animal with fins|سمكة|pez|鱼|
+enegg|laid by a hen|بيضة|huevo|鸡蛋|
+enant|small insect|نملة|hormiga|蚂蚁|
+enlog|piece of a tree|جذع|tronco|原木|
+ennet|mesh for catching fish|شبكة|red|网|
+entop|highest part|قمة|cima|顶部|
+enbus|large passenger vehicle|حافلة|autobús|公共汽车|
+encar|vehicle with four wheels|سيارة|coche|汽车|
+enstar|shines at night|نجمة|estrella|星星|
+enmoon|orbits Earth|قمر|luna|月亮|
+entree|plant with a trunk|شجرة|árbol|树|
+enbird|animal with feathers|طائر|pájaro|鸟|
+enrain|water from clouds|مطر|lluvia|雨|
+enring|jewelry for a finger|خاتم|anillo|戒指|
+endoor|entrance to a room|باب|puerta|门|
+enchair|seat with a back|كرسي|silla|椅子|
+enpaper|material to write on|ورق|papel|纸|
+enstory|tale|قصة|cuento|故事|
+enread|understand written words|يقرأ|leer|阅读|
+enpage|one side of a sheet|صفحة|página|页|
+enowl|night bird|بومة|búho|猫头鹰|
+enlamp|gives light|مصباح|lámpara|灯|
+endesk|table for studying|مكتب|escritorio|书桌|
+enmap|shows places|خريطة|mapa|地图|
+enkey|opens a lock|مفتاح|llave|钥匙|
+enduck|bird that quacks|بطة|pato|鸭子|
+enpig|farm animal that oinks|خنزير|cerdo|猪|
+enmilk|white drink|حليب|leche|牛奶|
+enjam|fruit spread|مربى|mermelada|果酱|
+enfan|moves air|مروحة|ventilador|风扇|
+enhen|female chicken|دجاجة|gallina|母鸡|
+endad|father|أب|papá|爸爸|
+enrabbit|animal with long ears|أرنب|conejo|兔子|
+enleg|limb used for walking|ساق|pierna|腿|
+enhot|very warm|ساخن|caliente|热的|
+enwet|covered in water|مبلل|mojado|湿的|
+enpet|animal kept at home|حيوان أليف|mascota|宠物|
+enten|number after nine|عشرة|diez|十|
+enyes|opposite of no|نعم|sí|是的|
+ennut|seed with a shell|مكسرات|fruto seco|坚果|
+envan|vehicle for carrying goods|شاحنة صغيرة|furgoneta|面包车|
+enzoo|place to see animals|حديقة حيوان|zoológico|动物园|
+enzip|closes a bag|سحاب|cremallera|拉链|
+enmud|wet soil|طين|barro|泥巴|
+enrock|large stone|صخرة|roca|岩石|
+enhug|hold someone close|عناق|abrazo|拥抱|
+engift|present|هدية|regalo|礼物|
+encity|large town|مدينة|ciudad|城市|
+enjet|fast aircraft|طائرة نفاثة|avión a reacción|喷气式飞机|
+enpot|container for cooking|قدر|olla|锅|
+enpan|shallow cooking dish|مقلاة|sartén|平底锅|
+ensock|worn on the foot|جورب|calcetín|袜子|
+enox|strong farm animal|ثور|buey|牛|
+enup|toward the sky|فوق|arriba|向上|
+enyam|root vegetable|بطاطا|ñame|山药|
+envet|animal doctor|طبيب بيطري|veterinario|兽医|
+enwig|hair you can wear|شعر مستعار|peluca|假发|
+enfin|helps a fish swim|زعنفة|aleta|鱼鳍|
+entap|controls running water|صنبور|grifo|水龙头|
+enape|ape|قرد كبير|simio|猿|
+enbit|bit|قطعة صغيرة|pedacito|小块|
+enbun|bun|خبزة صغيرة|panecillo|小面包|
+encent|cent|سنت|centavo|分币|
+encot|cot|سرير صغير|cama pequeña|小床|
+enden|den|عرين|guarida|兽穴|
+endip|dip|يغمس|sumergir|蘸|
+eneagle|eagle|نسر|águila|鹰|
+enfed|fed|أطعم|alimentó|喂了|
+enfun|fun|متعة|diversión|乐趣|
+engap|gap|فجوة|hueco|空隙|
+enget|get|يحصل على|obtener|得到|
+engot|got|حصل على|obtuvo|得到了|
+engum|gum|علكة|chicle|口香糖|
+engem|gem|جوهرة|gema|宝石|
+engiant|giant|عملاق|gigante|巨人|
+enhip|hip|ورك|cadera|髋部|
+enice|ice|ثلج|hielo|冰|
+enjig|jig|رقصة سريعة|danza rápida|快步舞|
+enjog|jog|يهرول|trotar|慢跑|
+enjug|jug|إبريق|jarra|水壶|
+enkangaroo|kangaroo|كنغر|canguro|袋鼠|
+enkelp|kelp|طحلب بحري|alga marina|海带|
+enkit|kit|مجموعة أدوات|juego de herramientas|工具包|
+enkoala|koala|كوالا|koala|考拉|
+enkung|kung|المقطع الأول من كونغ فو|inicio de kung fu|功夫的第一个音|
+enlap|lap|حِجر الجالس|regazo|膝上|
+enlid|lid|غطاء|tapa|盖子|
+enluck|luck|حظ|suerte|运气|
+enmat|mat|حصيرة|estera|垫子|
+enmet|met|قابل|conoció|遇见了|
+enmop|mop|ممسحة|fregona|拖把|
+ennap|nap|قيلولة|siesta|小睡|
+ennip|nip|يقرص|pellizcar|捏|
+ennod|nod|يومئ برأسه|asentir|点头|
+enopen|open|يفتح|abrir|打开|
+enpuff|puff|نفخة|soplo|一口气|
+enquack|quack|صوت البطة|graznido de pato|鸭叫声|
+enquest|quest|مهمة بحث|búsqueda|探索|
+enquick|quick|سريع|rápido|快的|
+enquote|quote|يقتبس|citar|引用|
+enqueen|queen|ملكة|reina|女王|
+enrip|rip|يمزّق|rasgar|撕开|
+enrush|rush|يندفع بسرعة|apresurarse|迅速冲去|
+ensat|sat|جلس|se sentó|坐下了|
+enset|set|مجموعة|conjunto|一组|
+entip|tip|نصيحة|consejo|建议|
+entub|tub|حوض استحمام|bañera|浴缸|
+enuse|use|يستخدم|usar|使用|
+enrule|rule|قاعدة|regla|规则|
+envisit|visit|يزور|visitar|拜访|
+envolleyball|volleyball|كرة طائرة|voleibol|排球|
+envulture|vulture|نسر آكل الجيف|buitre|秃鹫|
+enwag|wag|يهز ذيله|menear la cola|摇尾巴|
+enwok|wok|مقلاة عميقة|wok|炒锅|
+enwonder|wonder|يتساءل|preguntarse|想知道|
+enwax|wax|شمع|cera|蜡|
+ennext|next|التالي|siguiente|下一个|
+enmix|mix|يخلط|mezclar|混合|
+entux|tux|بدلة سهرة|esmoquin|晚礼服|
+enyip|yip|نباح قصير|ladrido agudo|短促的狗叫声|
+enyonder|yonder|هناك بعيدًا|allá lejos|那边|
+enyuck|yuck|تعبير عن الاشمئزاز|¡qué asco!|真恶心|
+enzap|zap|يصعق|dar una descarga|电击|
+enzest|zest|قشر الحمضيات المبشور|ralladura de cítricos|柑橘皮屑|
+enzombie|zombie|زومبي|zombi|僵尸|
+enzucchini|zucchini|كوسة|calabacín|西葫芦|

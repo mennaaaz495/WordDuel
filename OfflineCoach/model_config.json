@@ -1,0 +1,26 @@
+{
+  "format": "onnx",
+  "quantization": "dynamic int8 (QInt8 weights, per tensor)",
+  "input": {
+    "name": "audio",
+    "shape": ["batch", "samples"],
+    "dtype": "float32",
+    "sample_rate": 16000,
+    "channels": 1,
+    "normalization": "per utterance: subtract the mean, divide by the standard deviation (+1e-7)"
+  },
+  "output": {
+    "name": "logits",
+    "shape": ["batch", "frames", 127],
+    "frame_seconds": 0.02,
+    "meaning": "unnormalised CTC scores; apply log_softmax over the last axis"
+  },
+  "vocabulary": "vocab.json (ids 0-124); id 125 is <s> and 126 is </s>, never emitted",
+  "ctc_blank_id": 124,
+  "non_phone_ids": {
+    "word_gap": 0,
+    "unknown": [4, 5, 123],
+    "note": "treat these as blank when aligning; they are not speech sounds"
+  },
+  "phone_tokens": "ARPAbet phones (as in the CMU Pronouncing Dictionary), with stress digits 0/1/2 on vowels. A trailing * marks a distorted phone and <DEL> a deleted one; for scoring, the canonical phone's family is its plain and stressed forms, without * or <DEL>."
+}

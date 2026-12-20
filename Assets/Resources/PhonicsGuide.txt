@@ -1,0 +1,24 @@
+# word|display|isolated clip or - for whole word|level|listening cue
+cent|CE|-|1|C sounds like S in cent.
+city|CI|-|1|C sounds like S in city.
+quack|QUA|-|2|Hear the KW at the start.
+quest|QUE|-|2|Listen for KW, then the E in bed.
+quick|QUI|-|2|Listen for KW, then the I in bit.
+squash|SQUA|-|2|Listen for KW after S.
+quilt|QUI|-|2|Listen for KW, then the I in bit.
+wax|AX|-|2|X sounds like KS at the end.
+next|EX|-|2|Listen for KS before T.
+mix|IX|-|2|Listen for KS at the end.
+box|OX|-|1|Listen for KS at the end.
+tux|UX|-|2|Listen for KS at the end.
+koala|KO|-|2|Listen for the long O.
+kung|KU|-|2|The U is like the vowel in book.
+wonder|WO|-|2|Here O sounds like the U in sun.
+zoo|ZOO|-|1|OO sounds like the vowel in moon.
+zucchini|ZU|-|2|Listen to the first vowel as in zoo.
+rat|RA|RA|1|Listen for the short A in cat.
+red|RE|RE|1|Listen for the short E in bed.
+rip|RI|RI|1|Listen for the short I in bit.
+rock|RO|RO|1|Listen for the vowel in hot.
+rush|RU|RU|1|Listen for the short U in sun.
+rabbit|RA|RA|1|Listen for the short A in rabbit.

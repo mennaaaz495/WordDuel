@@ -1,0 +1,95 @@
+Miss en enBA
+Mismatch en enBA as enBE
+Miss en enBI
+Miss en enBO
+Miss en enBU
+Miss en enCA
+Miss en enCE
+Miss en enCI
+Miss en enCO
+Miss en enCU
+Miss en enDA
+Miss en enDE
+Miss en enDI
+Miss en enDO
+Miss en enDU
+Miss en enFA
+Mismatch en enFA as enFE
+Miss en enFE
+Miss en enFI
+Miss en enFO
+Miss en enFU
+Miss en enGE
+Miss en enGI
+Miss en enHA
+Miss en enHI
+Miss en enHO
+Miss en enHU
+Miss en enJA
+Mismatch en enJA as enJE
+Miss en enJE
+Miss en enKA
+Miss en enKE
+Miss en enKI
+Miss en enKO
+Miss en enKU
+Miss en enLA
+Mismatch en enLA as enLE
+Miss en enLE
+Miss en enLI
+Miss en enMA
+Miss en enMI
+Miss en enMO
+Miss en enMU
+Miss en enNA
+Miss en enNE
+Miss en enNI
+Miss en enNO
+Miss en enPA
+Miss en enPE
+Miss en enPI
+Miss en enPO
+Miss en enPU
+Miss en enQE
+Miss en enQI
+enRA 2 unclear
+Miss en enRA
+Mismatch en enRA as enRE
+enRE 4 phones
+enRI 2 wrong
+Miss en enRI
+enRO 5 correct
+enRU 2 unclear
+Miss en enRU
+Miss en enSE
+Miss en enSI
+Miss en enSO
+Miss en enTA
+Miss en enTE
+Miss en enTI
+Miss en enTO
+Miss en enTU
+Miss en enVA
+Miss en enVE
+Miss en enVI
+Miss en enVU
+Miss en enWA
+Mismatch en enWA as enWE
+Miss en enWI
+Miss en enWO
+Miss en enWU
+Miss en enXE
+Miss en enXI
+Miss en enYA
+Miss en enYE
+Miss en enYI
+Miss en enYU
+Miss en enZA
+Mismatch en enZA as enZE
+Miss en enZE
+Miss en enZI
+Miss en enZO
+Mismatch en en_A as en_E
+Miss en en_I
+Miss en en_U
+en altered matches 29/110, AI alone 25, false accepts 8, elapsed 00:00:18.9133609

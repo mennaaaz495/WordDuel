@@ -1,0 +1,7 @@
+Miss es es19
+Miss es es24
+es altered matches 25/27, AI alone 24, false accepts 0, elapsed 00:00:04.1245608
+ar altered matches 28/28, AI alone 28, false accepts 0, elapsed 00:00:07.4432053
+Miss zh zh20
+zh altered matches 27/28, AI alone 25, false accepts 0, elapsed 00:00:11.1073854
+en altered matches 110/110, AI alone 106, false accepts 0, elapsed 00:00:47.6823508

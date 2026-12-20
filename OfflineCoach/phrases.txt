@@ -1,0 +1,110 @@
+en_A|ae
+en_E|eh
+en_I|ih
+en_O|aa
+en_U|ah
+enBA|b ae
+enBE|b eh
+enBI|b ih
+enBO|b aa
+enBU|b ah
+enCA|k ae
+enCE|k eh
+enCI|k ih
+enCO|k aa
+enCU|k ah
+enDA|d ae
+enDE|d eh
+enDI|d ih
+enDO|d aa
+enDU|d ah
+enFA|f ae
+enFE|f eh
+enFI|f ih
+enFO|f aa
+enFU|f ah
+enGA|g ae
+enGE|g eh
+enGI|g ih
+enGO|g aa
+enGU|g ah
+enHA|h ae
+enHE|h eh
+enHI|h ih
+enHO|h aa
+enHU|h ah
+enJA|jh ae
+enJE|jh eh
+enJI|jh ih
+enJO|jh aa
+enJU|jh ah
+enKA|k ae
+enKE|k eh
+enKI|k ih
+enKO|k aa
+enKU|k ah
+enLA|l ae
+enLE|l eh
+enLI|l ih
+enLO|l aa
+enLU|l ah
+enMA|m ae
+enME|m eh
+enMI|m ih
+enMO|m aa
+enMU|m ah
+enNA|n ae
+enNE|n eh
+enNI|n ih
+enNO|n aa
+enNU|n ah
+enPA|p ae
+enPE|p eh
+enPI|p ih
+enPO|p aa
+enPU|p ah
+enQA|k w ae
+enQE|k w eh
+enQI|k w ih
+enQO|k w aa
+enQU|k w ah
+enRA|r ae
+enRE|r eh
+enRI|r ih
+enRO|r aa
+enRU|r ah
+enSA|s ae
+enSE|s eh
+enSI|s ih
+enSO|s aa
+enSU|s ah
+enTA|t ae
+enTE|t eh
+enTI|t ih
+enTO|t aa
+enTU|t ah
+enVA|v ae
+enVE|v eh
+enVI|v ih
+enVO|v aa
+enVU|v ah
+enWA|w ae
+enWE|w eh
+enWI|w ih
+enWO|w aa
+enWU|w ah
+enXA|k s ae
+enXE|k s eh
+enXI|k s ih
+enXO|k s aa
+enXU|k s ah
+enYA|y ae
+enYE|y eh
+enYI|y ih
+enYO|y aa
+enYU|y ah
+enZA|z ae
+enZE|z eh
+enZI|z ih
+enZO|z aa
+enZU|z ah

@@ -1,0 +1,701 @@
+esagua|water|ماء
+esamigo|friend|صديق
+esavión|airplane|طائرة
+esárbol|tree|شجرة
+esazul|blue|أزرق
+esbarco|boat|قارب
+esbebé|baby|رضيع
+esboca|mouth|فم
+esburro|donkey|حمار
+esbalón|ball|كرة
+escasa|house|منزل
+escama|bed|سرير
+escielo|sky|سماء
+escine|cinema|سينما
+escoco|coconut|جوز الهند
+esdedo|finger|إصبع
+esdía|day|يوم
+esdado|die|نرد
+esdulce|sweet|حلو
+esdiente|tooth|سن
+esestrella|star|نجمة
+esescuela|school|مدرسة
+eselefante|elephant|فيل
+esenero|January|يناير
+eserizo|hedgehog|قنفذ
+esflor|flower|زهرة
+esfeliz|happy|سعيد
+esfamilia|family|عائلة
+esfuego|fire|نار
+esfruta|fruit|فاكهة
+esgato|cat|قط
+esgallo|rooster|ديك
+esgente|people|ناس
+esgol|goal|هدف
+esgoma|rubber|مطاط
+eshoja|leaf|ورقة
+eshielo|ice|ثلج
+eshilo|thread|خيط
+eshuevo|egg|بيضة
+eshora|hour|ساعة
+esisla|island|جزيرة
+esinvierno|winter|شتاء
+esiglesia|church|كنيسة
+esimán|magnet|مغناطيس
+esidea|idea|فكرة
+esjardín|garden|حديقة
+esjuego|game|لعبة
+esjabón|soap|صابون
+esjirafa|giraffe|زرافة
+esjugo|juice|عصير
+eskilo|kilogram|كيلوغرام
+eskiwi|kiwi|كيوي
+eskarate|karate|كاراتيه
+eskoala|koala|كوالا
+eskiosco|kiosk|كشك
+esluna|moon|قمر
+esleche|milk|حليب
+eslibro|book|كتاب
+esluz|light|ضوء
+eslápiz|pencil|قلم رصاص
+esmano|hand|يد
+esmar|sea|بحر
+esmesa|table|طاولة
+esmundo|world|عالم
+esmono|monkey|قرد
+esnube|cloud|سحابة
+esnoche|night|ليل
+esnariz|nose|أنف
+esnido|nest|عش
+esniño|boy|ولد
+esñandú|rhea|طائر الريا
+esñame|yam|يام
+esaño|year|عام
+espiña|pineapple|أناناس
+essueño|dream|حلم
+esojo|eye|عين
+esoso|bear|دب
+esoro|gold|ذهب
+esola|wave|موجة
+esoveja|sheep|خروف
+espato|duck|بطة
+espan|bread|خبز
+espelo|hair|شعر
+esperro|dog|كلب
+esplaya|beach|شاطئ
+esqueso|cheese|جبن
+esquince|fifteen|خمسة عشر
+esquerer|want|يريد
+esequipo|team|فريق
+esparque|park|حديقة
+esrana|frog|ضفدع
+esrojo|red|أحمر
+esrío|river|نهر
+esrosa|rose|وردة
+esreloj|clock|ساعة
+essol|sun|شمس
+essilla|chair|كرسي
+essopa|soup|حساء
+essal|salt|ملح
+essalto|jump|قفزة
+estren|train|قطار
+estaza|cup|كوب
+estomate|tomato|طماطم
+estoro|bull|ثور
+estierra|earth|أرض
+esuva|grape|عنب
+esuno|one|واحد
+esuniforme|uniform|زي موحد
+esunir|join|يربط
+esuñas|nails|أظافر
+esvaca|cow|بقرة
+esvaso|glass|كأس
+esvela|candle|شمعة
+esvida|life|حياة
+esverde|green|أخضر
+esweb|web|ويب
+eswifi|Wi Fi|واي فاي
+eswaterpolo|water polo|كرة الماء
+eswok|wok|مقلاة
+esxilófono|xylophone|إكسيلوفون
+estaxi|taxi|تاكسي
+eséxito|success|نجاح
+esexamen|exam|امتحان
+estexto|text|نص
+esyate|yacht|يخت
+esyema|yolk|صفار البيض
+esyogur|yogurt|زبادي
+esayer|yesterday|أمس
+eszapato|shoe|حذاء
+eszorro|fox|ثعلب
+eszanahoria|carrot|جزرة
+arأسد|lion|lion
+arأمل|hope|hope
+arاسم|name|name
+arابن|son|son
+arاثنان|two|two
+arباب|door|door
+arبيت|house|house
+arبحر|sea|sea
+arبطة|duck|duck
+arبستان|garden|garden
+arتفاح|apples|apples
+arتمر|dates|dates
+arتاج|crown|crown
+arتوت|berries|berries
+arتين|figs|figs
+arثعلب|fox|fox
+arثوب|garment|garment
+arثلج|snow|snow
+arثور|bull|bull
+arثلاثة|three|three
+arجمل|camel|camel
+arجسر|bridge|bridge
+arجبل|mountain|mountain
+arجزر|carrots|carrots
+arجرس|bell|bell
+arحصان|horse|horse
+arحوت|whale|whale
+arحليب|milk|milk
+arحديقة|garden|garden
+arحبل|rope|rope
+arخبز|bread|bread
+arخروف|sheep|sheep
+arخيار|cucumber|cucumber
+arخاتم|ring|ring
+arخوخ|peach|peach
+arدب|bear|bear
+arدفتر|notebook|notebook
+arدراجة|bicycle|bicycle
+arدجاجة|chicken|chicken
+arدار|home|home
+arذهب|gold|gold
+arذرة|corn|corn
+arذئب|wolf|wolf
+arذيل|tail|tail
+arذراع|arm|arm
+arرمان|pomegranate|pomegranate
+arريشة|feather|feather
+arرمل|sand|sand
+arرجل|man|man
+arربيع|spring|spring
+arزهرة|flower|flower
+arزرافة|giraffe|giraffe
+arزيتون|olives|olives
+arزجاج|glass|glass
+arزورق|boat|boat
+arسمكة|fish|fish
+arسماء|sky|sky
+arساعة|clock|clock
+arسفينة|ship|ship
+arسوق|market|market
+arشمس|sun|sun
+arشجرة|tree|tree
+arشاي|tea|tea
+arشارع|street|street
+arشمعة|candle|candle
+arصورة|picture|picture
+arصقر|falcon|falcon
+arصندوق|box|box
+arصابون|soap|soap
+arصديق|friend|friend
+arضفدع|frog|frog
+arضرس|tooth|tooth
+arضوء|light|light
+arضيف|guest|guest
+arضحك|laughter|laughter
+arطائر|bird|bird
+arطاولة|table|table
+arطفل|child|child
+arطريق|road|road
+arطائرة|airplane|airplane
+arظرف|envelope|envelope
+arظل|shadow|shadow
+arظبي|gazelle|gazelle
+arظهر|back|back
+arنظارة|glasses|glasses
+arعين|eye|eye
+arعصفور|bird|bird
+arعسل|honey|honey
+arعنب|grapes|grapes
+arعلم|flag|flag
+arغزال|gazelle|gazelle
+arغيمة|cloud|cloud
+arغابة|forest|forest
+arغراب|crow|crow
+arغروب|sunset|sunset
+arفيل|elephant|elephant
+arفم|mouth|mouth
+arفراشة|butterfly|butterfly
+arفاكهة|fruit|fruit
+arفنجان|cup|cup
+arقمر|moon|moon
+arقلم|pen|pen
+arقطة|cat|cat
+arقرد|monkey|monkey
+arقارب|boat|boat
+arكتاب|book|book
+arكرة|ball|ball
+arكلب|dog|dog
+arكرسي|chair|chair
+arكوب|cup|cup
+arليمون|lemon|lemon
+arليل|night|night
+arلعبة|toy|toy
+arلسان|tongue|tongue
+arلوز|almonds|almonds
+arموز|bananas|bananas
+arماء|water|water
+arمفتاح|key|key
+arمدرسة|school|school
+arمركب|boat|boat
+arنجم|star|star
+arنحلة|bee|bee
+arنهر|river|river
+arنافذة|window|window
+arنور|light|light
+arهلال|crescent|crescent
+arهاتف|phone|phone
+arهدية|gift|gift
+arهواء|air|air
+arهرم|pyramid|pyramid
+arورد|roses|roses
+arولد|boy|boy
+arورقة|paper|paper
+arوجه|face|face
+arوقت|time|time
+arيد|hand|hand
+arيوم|day|day
+arيمامة|dove|dove
+arياسمين|jasmine|jasmine
+arيمين|right|right
+zh人们|people|ناس|rénmen
+zh人口|population|سكان|rénkǒu
+zh工人|worker|عامل|gōngrén
+zh大人|adult|بالغ|dàren
+zh好人|good person|شخص طيب|hǎorén
+zh高山|high mountain|جبل عال|gāoshān
+zh山水|landscape|منظر طبيعي|shānshuǐ
+zh山顶|summit|قمة|shāndǐng
+zh山路|mountain path|طريق جبلي|shānlù
+zh火山|volcano|بركان|huǒshān
+zh水果|fruit|فاكهة|shuǐguǒ
+zh开水|boiled water|ماء مغلي|kāishuǐ
+zh水杯|cup|كوب|shuǐbēi
+zh河水|river water|مياه النهر|héshuǐ
+zh雨水|rainwater|ماء المطر|yǔshuǐ
+zh火车|train|قطار|huǒchē
+zh火柴|match|عود ثقاب|huǒchái
+zh大火|big fire|حريق|dàhuǒ
+zh火花|spark|شرارة|huǒhuā
+zh生日|birthday|عيد ميلاد|shēngrì
+zh日记|diary|مذكرات|rìjì
+zh日出|sunrise|شروق|rìchū
+zh日子|days|أيام|rìzi
+zh日光|sunlight|ضوء الشمس|rìguāng
+zh月亮|moon|قمر|yuèliang
+zh月光|moonlight|ضوء القمر|yuèguāng
+zh月饼|mooncake|كعكة القمر|yuèbǐng
+zh月份|month|شهر|yuèfèn
+zh一月|January|يناير|yīyuè
+zh天空|sky|سماء|tiānkōng
+zh今天|today|اليوم|jīntiān
+zh天天|every day|يوميًا|tiāntiān
+zh明天|tomorrow|غدًا|míngtiān
+zh天气|weather|طقس|tiānqì
+zh大家|everyone|الجميع|dàjiā
+zh大门|gate|بوابة|dàmén
+zh大山|mountain|جبل|dàshān
+zh大象|elephant|فيل|dàxiàng
+zh小鸟|bird|عصفور|xiǎoniǎo
+zh小猫|kitten|قطة صغيرة|xiǎomāo
+zh小狗|puppy|جرو|xiǎogǒu
+zh小手|little hand|يد صغيرة|xiǎoshǒu
+zh小鱼|little fish|سمكة صغيرة|xiǎoyú
+zh好吃|tasty|لذيذ|hǎochī
+zh你好|hello|مرحبًا|nǐhǎo
+zh好看|beautiful|جميل|hǎokàn
+zh好听|pleasant sounding|عذب|hǎotīng
+zh学生|student|طالب|xuésheng
+zh学校|school|مدرسة|xuéxiào
+zh学习|study|دراسة|xuéxí
+zh同学|classmate|زميل|tóngxué
+zh上学|attend school|يدرس بالمدرسة|shàngxué
+zh生活|life|حياة|shēnghuó
+zh生气|angry|غاضب|shēngqì
+zh医生|doctor|طبيب|yīshēng
+zh书包|schoolbag|حقيبة مدرسة|shūbāo
+zh看书|read|يقرأ|kànshū
+zh书店|bookstore|مكتبة بيع|shūdiàn
+zh书本|books|كتب|shūběn
+zh读书|read|يقرأ|dúshū
+zh家人|family|عائلة|jiārén
+zh回家|return home|يعود للبيت|huíjiā
+zh家里|at home|في البيت|jiālǐ
+zh国家|country|دولة|guójiā
+zh手机|phone|هاتف|shǒujī
+zh手表|watch|ساعة يد|shǒubiǎo
+zh洗手|wash hands|يغسل يديه|xǐshǒu
+zh左手|left hand|يد يسرى|zuǒshǒu
+zh门口|doorway|مدخل الباب|ménkǒu
+zh出口|exit|مخرج|chūkǒu
+zh入口|entrance|مدخل|rùkǒu
+zh口水|saliva|لعاب|kǒushuǐ
+zh汽车|car|سيارة|qìchē
+zh车站|station|محطة|chēzhàn
+zh开车|drive|يقود|kāichē
+zh车门|car door|باب السيارة|chēmén
+zh开门|open door|يفتح الباب|kāimén
+zh关门|close door|يغلق الباب|guānmén
+zh房门|room door|باب الغرفة|fángmén
+zh木头|wood|خشب|mùtou
+zh木马|rocking horse|حصان هزاز|mùmǎ
+zh木门|wooden door|باب خشبي|mùmén
+zh木工|carpentry|نجارة|mùgōng
+zh树木|trees|أشجار|shùmù
+zh花园|garden|حديقة|huāyuán
+zh花朵|blossom|زهرة|huāduǒ
+zh花生|peanut|فول سوداني|huāshēng
+zh红花|red flower|زهرة حمراء|hónghuā
+zh开花|bloom|يزهر|kāihuā
+zh下雨|rain|تمطر|xiàyǔ
+zh雨衣|raincoat|معطف مطر|yǔyī
+zh雨伞|umbrella|مظلة|yǔsǎn
+zh大雨|heavy rain|مطر غزير|dàyǔ
+zh白色|white|أبيض|báisè
+zh白天|daytime|نهار|báitiān
+zh白云|white cloud|سحابة بيضاء|báiyún
+zh白纸|white paper|ورق أبيض|báizhǐ
+zh白菜|cabbage|ملفوف|báicài
+zh红色|red|أحمر|hóngsè
+zh红茶|black tea|شاي أسود|hóngchá
+zh红包|envelope|ظرف أحمر|hóngbāo
+zh红灯|traffic light|إشارة حمراء|hóngdēng
+zh白猫|white cat|قط أبيض|báimāo
+zh黑猫|black cat|قط أسود|hēimāo
+zh花猫|spotted cat|قط مرقط|huāmāo
+zh熊猫|panda|باندا|xióngmāo
+zh大狗|big dog|كلب كبير|dàgǒu
+zh黑狗|black dog|كلب أسود|hēigǒu
+zh白狗|white dog|كلب أبيض|báigǒu
+zh狗熊|bear|دب|gǒuxióng
+zh金鱼|goldfish|سمكة ذهبية|jīnyú
+zh鱼肉|fish meat|لحم السمك|yúròu
+zh大鱼|big fish|سمكة كبيرة|dàyú
+zh钓鱼|fishing|صيد السمك|diàoyú
+zh飞鸟|flying bird|طائر محلق|fēiniǎo
+zh鸟儿|birds|طيور|niǎor
+zh鸟蛋|eggs|بيض الطيور|niǎodàn
+zh鸟巢|nest|عش|niǎocháo
+zh小马|pony|مهر|xiǎomǎ
+zh马车|carriage|عربة حصان|mǎchē
+zh马路|road|طريق|mǎlù
+zh白马|white horse|حصان أبيض|báimǎ
+esaire|air|هواء
+esal|to the|إلى الـ
+esala|wing|جناح
+esalto|tall|طويل
+esamar|to love|يحب
+esamo|I love|أحب
+esamor|love|حب
+esarte|art|فن
+esbeso|kiss|قبلة
+esbien|well|بخير
+esbota|boot|حذاء برقبة
+esbus|bus|حافلة
+escafé|coffee|قهوة
+escal|lime|جير
+escara|face|وجه
+escarta|letter|رسالة
+escola|tail|ذيل
+escome|eats|يأكل
+escon|with|مع
+esda|gives|يعطي
+esdar|to give|يعطي
+esde|of|من
+esdel|of the|من الـ
+esdos|two|اثنان
+esel|the|الـ
+esen|in|في
+eses|is|يكون
+esfin|end|نهاية
+esfue|was|كان
+esgas|gas|غاز
+eshay|there is|يوجد
+eshoy|today|اليوم
+esir|to go|يذهب
+esjuega|plays|يلعب
+esla|the|الـ
+eslado|side|جانب
+eslago|lake|بحيرة
+eslas|the (plural)|الـ للجمع
+esle|to him or her|له أو لها
+eslo|it|إياه
+esloca|crazy (feminine)|مجنونة
+esloco|crazy|مجنون
+eslos|the (plural)|الـ للجمع
+esmal|badly|بشكل سيئ
+esmalo|bad|سيئ
+esmapa|map|خريطة
+esme|me|إياي
+esmes|month|شهر
+esmi|my|خاصتي
+esmiel|honey|عسل
+esmis|my (plural)|خاصتي للجمع
+esmuy|very|جدا
+esmás|more|أكثر
+esmí|me|أنا
+esniña|girl|فتاة
+esno|no|لا
+esnos|us|نحن
+esos|you (plural)|أنتم
+espalo|stick|عصا
+espaso|step|خطوة
+espaz|peace|سلام
+espera|pear|كمثرى
+espeso|weight|وزن
+espez|fish|سمكة
+espie|foot|قدم
+espiso|floor|طابق
+espor|through|عبر
+espuro|pure|نقي
+esreal|real|حقيقي
+esrey|king|ملك
+esrico|rich|غني
+esrisa|laughter|ضحك
+esropa|clothes|ملابس
+essaber|to know|يعرف
+esse|oneself|نفسه
+essea|may be|قد يكون
+esser|to be|يكون
+essi|if|إذا
+essin|without|بدون
+esson|they are|هم
+essu|his or her|له أو لها
+essur|south|جنوب
+essus|their|لهم
+essí|yes|نعم
+estan|so|بهذا القدر
+este|you|إياك
+estres|three|ثلاثة
+estu|your|خاصتك
+estus|your (plural)|خاصتك للجمع
+esté|tea|شاي
+estú|you|أنت
+esun|a|أداة نكرة
+esva|goes|يذهب
+esver|to see|يرى
+esvino|wine|نبيذ
+esvoy|I go|أذهب
+esvoz|voice|صوت
+esyo|I|أنا
+esél|he|هو
+arأب|father|والد
+arأخ|brother|شقيق
+arأخت|sister|شقيقة
+arأرض|earth|يابسة
+arأكل|ate|تناول الطعام
+arأم|mother|والدة
+arأو|or|أو
+arبر|land|يابسة
+arبرد|cold|برودة
+arبل|rather|بل
+arبنت|girl|فتاة
+arثمر|fruit|ثمار
+arجد|grandfather|والد الأب أو الأم
+arحب|love|محبة
+arحبر|ink|سائل الكتابة
+arحجر|stone|صخر
+arحر|heat|حرارة
+arحرف|letter|حرف
+arحلم|dream|منام
+arحمل|carried|رفع
+arخال|maternal uncle|أخو الأم
+arخبر|news|نبأ
+arخير|goodness|خير
+arدرس|lesson|درس
+arدم|blood|دم
+arدين|religion|ديانة
+arرأس|head|رأس
+arربح|profit|مكسب
+arرز|rice|أرز
+arرسم|drawing|رسم
+arروح|spirit|روح
+arسر|secret|سر
+arسفر|travel|رحلة
+arسمك|fish|أسماك
+arسنة|year|عام
+arشجر|trees|أشجار
+arشرب|drank|شرب
+arشهر|month|شهر
+arصوت|sound|صوت
+arضرب|hit|ضرب
+arطير|birds|طيور
+arعم|paternal uncle|أخو الأب
+arعمل|work|عمل
+arعن|about|بخصوص
+arعيد|festival|احتفال
+arفتح|opened|فتح
+arفرح|joy|سعادة
+arفكر|thought|تفكير
+arفن|art|فن
+arفي|in|داخل
+arقد|may|ربما
+arقدم|foot|قدم
+arقرأ|read|قرأ
+arقط|cat|هر
+arقلب|heart|قلب
+arكان|was|كان
+arكتب|books|كتب
+arكم|how many|كم
+arلا|no|لا
+arلبن|milk|حليب
+arلعب|played|لعب
+arلم|did not|لم
+arلن|will not|لن
+arلو|if|إذا
+arما|what|ماذا
+arمطر|rain|مطر
+arمع|with|برفقة
+arملك|king|ملك
+arمن|from|من
+arنار|fire|نار
+arنمل|ants|نمل
+arهل|question marker|أداة استفهام
+arهم|they|هم
+arهن|they (feminine)|هن
+arهو|he|هو
+arهي|she|هي
+arوردة|rose|زهرة
+arوطن|homeland|بلد
+arيا|calling someone|أداة نداء
+zh书|book|كتاب|shū
+zh书生|scholar|دارس|shūshēng
+zh人|person|شخص|rén
+zh口|mouth|فم|kǒu
+zh大|big|كبير|dà
+zh大学|university|جامعة|dàxué
+zh大手|big hand|يد كبيرة|dà shǒu
+zh大水|flood|فيضان|dàshuǐ
+zh大猫|big cat|قطة كبيرة|dà māo
+zh大车|large vehicle|عربة كبيرة|dàchē
+zh大马|big horse|حصان كبير|dà mǎ
+zh天|sky|سماء|tiān
+zh天山|Tian Shan mountains|جبال تيان شان|Tiānshān
+zh天水|Tianshui city|مدينة تيانشوي|Tiānshuǐ
+zh天生|natural|فطري|tiānshēng
+zh好|good|جيد|hǎo
+zh好书|good book|كتاب جيد|hǎo shū
+zh好天|fine day|يوم جميل|hǎo tiān
+zh学|to learn|يتعلم|xué
+zh家|home|بيت|jiā
+zh家门|front door|باب البيت|jiāmén
+zh小|small|صغير|xiǎo
+zh小人|petty person|شخص دنيء|xiǎorén
+zh小学|primary school|مدرسة ابتدائية|xiǎoxué
+zh小山|hill|تل|xiǎoshān
+zh小车|small car|سيارة صغيرة|xiǎochē
+zh小雨|light rain|مطر خفيف|xiǎoyǔ
+zh山|mountain|جبل|shān
+zh山火|wildfire|حريق جبلي|shānhuǒ
+zh手|hand|يد|shǒu
+zh日|day|يوم|rì
+zh日月|sun and moon|الشمس والقمر|rìyuè
+zh月|moon|قمر|yuè
+zh木|wood|خشب|mù
+zh水|water|ماء|shuǐ
+zh水手|sailor|بحار|shuǐshǒu
+zh火|fire|نار|huǒ
+zh狗|dog|كلب|gǒu
+zh猫|cat|قطة|māo
+zh生|birth|ولادة|shēng
+zh白|white|أبيض|bái
+zh白日|daytime|نهار|báirì
+zh白花|white flower|زهرة بيضاء|bái huā
+zh白鸟|white bird|طائر أبيض|bái niǎo
+zh红|red|أحمر|hóng
+zh花|flower|زهرة|huā
+zh花木|flowers and trees|زهور وأشجار|huāmù
+zh车|vehicle|عربة|chē
+zh门|door|باب|mén
+zh雨|rain|مطر|yǔ
+zh马|horse|حصان|mǎ
+zh鱼|fish|سمكة|yú
+zh鱼口|fish mouth|فم سمكة|yú kǒu
+zh鸟|bird|طائر|niǎo
+encat|pet that meows|قطة
+endog|pet that barks|كلب
+ensun|lights the day|شمس
+enbook|pages to read|كتاب
+enpen|writing tool|قلم
+enink|liquid for writing|حبر
+encup|holds a drink|كوب
+enhat|worn on your head|قبعة
+enbat|flying mammal|خفاش
+enbed|furniture for sleeping|سرير
+enred|color of a ripe tomato|أحمر
+enrun|move fast on foot|يجري
+ensit|rest on a chair|يجلس
+enbox|container with sides|صندوق
+enbag|carries things|حقيبة
+enrat|large rodent|جرذ
+enfox|animal with a bushy tail|ثعلب
+enfish|animal with fins|سمكة
+enegg|laid by a hen|بيضة
+enant|small insect|نملة
+enlog|piece of a tree|جذع
+ennet|mesh for catching fish|شبكة
+entop|highest part|قمة
+enbus|large passenger vehicle|حافلة
+encar|vehicle with four wheels|سيارة
+enstar|shines at night|نجمة
+enmoon|orbits Earth|قمر
+entree|plant with a trunk|شجرة
+enbird|animal with feathers|طائر
+enrain|water from clouds|مطر
+enring|jewelry for a finger|خاتم
+endoor|entrance to a room|باب
+enchair|seat with a back|كرسي
+enpaper|material to write on|ورق
+enstory|tale|قصة
+enread|understand written words|يقرأ
+enpage|one side of a sheet|صفحة
+enowl|night bird|بومة
+enlamp|gives light|مصباح
+endesk|table for studying|مكتب
+enmap|shows places|خريطة
+enkey|opens a lock|مفتاح
+enduck|bird that quacks|بطة
+enpig|farm animal that oinks|خنزير
+enmilk|white drink|حليب
+enjam|fruit spread|مربى
+enfan|moves air|مروحة
+enhen|female chicken|دجاجة
+endad|father|أب
+enrabbit|animal with long ears|أرنب
+enleg|limb used for walking|ساق
+enhot|very warm|ساخن
+enwet|covered in water|مبلل
+enpet|animal kept at home|حيوان أليف
+enten|number after nine|عشرة
+enyes|opposite of no|نعم
+ennut|seed with a shell|مكسرات
+envan|vehicle for carrying goods|شاحنة صغيرة
+enzoo|place to see animals|حديقة حيوان
+enzip|closes a bag|سحاب
+enmud|wet soil|طين
+enrock|large stone|صخرة
+enhug|hold someone close|عناق
+engift|present|هدية
+encity|large town|مدينة
+enjet|fast aircraft|طائرة نفاثة
+enpot|container for cooking|قدر
+enpan|shallow cooking dish|مقلاة
+ensock|worn on the foot|جورب
+enox|strong farm animal|ثور
+enup|toward the sky|فوق
+enyam|root vegetable|بطاطا
+envet|animal doctor|طبيب بيطري
+enwig|hair you can wear|شعر مستعار
+enfin|helps a fish swim|زعنفة
+entap|controls running water|صنبور

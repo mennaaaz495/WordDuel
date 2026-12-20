@@ -1,0 +1,55 @@
+cue_ape|ey
+cue_box|aa k s
+cue_cent|s eh
+cue_city|s ih
+cue_eagle|iy
+cue_gem|jh eh
+cue_get|g eh
+cue_giant|jh ay
+cue_gift|g ih
+cue_ice|ay
+cue_kangaroo|k ae
+cue_koala|k ow
+cue_kung|k uh
+cue_mix|ih k s
+cue_next|eh k s
+cue_open|ow
+cue_queen|k w iy
+cue_quote|k w ow
+cue_rule|uw
+cue_tux|ah k s
+cue_use|y uw
+cue_wax|ae k s
+cue_zucchini|z uw
+word_ape|ey p
+word_eagle|iy g ax l
+word_gem|jh eh m
+word_giant|jh ay ax n t
+word_ice|ay s
+word_open|ow p ax n
+word_queen|k w iy n
+word_quote|k w ow t
+word_rule|r uw l
+word_use|y uw z
+word_zombie|z aa m b iy
+initial_B|b
+initial_C|k
+initial_D|d
+initial_F|f
+initial_G|g
+initial_H|h
+initial_J|jh
+initial_K|k
+initial_L|l
+initial_M|m
+initial_N|n
+initial_P|p
+initial_Q|k w
+initial_R|r
+initial_S|s
+initial_T|t
+initial_V|v
+initial_W|w
+initial_X|k s
+initial_Y|y
+initial_Z|z

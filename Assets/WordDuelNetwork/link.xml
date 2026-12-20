@@ -1,0 +1,9 @@
+<linker>
+  <assembly fullname="Assembly-CSharp">
+    <type fullname="OnlineDuel/State" preserve="all" />
+    <type fullname="OnlineDuel/Request" preserve="all" />
+    <type fullname="OnlineDuel/ResultStats" preserve="all" />
+    <type fullname="LearningCount" preserve="all" />
+    <type fullname="LanguageIssue" preserve="all" />
+  </assembly>
+</linker>

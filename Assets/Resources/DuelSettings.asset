@@ -1,0 +1,123 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 10ee63084bb92b9499e6df330ea88098, type: 3}
+  m_Name: DuelSettings
+  m_EditorClassIdentifier: Assembly-CSharp::DuelSettings
+  host: http://127.0.0.1:8766
+  poll: 0.8
+  spinnerDelay: 0.3
+  transition: 0.25
+  scoreTime: 0.48
+  shake: 0.28
+  toastTime: 3.5
+  pulseSpeed: 4
+  spinSpeed: 220
+  pop: 0.18
+  slide: 38
+  timeout: 55
+  thinking: {x: 1, y: 2.2}
+  volume: 1
+  cream: {r: 1, g: 0.94, b: 0.82, a: 1}
+  gold: {r: 1, g: 0.8, b: 0.46, a: 1}
+  ink: {r: 0.065, g: 0.065, b: 0.11, a: 0.98}
+  green: {r: 0.52, g: 1, b: 0.63, a: 1}
+  red: {r: 1, g: 0.36, b: 0.32, a: 1}
+  dim: {r: 0.48, g: 0.48, b: 0.54, a: 1}
+  pingMilliseconds: {x: 150, y: 450}
+  dolly: 1.5
+  shuffle: 0.42
+  deal: 0.19
+  askPop: 0.48
+  capture: 0.63
+  draw: 0.42
+  dissolve: 0.48
+  flare: 1
+  reflow: 0.28
+  banish: 0.68
+  deckFade: 0.44
+  arcHeight: 0.82
+  fanWidth: 1.55
+  hoverLift: 0.115
+  pileStep: 0.009
+  cameraBreath: 0.006
+  shakeStrength: 0.028
+  handDrift: 0.013
+  candleNoise: 0.13
+  flutterInterval: 12
+  flutterTime: 0.7
+  dustLife: 6
+  steamLife: 1.7
+  sparkLife: 0.55
+  cameraShake: 1
+  banishColor: {r: 0.56, g: 0.88, b: 1, a: 1}
+  parchment: {r: 0.96, g: 0.79, b: 0.54, a: 1}
+  cardVolume: 0.32
+  magicVolume: 0.42
+  flickTime: 0.08
+  whooshTime: 0.21
+  chimeTime: 0.72
+  thudTime: 0.3
+  pitchStep: 0.09
+  computerEmotes: 1
+  botSpacing: 1
+  headTilt: 12
+  handHover: 0.16
+  emoteTime: 0.85
+  blipTime: 0.48
+  writingSpeed: 14
+  inkInterval: 0.08
+  blipVolume: 0.23
+  computerVoiceVolume: 0.85
+  computerActionTime: 3.2
+  inkSpark: {r: 0.35, g: 0.8, b: 1, a: 1}
+  perVowel: 0
+  cloudPronunciation: 0
+  syllableSeconds: 1.45
+  orbitSpeed: 0.14
+  bookGlide: 0.8
+  pageTurn: 0.36
+  inkTime: 0.75
+  victorySlowMotion: 0.35
+  victoryOrbitTime: 3.1
+  victorySlowTime: 0.75
+  victoryOrbitRadius: 2.2
+  victoryCameraHeight: 1.25
+  victoryOrbitAngle: 58
+  victoryBookLift: 0.48
+  victoryBookTwist: 12
+  victoryFloatHeight: 0.045
+  victoryFloatSpeed: 2.5
+  victoryRuneSpeed: 52
+  victoryRayIntensity: 3
+  victoryUiConfettiTime: 2.3
+  victoryConfettiCount: 70
+  victoryBurstCount: 100
+  victoryUiConfetti: 38
+  victorySentenceSparks: 18
+  victoryFanfareTime: 2.4
+  victoryCheerTime: 2.1
+  victoryMusicLoop: 5.4
+  victoryWordWhoosh: 0.12
+  victoryLoserDim: 0.38
+  victoryVolume: 0.62
+  victoryMusicVolume: 0.18
+  victoryWhooshVolume: 0.33
+  storyWindowsRate: -3
+  storyNativeRate: 0.82
+  storyNativePitch: 0.92
+  storyWordsPerMinute: 132
+  storySentencePause: 0.38
+  storyEndHold: 1.1
+  storyVoiceTimeout: 8
+  storyLightDim: 0.46
+  storyPushFraction: 0.27
+  storyVoiceVolume: 0.84
